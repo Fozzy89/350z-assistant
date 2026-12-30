@@ -2,7 +2,6 @@
 
 A local mechanic's assistant for one car: a 2007 Nissan 350Z (Z33, VQ35HR), 5-speed automatic, hard-top coupe, standard brakes, not modified. It runs offline in the Unsloth desktop app with Qwen4-35B-A3B (UD-IQ4_XS), searches the factory service manual before it answers, and names the manual page.
 
-**Private.** `350Z assistant/knowledge` contains text from Nissan's copyrighted service manual. Do not make this repository public.
 
 ## What is here
 
