@@ -1,0 +1,549 @@
+[
+ {
+  "id": "r_clutch",
+  "title": "r_clutch",
+  "turns": [
+   {
+    "say": "clutch is slipping bad, want to do it myself in the garage on stands",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "6 speed. what should i buy besides the clutch kit",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok stands are in, exhaust and driveshaft are off. next",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starter is out. top bolts on the gearbox are impossible to reach",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "gearbox is down. flywheel has blue spots",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "flywheel off, there is oil on the back of the engine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "seal is in. flywheel and pressure plate torques and order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "gearbox wont go the last inch",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its in. what do i have to check before i drive",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_headgasket",
+  "title": "r_headgasket",
+  "turns": [
+   {
+    "say": "overheated last week, now it bubbles in the reservoir",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no codes. oil looks normal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so how do i prove its the head gasket",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "both cylinders 4 and 6 low",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i do only that side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "head is off, how do i check if its warped",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "0.05 mm in the middle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "head bolts, can i use the old ones",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cams are back in and the chain is on, what now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_thermostat",
+  "title": "r_thermostat",
+  "turns": [
+   {
+    "say": "temp gauge never gets to the middle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "mostly on the highway",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "thermostat then. how do i do it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "drained it, housing is off, old one had the little valve on top",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filled up again but gauge goes up fast now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "turned it off. can i open the cap",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "good now. how much coolant should have gone in total",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_axle",
+  "title": "r_axle",
+  "turns": [
+   {
+    "say": "click click when i turn out of my driveway, from the back",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "there is grease all over the inside of the rear wheel",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just put a new boot on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ill do the whole axle. which nut first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle nut is super tight and the wheel spins",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle is stuck in the hub",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new axle in. torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "small oil leak at the diff now where the axle goes in",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_fuelpump",
+  "title": "r_fuelpump",
+  "turns": [
+   {
+    "say": "cranks fine but wont start since this morning",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i dont hear the pump humming",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuse looks good",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i check the pump gets power",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "12 volts there, pump silent. how do i get it out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuel smell inside the car now, is that ok",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new pump in, starts but fuel gauge is on empty",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_brakemaster",
+  "title": "r_brakemaster",
+  "turns": [
+   {
+    "say": "brake pedal slowly sinks when i hold it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no leak at the wheels",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "master cylinder? how do i know its not the booster",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok swapping it. what comes off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "brake fluid dripped on the fender",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one is on. which wheel do i bleed first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pedal is still soft after 2 bottles",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "abs light is on since i unplugged stuff",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_valvecover",
+  "title": "r_valvecover",
+  "turns": [
+   {
+    "say": "burning oil smell when i stop",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "smoke from the right side of the engine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "valve cover?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok what comes off to get to it, right side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one bolt snapped off in the head",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cover back on, order and torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "do i need the relearn thing after this",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still smells a little after 20 miles",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_overheatroad",
+  "title": "r_overheatroad",
+  "turns": [
+   {
+    "say": "temp gauge is in the red right now on the highway",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulled over. steam coming from the hood",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "waited 10 min can i open it now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "there is a split in the upper hose",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i have tape and a bottle of water",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "drove 5 miles home gauge was ok. what do i do tomorrow",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new hose on, how do i get the air out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i know i didnt hurt the engine",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_chain",
+  "title": "r_chain",
+  "turns": [
+   {
+    "say": "rattle at the front of the engine on cold start for about 3 seconds",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "been getting longer. 120k miles",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "chain tensioner?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i want to do it. how big of a job is this",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "front cover is off, where do the marks go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "colored links dont line up after i turned it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tensioner pin is still in is that right",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cover sealed, when can i add oil and start",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_nostartcold",
+  "title": "r_nostartcold",
+  "turns": [
+   {
+    "say": "wont start when its cold outside, 20 degrees",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it cranks slow",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "battery is 4 years old, reads 12.2",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "jumped it, runs. drive it to charge?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "next morning same thing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new battery in. windows act weird and idle is high",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "anything else i lost by unplugging it",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_swaybar",
+  "title": "r_swaybar",
+  "turns": [
+   {
+    "say": "clunk in the front over small bumps",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "sway bar links?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i check without buying stuff",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "left one is loose. torque for the new one",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "stud spins when i tighten the nut",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "done, still clunks when i brake",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lower arm bushing is cracked. what now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "does it need alignment after",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "r_gallery",
+  "title": "r_gallery",
+  "turns": [
+   {
+    "say": "oil light flickers at idle when hot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "oil level is good",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i measure pressure",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "9 psi at idle hot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "everyone says gallery gaskets on these",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i keep driving with thicker oil till i have money",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what comes off for that job",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bearings, should i look at them while im there",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

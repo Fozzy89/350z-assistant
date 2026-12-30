@@ -1,0 +1,95 @@
+=== Clutch | Clutch replacement and 6-speed manual transmission removal and installation (gearbox out) | gearbox bolts removal, top gearbox bolts hard to reach, clutch slipping, do the clutch, pressure plate, throwout bearing, slave cylinder, pull the transmission, drop the transmission 6-speed, 6MT out, drop the gearbox
+--- plan and parts to buy
+Order of the job: battery, tower bar, front cross bar, exhaust front pipe with both catalysts, driveshaft [MT-18]; shift lever [MT-19]; clutch line, crank position sensor, starter, rear plate cover, gearbox out [MT-20]; clutch [CL-16]; new slave cylinder [CL-13]; then everything back
+The clutch master cylinder, pedal and reservoir STAY ON the car. Engine oil, coolant and power steering are not drained
+Clutch disc and pressure plate (clutch cover): always replace both together as a set [CL-18]
+Slave cylinder (CSC body) and its tube: always replace both when the gearbox has been out, even if they do not leak [CL-11]
+Also new: driveshaft rear flange bolts and nuts [PR-6], catalyst to exhaust manifold bolts, nuts and ring gaskets [EM-22], exhaust gaskets [EX-4], upper nut of the exhaust mounting bracket [EX-3], shift knob insulator [MT-12]
+Supplies: DOT 3 clutch fluid [MA-11], lithium grease with molybdenum disulphide for the splines [CL-16], medium strength thread locker for the shift knob [MT-15]
+Special tools: transmission jack [MT-20], clutch aligning bar [CL-18]
+From the moment the clutch line is off, nobody presses the clutch pedal [MT-20]
+--- 6-speed transmission removal, first steps: battery, exhaust and driveshaft off
+Only start with the exhaust fully cold [EX-3]
+1. Battery: lower both door windows first, then take off the negative cable [SC-17]
+2. Tower bar: hold the center bolt, loosen the nut on each side, turn the center bolt 1.7 turns to slacken it, then remove the end bolts and nuts [FSU-20]
+3. Undercover, then the front cross bar [FSU-9]
+4. Exhaust mounting bracket at the gearbox off. Undo the front pipe from the center muffler [EX-3] and the catalysts from the exhaust manifolds, and take both catalysts and the front pipe out as one unit [MT-18]. Unplug the oxygen sensors behind the catalysts first and do not drop them [EM-23]
+5. Driveshaft (propeller shaft): gearbox in neutral, parking brake released, free the 4 rear exhaust mounts and lower the exhaust for room [PR-6]. Paint a matching mark on the rear flange, then remove the bolts and the shaft [PR-7]. Do not dent the tube [MT-18]
+--- shift lever, clutch line, crank sensor, starter off
+1. From below: remove the control rod bolt, so the rod is free of the shift lever [MT-19]
+2. Inside: free the console boot, take out the felt, slide the console, remove the hole cover, both lever boots and the hole insulator [MT-19]
+3. Remove the guide plate bolts while holding the plate down: the lever can fly out [MT-19]
+4. Clutch line: remove the clutch tube, clutch hose and lock plate, plug the open ends, wipe up any spilled fluid at once. From here on do not press the clutch pedal [MT-20]. Pressed anyway? Do not press again: the slave cylinder is replaced in this job anyway [CL-11], and the air comes out when you bleed at the end [CL-7]
+5. Crank position sensor (POS): take it out and keep iron dust off its tip, do not drop it [MT-20]
+6. Starter: FIRST wheels straight ahead and TIE the steering wheel so it cannot turn, or the spiral cable can snap [PS-17]. Then remove the steering lower joint, the B terminal nut [SC-17], the S connector and the two mounting bolts, and take the starter out downward [SC-18]. A starter bolt snapped: go on, get the stub out while the gearbox is on the floor, before it goes back in (general advice, not from the manual)
+--- gearbox out
+NOT the beginning: stages 2 and 3 come first: battery, front cross bar, EXHAUST, DRIVESHAFT, shift lever, clutch line, crank sensor, starter (steering wheel TIED first) [MT-18] [MT-19] [MT-20]. He did not name one of them as done? Ask
+1. Remove the rear plate cover, unplug the park/neutral switch, remove the harness brackets [MT-20]
+2. Free the wiring for the rear oxygen sensors, the back-up lamp switch and the park/neutral switch from the gearbox [MT-20]
+3. Put a transmission jack under the gearbox, clear of the switch, and secure it [MT-20]
+Top bolts out of reach: jack secured FIRST, then crossmember off, lower the rear a little, long extension from behind (general advice, not from the manual)
+4. Remove the rear engine mounting member (gearbox crossmember), then the engine-to-gearbox bolts [MT-20]
+5. Keep the bolts sorted: 8 are 65 mm long and 4 are 35 mm long [MT-21]
+6. Lower the jack a little, unplug the back-up lamp switch, then take the gearbox out. Do not hold it by the shift lever housing, and keep it off the wiring and clutch hose [MT-20]
+--- trans is out, what now: old clutch and slave cylinder off, flywheel check
+1. Remove the pressure plate (clutch cover) bolts, then the cover and disc. Do not drop the disc and do not wash it in solvent [CL-16]
+2. Wear limits if reusing: rivets at least 0.3 mm (0.012 in) deep in the disc facing, disc runout 1.0 mm (0.039 in), spring finger unevenness 0.8 mm (0.031 in). Out of limits: replace disc and cover as a set [CL-17]
+3. Slave cylinder: remove the tube bolt, pull up the lock pin on the body, pull the tube out, remove the tube, dust cover and body. Unscrew the air bleeder valve from the old tube, it goes on the new one [CL-12]
+4. If the flywheel comes off: line up its dowel pin with the smallest hole when refitting [CL-16], bolts 88.0 N·m (9.0 kg-m, 65 ft-lb) [EM-107]
+--- new clutch and new slave cylinder on
+NOT the beginning: old clutch and old slave cylinder off and the flywheel checked first, stage before [CL-16] [CL-12]
+1. Keep grease and oil off the disc facing, pressure plate and flywheel surfaces [CL-16]
+2. Thin grease on the disc splines and gearbox input splines, wipe off the excess [CL-17]
+3. Fit disc and cover, start all bolts, center the disc with the clutch aligning bar [CL-18]
+4. Tighten the pressure plate bolts evenly in two rounds, in the order in the picture: first 15 N·m (1.5 kg-m, 11 ft-lb), final 39 N·m (4.0 kg-m, 29 ft-lb) [CL-16]
+5. New slave cylinder body on the gearbox: 9 N·m (0.92 kg-m, 80 in-lb), inch-pounds [CL-11]. Do not push it in and out by hand, the piston can fall off [CL-13]
+6. Air bleeder valve into the new tube: 4.5 N·m (0.46 kg-m, 40 in-lb) [CL-11]. Dust cover the right way round, new tube through it, lock pin down, push the tube in until it clicks [CL-13]
+7. Check the bracket sits tight against the nozzle [CL-14], then tube bolt 9 N·m (0.92 kg-m, 80 in-lb) [CL-11]
+--- gearbox back in
+1. Raise the gearbox on the jack without knocking the pressure plate with the input shaft or pinching wiring and clutch hose [MT-21]
+2. Gearbox to engine, 8 bolts 65 mm (2.56 in) long: 75 N·m (7.7 kg-m, 55 ft-lb). 4 bolts 35 mm (1.38 in) long: 46.6 N·m (4.8 kg-m, 34 ft-lb). Positions are in the picture on this page [MT-21]
+3. Plug in the back-up lamp switch and park/neutral switch, refit the harness brackets [MT-20]: tall bracket at the upper left 9.0 N·m (0.92 kg-m, 80 in-lb), three small brackets underneath 21.6 N·m (2.2 kg-m, 16 ft-lb) [MT-18]
+4. Rear engine mounting member (crossmember) bolts and rear mount insulator: 49 N·m (5.0 kg-m, 36 ft-lb). Coupe: nut of the vibration damper at the back of the gearbox, the same 49 N·m [MT-18]
+5. Rear plate cover bolt 6.91 N·m (0.7 kg-m, 61 in-lb) [MT-18]; the engine section prints 5.1 N·m [EM-26]. Crank position sensor bolt 7.0 N·m (0.71 kg-m, 62 in-lb) [EM-107]
+--- starter, clutch line and steering joint back on, torques
+1. Starter bolts 48.0 N·m (4.9 kg-m, 35 ft-lb), B terminal nut 8.6 N·m (0.88 kg-m, 76 in-lb) [SC-17], S connector plugged in [SC-18]
+2. Clutch hose with its lock plate, not twisted, clutch tube flare nuts 16.2 N·m (1.7 kg-m, 12 ft-lb) [CL-15], clutch tube mounting bolt 8.1 N·m (0.83 kg-m, 72 in-lb) [MT-21]
+3. Steering lower joint, if it was undone for the starter: slit lined up with the projection on the rear cover cap [PS-18], bolts 23.5-28.4 N·m (2.4-2.8 kg-m, 18-20 ft-lb) [PS-17]
+--- shift lever and driveshaft back on
+1. Shift lever: control rod bolt 14.2 N·m (1.4 kg-m, 10 ft-lb), guide plate bolts 9.6 N·m (0.98 kg-m, 85 in-lb), hole cover bolts 5.7 N·m (0.58 kg-m, 50 in-lb) [MT-12]. Hold the guide plate down, and set it in 5th and 6th gear as described. Both lever boots, hole insulator, felt, console and console boot go back too [MT-15]
+2. Driveshaft: marks lined up, new bolts and nuts, 73.5 N·m (7.5 kg-m, 54 ft-lb), then hang the 4 rear exhaust mounts back on [PR-6]
+--- exhaust and front bars back on
+1. Catalyst to exhaust manifold, new bolts, nuts and ring gaskets: 45.0 N·m (4.6 kg-m, 33 ft-lb) [EM-22]
+2. Exhaust mounting bracket 28.5 N·m (2.9 kg-m, 21 ft-lb). Front pipe to center muffler, new gasket: 57.9 N·m (5.9 kg-m, 43 ft-lb). Only if separated: front pipe to catalysts 52.5 N·m (5.4 kg-m, 39 ft-lb), new gaskets and nuts [EX-3]
+3. Front cross bar bolts 62.5 N·m (6.4 kg-m, 46 ft-lb), nuts it shares with the compression rods 155 N·m (16 kg-m, 114 ft-lb) [FSU-8]
+4. Tower bar ends 45 N·m (4.6 kg-m, 33 ft-lb), then the center bolt 1.7 turns, then its two nuts 72.3 N·m (7.4 kg-m, 53 ft-lb) [FSU-20]
+--- bleed the clutch, gearbox oil
+1. Bleed the clutch with the pedal and a helper, no pump and no vacuum or power bleeder of any kind [CL-7]
+2. Fill the reservoir with new fluid and never let it run empty. Clear hose on the bleeder. The helper presses the pedal slowly and fully several times and holds it down; open the bleeder, close it, only then let the pedal up, wait 5 seconds. Repeat until no bubbles come out [CL-7]
+3. Bleeder: 4.5 N·m (0.46 kg-m, 40 in-lb), inch-pounds [CL-11]
+4. Gearbox oil: check the level at the filler hole, engine off. Full amount is about 2.93 L, use a new gasket on the plug [MT-9]. Filler and drain plugs 34.5 N·m (3.5 kg-m, 25 ft-lb) [MT-22]
+5. Shift lever: no binding in any gear, returns to neutral by itself [MT-16]
+--- every torque of the clutch job, list to double check, part 1: clutch, gearbox, starter, clutch line
+1. Clutch: pressure plate 15 then 39 N·m (11, 29 ft-lb) [CL-16], slave cylinder 9 N·m (80 in-lb), tube bolt 9 N·m (80 in-lb), bleeder 4.5 N·m (40 in-lb) [CL-11]. Flywheel, if it was off, 88.0 N·m (65 ft-lb) [EM-107]
+2. Gearbox: 8 long bolts 75 N·m (55 ft-lb), 4 short ones 46.6 N·m (34 ft-lb) [MT-21], crossmember and mount 49 N·m (36 ft-lb), harness bracket upper left 9.0 N·m (80 in-lb), three underneath 21.6 N·m (16 ft-lb), rear plate cover 6.91 N·m (61 in-lb) [MT-18]
+3. Crank position sensor 7.0 N·m (62 in-lb) [EM-107]. Starter 48.0 N·m (35 ft-lb), B nut 8.6 N·m (76 in-lb) [SC-17]
+4. Clutch tube nuts 16.2 N·m (12 ft-lb) [CL-15], tube mounting bolt 8.1 N·m (72 in-lb) [MT-21]
+--- every torque of the clutch job, list to double check, part 2: steering, shifter, driveshaft, exhaust, front bars
+1. Steering joint 23.5-28.4 N·m (18-20 ft-lb) [PS-17]
+2. Shift lever: rod 14.2 N·m (10 ft-lb), guide plate 9.6 N·m (85 in-lb), hole cover 5.7 N·m (50 in-lb) [MT-12]
+3. Driveshaft, new bolts 73.5 N·m (54 ft-lb) [PR-6]
+4. Exhaust, new parts: catalysts 45.0 N·m (33 ft-lb) [EM-22], front pipe 57.9 N·m (43 ft-lb), bracket 28.5 N·m (21 ft-lb) [EX-3]
+5. Front cross bar 62.5 N·m (46 ft-lb), shared nuts 155 N·m (114 ft-lb) [FSU-8]. Tower bar ends 45 N·m (33 ft-lb), its nuts 72.3 N·m (53 ft-lb) [FSU-20]
+6. Gearbox oil plugs 34.5 N·m (25 ft-lb) [MT-22]
+--- clutch job all back on, trans back in: checks before the first start
+Only just in, or a bolt snapped? NOT ready: all this first
+Engine oil, coolant, power steering: not drained, do NOT fill
+1. CLUTCH BLED? Helper presses the pedal and holds, open, close, pedal up, wait 5 seconds, until no bubbles, no vacuum pump [CL-7]. Tube nuts 16.2 N·m [CL-15]
+2. Gearbox: 8 long bolts 75, 4 short 46.6 N·m [MT-21], crossmember 49 N·m [MT-18]. Starter 48.0, B nut 8.6 N·m [SC-17]
+3. Steering joint 23.5-28.4 N·m, wheel UNTIED [PS-17]
+4. Plugs in: crank position sensor, back-up lamp, park/neutral switch, starter S [MT-20], rear oxygen sensors [EM-23]
+5. Shift lever rod 14.2, guide plate 9.6, hole cover 5.7 N·m [MT-12]. Gearbox oil full [MT-9]
+6. Driveshaft 73.5 N·m, 4 exhaust mounts hung [PR-6]
+7. EXHAUST: catalysts 45.0 N·m [EM-22], front pipe 57.9, bracket 28.5 N·m [EX-3]
+8. Front cross bar 62.5, shared nuts 155 N·m [FSU-8]. Tower bar ends 45 N·m, center 1.7 turns, nuts 72.3 N·m [FSU-20]
+9. Undercover on, battery last. Start in neutral, look for leaks

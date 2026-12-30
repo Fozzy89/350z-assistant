@@ -1,0 +1,662 @@
+[
+ {
+  "id": "y_ticknoise",
+  "title": "y_ticknoise",
+  "turns": [
+   {
+    "say": "ticking noise from the engine, started last week",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "oil is on the low mark",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "topped it up, still there",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "right side when i listen with a screwdriver",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "goes away above 3000",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad thinks its an exhaust leak",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no soot anywhere",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so valves? how do i measure them",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "number 2 intake is .015 and number 4 exhaust is .012",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which lifter do i buy then",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cams are coming out, what order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "back together, whats left before i start it",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_strutswap",
+  "title": "y_strutswap",
+  "turns": [
+   {
+    "say": "putting front struts in, what do i need",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i leave the brake line on the caliper",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "upper arm wont come off the knuckle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "popped off and the boot tore",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "spring compressor, how far do i squeeze",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which way does the spring sit in the seat",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "top nut spins the shaft",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bolted up, torque for all of it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "now or on the ground",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "clunks over bumps now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "took it apart, the top mount has a gap",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "steering wheel is off center too",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_nochargelong",
+  "title": "y_nochargelong",
+  "turns": [
+   {
+    "say": "battery light came on while driving",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i make it home, 20 miles",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "13.0 at the battery running",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt looks fine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "headlights get brighter when i rev",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "whats the big wire on the back supposed to read",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "reads 12.4 there and battery reads 12.4",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so alternator is bad?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how does it come out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one is in, bolts how tight",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "light is still on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fusible link looks burnt",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_headgasket",
+  "title": "y_headgasket",
+  "turns": [
+   {
+    "say": "bubbles in the coolant and it pushes it out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i know which side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "130 on 2 and 4, 180 on the rest",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok pulling the left head, can i leave the engine in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "timing cover off, what do i line up first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "secondary chain, how do i lock it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "head bolts order to loosen",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "head is off, how flat should it be",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "block has a little pit next to the coolant hole",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new gasket on dry or not",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "torque steps for the head",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "chains on, now it wont turn past one spot",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_abslight",
+  "title": "y_abslight",
+  "turns": [
+   {
+    "say": "abs vdc and slip lights on all the time",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "my cheap scanner shows no codes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i read them without one",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it blinked 21",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what is that",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "sensor ohms?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "both fronts read 1.2k and one rear reads open",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is that one in the hub",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new sensor in, light still on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i erase it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "erased, came back after a drive, different number, 24",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "could it be the ring thing",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_axleboot",
+  "title": "y_axleboot",
+  "turns": [
+   {
+    "say": "rear axle boot torn grease on the wheel",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just do the boot or whole axle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "whole axle, what comes off first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle nut wont budge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it. axle is stuck in the hub",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hammered it and the end mushroomed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new axle then. how does the inside come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "6 bolts, one rounded",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "in with the new one, torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "do i torque the big nut on the ground",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "clicking from the back now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "and a little oil at the diff",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_electricghost",
+  "title": "y_electricghost",
+  "turns": [
+   {
+    "say": "battery dead every 2 days",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new battery already",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i measure the drain",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "450 milliamps",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulled fuses, drops when i pull the one for the radio",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what else is on that fuse",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "unplugged the radio still 450",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "trunk light maybe?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i check the light without being in there",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "that was it, latch switch is broken",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "replace it how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "now the windows dont do the auto thing",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_transswap",
+  "title": "y_transswap",
+  "turns": [
+   {
+    "say": "trans is slipping bad, got a used one from a junkyard",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "same year but from a different car, how do i check it fits",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starting to pull ours, what first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "exhaust and driveshaft off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "converter bolts, only see one at a time",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "crank turned backwards a bit, bad?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "12 bolts out, wont separate",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it moved but the converter stayed on the engine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one going in, how do i know the converter is seated",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "20 mm from the edge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bolts torque now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "in, filled 4 quarts, wont move",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_powersteer",
+  "title": "y_powersteer",
+  "turns": [
+   {
+    "say": "steering is heavy and whines",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid is low",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which fluid",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "leak is at the hose on the pump",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i drive it with no fluid",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hose bolt torque and washers",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pump looks bad too, swap it how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulley off?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pump in, how do i bleed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "foamy",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still heavy only when parking",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "there is a code p0550 now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_ovrheadsmoke",
+  "title": "y_ovrheadsmoke",
+  "turns": [
+   {
+    "say": "steam from the front and the needle is on H",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulled over, engine off, now what",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "an hour later can i open the cap",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hose split at the radiator",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tape and water get me home?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "home now, new hose, what else should i check",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "started it, white smoke that doesnt stop",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "coolant smell from the exhaust",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compression is 90 on 5 and 95 on 3",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so whats next",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "engine in the car or out for that",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad says just use stop leak",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

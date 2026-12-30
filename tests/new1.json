@@ -1,0 +1,482 @@
+[
+ {
+  "id": 401,
+  "kind": "wide",
+  "ask": "horn doesnt work at all where do i start",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 402,
+  "kind": "wide",
+  "ask": "gas gauge drops to empty when its half full",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 403,
+  "kind": "wide",
+  "ask": "how do i change the bulb in the third brake light",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 404,
+  "kind": "wide",
+  "ask": "wipers stopped mid windshield",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 405,
+  "kind": "wide",
+  "ask": "rear wheel bearing hub bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 406,
+  "kind": "wide",
+  "ask": "how much play is ok in a front wheel bearing",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 407,
+  "kind": "wide",
+  "ask": "transmission crossmember bolts torque 6 speed",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 408,
+  "kind": "wide",
+  "ask": "engine mount nut torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 409,
+  "kind": "wide",
+  "ask": "how thick is the clutch disc supposed to be or how do i measure if its worn",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 410,
+  "kind": "wide",
+  "ask": "cruise control wont set",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 411,
+  "kind": "wide",
+  "ask": "radio works but no sound from left door",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 412,
+  "kind": "wide",
+  "ask": "brake booster test how",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 413,
+  "kind": "wide",
+  "ask": "front hub bolts to the knuckle torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 414,
+  "kind": "wide",
+  "ask": "abs sensor bolt torque front",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 415,
+  "kind": "wide",
+  "ask": "sway bar end link nut",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 416,
+  "kind": "wide",
+  "ask": "rear shock lower bolt",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 417,
+  "kind": "wide",
+  "ask": "rear toe adjusting bolt torque and does the car need to sit on the ground",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 418,
+  "kind": "wide",
+  "ask": "what gap is ok on the piston rings",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 419,
+  "kind": "wide",
+  "ask": "camshaft end play limit",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 420,
+  "kind": "wide",
+  "ask": "valve spring free length",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 421,
+  "kind": "wide",
+  "ask": "water pump bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 422,
+  "kind": "wide",
+  "ask": "water in the passenger footwell after rain",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 423,
+  "kind": "wide",
+  "ask": "trunk wont open with the button, coupe",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 424,
+  "kind": "wide",
+  "ask": "trunk of the roadster wont open and battery is dead",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 425,
+  "kind": "wide",
+  "ask": "where is the cabin fuse box and which fuse is the cigarette lighter",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 426,
+  "kind": "wide",
+  "ask": "battery drains overnight how do i find it",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 427,
+  "kind": "wide",
+  "ask": "what does U1000 mean",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 428,
+  "kind": "wide",
+  "ask": "P1212 with the slip light on",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 429,
+  "kind": "wide",
+  "ask": "P0705 automatic",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 430,
+  "kind": "wide",
+  "ask": "p2a00",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 431,
+  "kind": "wide",
+  "ask": "p0113 after i put in a new air filter",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 432,
+  "kind": "wide",
+  "ask": "c1143 after alignment",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 433,
+  "kind": "wide",
+  "ask": "code B1129 airbag light after i took the seat out",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 434,
+  "kind": "wide",
+  "ask": "which way does the cv boot clamp go and how much grease",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 435,
+  "kind": "wide",
+  "ask": "how many threads should show on the tie rod",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 436,
+  "kind": "wide",
+  "ask": "can i tow it on a dolly, 6 speed",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 437,
+  "kind": "wide",
+  "ask": "jumping the car which cable first",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 438,
+  "kind": "wide",
+  "ask": "i put the battery in backwards for a second",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 439,
+  "kind": "wide",
+  "ask": "torqued the oil filter super tight cant get it off",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 440,
+  "kind": "wide",
+  "ask": "lug nut is rounded off",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 441,
+  "kind": "wide",
+  "ask": "wheel stud snapped",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 442,
+  "kind": "wide",
+  "ask": "exhaust smells like rotten eggs",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 443,
+  "kind": "wide",
+  "ask": "engine pings when i floor it on 87 octane",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 444,
+  "kind": "wide",
+  "ask": "blinker is fast on one side",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 445,
+  "kind": "wide",
+  "ask": "smoke from the brake on the front left after driving",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 446,
+  "kind": "wide",
+  "ask": "car wont shift out of park battery is good",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 447,
+  "kind": "wide",
+  "ask": "key fob range is like 2 feet now",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 448,
+  "kind": "wide",
+  "ask": "rear defroster lines one doesnt work can i fix it",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 449,
+  "kind": "wide",
+  "ask": "speed sensor for the speedometer where is it on the manual",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 450,
+  "kind": "wide",
+  "ask": "what is the oil temp supposed to be at",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 451,
+  "kind": "wide",
+  "ask": "how do i set the clock",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 452,
+  "kind": "wide",
+  "ask": "steering is heavy when its cold only",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 453,
+  "kind": "wide",
+  "ask": "drained the diff before checking the fill plug and now fill plug wont come out",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 454,
+  "kind": "wide",
+  "ask": "i drove 2 miles with the oil cap off",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 455,
+  "kind": "wide",
+  "ask": "forgot to put the new crush washer on the drain plug",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 456,
+  "kind": "wide",
+  "ask": "engine cover bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 457,
+  "kind": "wide",
+  "ask": "hood wont open cable feels loose",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 458,
+  "kind": "wide",
+  "ask": "which spark plug does nissan say and can i use iridium from ngk",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 459,
+  "kind": "wide",
+  "ask": "front bumper bolts are missing where do they go",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 460,
+  "kind": "wide",
+  "ask": "is it ok to run it without the undertray",
+  "answer": "",
+  "must": [],
+  "pages": []
+ }
+]

@@ -1,0 +1,530 @@
+[
+ {
+  "id": "a_oillosstoseal",
+  "title": "a_oillosstoseal",
+  "turns": [
+   {
+    "say": "im losing a quart every 600 miles",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no smoke that i see",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "theres oil around the front of the engine and on the belt",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i tell if its the crank seal or the cover",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its slinging in a ring behind the pulley",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok how do i do the seal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulley off, theres a groove worn where the seal rides",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "do i put grease on the new seal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "seal went in crooked and its cocked",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one flush now. bolt torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i tightened it to 180 ft lb like my truck",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "engine turns fine by hand, can i start it",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "a_rearbrakeshoes",
+  "title": "a_rearbrakeshoes",
+  "turns": [
+   {
+    "say": "squeaks from the back only when parking brake is on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i look at the shoes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rotor wont come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "now one shoe lining fell off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just run without it for a week",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which parts do i order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do they go back, there are 2 springs and an adjuster",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lever pulls up 2 clicks and wheel drags",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "now 14 clicks and it rolls on the hill",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pads were off too, pedal is low now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "brake light on the dash stays on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what do i check before i drive my kid",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "a_nochargecrank",
+  "title": "a_nochargecrank",
+  "turns": [
+   {
+    "say": "battery light came on driving home at night",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "12.1 running",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt is on and tight",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where do i measure at the alternator",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "b terminal has 12.1 too",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuse link by the battery is burnt",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "why did it burn",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new link in, 14.4 now but it smells hot by the alternator",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "nut on the back was loose and arced",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i clean it and go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "now the abs and airbag lights are on too",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which light do i care about first",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "a_frontendjob",
+  "title": "a_frontendjob",
+  "turns": [
+   {
+    "say": "clunk front left over bumps",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compression rod bushing is torn and the lower ball joint has play",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what comes off first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ball joint wont pop out of the knuckle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i hit it and the boot ripped",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "upper arm too then? it feels tight",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new arms in, when do i tighten the bushings",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it was on jack stands when i torqued them",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one cotter pin hole doesnt line up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "abs wire got pulled",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all torques again please front left",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "steering wheel is off to the right now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "a_transleakreplace",
+  "title": "a_transleakreplace",
+  "turns": [
+   {
+    "say": "red puddle under the middle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its at the back of the trans by the driveshaft",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i change that seal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "driveshaft bolts came out easy, i didnt mark anything",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "seal wont come out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one in. how much fluid did i lose, how do i know",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dipstick is dry cold",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "added 2 quarts dexron, thats what i had",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "oh. what now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "drained and filled with the right stuff, how much",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "checking it now, hot side says too full",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shakes at 50 now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "a_coolinghose",
+  "title": "a_coolinghose",
+  "turns": [
+   {
+    "say": "upper hose blew on the highway needle went red",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i drove 2 miles to the exit",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its cold now, new hose on. what first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "took 3 quarts only",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "heater is cold",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bubbles keep coming in the neck",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "exhaust smell in the coolant",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so head gasket?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compression 180 178 95 100 176 182, order 1 to 6",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok thats 3 and 4? how can that be",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what do i tell the machine shop to check",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "a_windowlockdash",
+  "title": "a_windowlockdash",
+  "turns": [
+   {
+    "say": "battery was dead, replaced it, now window doesnt drop when i open the door",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i set it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "did that, passenger side still doesnt",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "motor runs but glass doesnt move",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "panel off, cable is off the drum",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what do i order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "glass is loose in the door now, how do i hold it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one in, bolts how tight",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "glass hits the roof trim",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "adjusted. now the airbag light blinks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i had the key on with the yellow plug out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i clear that myself",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "a_ghoststall",
+  "title": "a_ghoststall",
+  "turns": [
+   {
+    "say": "dies while driving no lights no warning",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starts right back up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "happens when its hot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no codes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "someone said crank sensor",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where is it and can i do it from below",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its out, tip has metal fuzz on it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is that bad",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one in, now p0335 and it wont start at all",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plug looks fine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i have 0 volts on one pin 5 on none",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "found a rubbed wire on the starter side, how do i fix it right",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

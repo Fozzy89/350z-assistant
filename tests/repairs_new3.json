@@ -1,0 +1,499 @@
+[
+ {
+  "id": "p_waterpump",
+  "title": "p_waterpump",
+  "turns": [
+   {
+    "say": "water pump is leaking i think",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "coolant drips at the front of the engine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do you know its not a hose",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok its the pump. what all has to come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "timing cover is off. chain stays on right?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pump is out, the hole is full of coolant and some ran down in the oil pan",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new pump in, torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "everything back together can i start it",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_clutchmaster",
+  "title": "p_clutchmaster",
+  "turns": [
+   {
+    "say": "clutch pedal stays on the floor",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulled it up by hand, goes back down",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid is low in the clutch reservoir",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok its the master, brake fluid all over the pedal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i get it out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one is in. bleed how, im alone",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pedal feels ok but grinds going into reverse",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_oilpan",
+  "title": "p_oilpan",
+  "turns": [
+   {
+    "say": "hit something on the road, oil pan is dented and wet",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i drive it home 10 miles",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok towed it. whats needed to swap the pan",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "undercover and oil are out. bolts are out, pan wont come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its off. there is metal shavings in it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new pan on when can i fill oil",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how much oil and torques",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_ballast",
+  "title": "p_ballast",
+  "turns": [
+   {
+    "say": "right headlight goes off after a minute",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "turns back on when i switch it off and on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so ballast?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i get the headlight out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bumper is loose. now what",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "touched the new bulb with my fingers, problem?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its in, light works but points at the ground",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_wheelbearing",
+  "title": "p_wheelbearing",
+  "turns": [
+   {
+    "say": "humming noise from front left gets louder with speed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "louder when i turn right",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "jacked up, wheel has a tiny bit of play",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i press in just the bearing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "caliper is off hanging, what next",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "old hub is out, abs wire was still plugged in and i pulled on it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new hub on, torques please",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "abs light is on now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_powersteer",
+  "title": "p_powersteer",
+  "turns": [
+   {
+    "say": "steering got really heavy all of a sudden",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt is gone lol",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "had one on the shelf, how do i put it on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tensioner is hard to move, which way",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt on. steering still heavy and whining",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid is foamy",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i get the air out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "good now. anything i need to look at because it ran without the belt",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_noheat",
+  "title": "p_noheat",
+  "turns": [
+   {
+    "say": "no heat from the vents",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "engine temp looks normal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one heater hose hot the other cold",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "flushed it, now both hot, still cold air",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i drive in winter like this",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it heats now but only on the drivers side",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_tpms",
+  "title": "p_tpms",
+  "turns": [
+   {
+    "say": "tire light on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all at 35",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it blinks first then stays on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one sensor dead then? which one",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can the tire shop do it or me",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new sensor in light still blinks",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_crankleak",
+  "title": "p_crankleak",
+  "turns": [
+   {
+    "say": "oil on the crank pulley and slung around it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "front main seal?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "do i need to take the timing cover off for that",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt is off. pulley bolt wont budge, engine turns with it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got the pulley off, scratched the crank a little with the screwdriver",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new seal in, how deep",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulley bolt torque, i have no angle gauge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "started it, belt squeals",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_drainedwrong",
+  "title": "p_drainedwrong",
+  "turns": [
+   {
+    "say": "did an oil change but i think i drained the transmission by accident",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "6 speed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "the car still has old oil in the engine plus 5 new quarts then",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "havent driven it, just idled a minute",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok drained some, how do i know its right now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what do i put in the trans and how do i fill it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is anything damaged",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_mirrorsmall",
+  "title": "p_mirrorsmall",
+  "turns": [
+   {
+    "say": "drivers mirror is broken off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i order just the glass",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "whole mirror then, how does it come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "also my window makes a clunk going down",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "and the dome light stays on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where is the fuse for that",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "p_sellercheck",
+  "title": "p_sellercheck",
+  "turns": [
+   {
+    "say": "looking at another 07 350z to buy for parts maybe to fix, what should i check",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "seller says it needs a starter",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it cranks slow and clicks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "there is white stuff under the oil cap",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "coolant is brown",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "he says it was sitting for a year",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "would you drive it home 60 miles",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

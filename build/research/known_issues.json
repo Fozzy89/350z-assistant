@@ -1,0 +1,683 @@
+{
+  "issues": [
+    {
+      "title": "Rear timing chain case oil gallery gaskets blow out: low hot-idle oil pressure, then P0011/P0021",
+      "system": "engine",
+      "applies_to": "all 2007-2008 HR (6MT and 5AT). Same failure reported on the 2007-2008 G35 sedan (V36, VQ35HR) and on the later VQ37VHR (370Z/G37).",
+      "symptoms": [
+        "Oil pressure very low at hot idle; owners measured from 0 to about 15 psi at hot idle on affected 2007-2008 cars",
+        "Oil pressure warning light flickering or on at hot idle, especially after hard driving or a track session",
+        "Check-engine light with P0011 and/or P0021 (intake valve timing control, bank 1 / bank 2); owners say the codes usually appear only once the leak is already severe",
+        "Limp mode holding the engine to about 3000 rpm (reported by a UK owners' club write-up)",
+        "No external oil leak and no rise in oil consumption, because the leaked oil drains back into the sump"
+      ],
+      "trouble_codes": ["P0011", "P0021"],
+      "likely_cause": "Two gaskets that seal oil passages (galleries) behind the rear timing chain case were made of a paper-type material from the factory. They split or blow out, oil pressure bleeds off internally, and the variable valve timing system loses the pressure it needs. The replacement gaskets have a metal core. An Infiniti technician on a G35 forum said 2007 and 2008 engines are built the same way here and that he sees failures mostly around 100,000 miles with some near 70,000.",
+      "how_to_confirm": "Do not trust the dash gauge (owners note it only reads in coarse steps). Fit a mechanical oil pressure gauge at the oil pressure sensor port and read pressure with the oil fully hot, at idle and at 2,000 rpm, then compare with the factory manual's OIL PRESSURE CHECK (LU-7). First rule out the simple causes: oil level, oil condition, a blocked or capped crankcase breather, and (for the codes alone) the intake valve timing control solenoids and cam sensors. If hot-idle pressure is well below the manual's minimum and the simple causes are ruled out, the gallery gaskets are the usual finding on this engine. Any real-gauge reading below the manual's minimum of 14 psi (98 kPa) at hot idle: do NOT drive the car, have it towed; run it only for a moment to measure again (general advice). Near zero: engine off at once.",
+      "fix_summary": "Replace both gallery gaskets with the updated metal-core type. The job needs the front of the car opened up (owners describe removing bumper, radiator and core support), the front timing chain case, timing chains and then the rear timing chain case. Owners and shops quote roughly 7 to 9.5 hours of labour. Factory manual: EM (TIMING CHAIN / rear timing chain case, around EM-44 to EM-69 in the local conversion), LU-7 (oil pressure check), EC-156 (P0011/P0021 diagnosis).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "well-documented",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/vq35hr/610251-timing-chain-cover-galley-gasket-change-what-to-look-for.html",
+        "https://my350z.com/forum/vq35hr/614945-2007-350z-hr-low-idle-oil-pressure.html",
+        "https://my350z.com/forum/vq35hr/618537-oil-galley-gaskets-idle-oil-pressure.html",
+        "https://my350z.com/forum/vq35hr/604347-p0021-p0011-please-help.html",
+        "https://my350z.com/forum/maintenance-and-repair/625693-vq35hr-similar-oil-pressure-after-replacing-gallery-gaskets.html",
+        "https://my350z.com/forum/2003-2009-nissan-350z/623161-2008-350z-hr-codes-p0300-p0011-p0021.html",
+        "https://g35driver.com/forums/g35-sedan-v36-2007-08/436179-cause-dreaded-p0011-p0021-codes-everyone-curious-about-5.html",
+        "https://g35driver.com/forums/g35-sedan-v36-2007-08/463464-previously-owned-2007-v36-but-wondering-about-very-high-mileage-issues.html",
+        "https://www.350z-uk.com/topic/99607-zed-owners-must-read-p0011-p0021-caused-by-oil-gallery-gaskets/"
+      ],
+      "notes": "CONFIRMED ON 350Z HR THREADS: 2007 HR at 140k miles with 0 psi warm idle and oil light; 2008 at 58k with 10-15 psi hot idle; an HR owner with about 5 psi at idle after a track session; one owner found the upper gasket blown. CORROBORATED ON G35 V36 HR: about 8 psi at idle and about 30 psi revved with both gaskets blown; 9 psi idle / 19 psi at 2,000 rpm with P0021 at 71k miles. LOCAL FACTORY MANUAL (converted page LU-7, not a web source): at 80 C (176 F) oil temperature, idle more than 98 kPa (14 psi); 2,000 rpm more than 294 kPa (43 psi) - confirm against the coordinator's manual conversion. PART NUMBERS AS POSTED BY OWNERS (two threads agree; verify by VIN): gallery gaskets 13533-JK21A (upper, large) and 13533-JK21B (lower, small); O-rings 15066-JA10A (x2); front crank seal 13510-31U10; valve timing solenoid cover gaskets 23797-EY01A and 23797-JA10B; VTC cover seals 13042-3HD0A (x6). OWNER-REPORTED COSTS: dealer quotes about $1,500-$3,000; independent shops about $1,100-$1,500; one owner paid $675 labour plus about $150 parts. No Nissan recall or bulletin for this exists in the local 2007 350Z bulletin list and none of the 73 NHTSA complaints mentions it. CONTRADICTIONS: (1) in two threads, fitting new gaskets did not restore oil pressure (one car had a capped valve-cover vent), so the gaskets are not the only cause of low pressure; (2) a 2008 HR with P0300/P0011/P0021 at 40k miles was unresolved, with posters also suggesting the timing solenoids, genuine cam sensors and an oil change; (3) a UK write-up says even later engines with the uprated gasket carry no guarantee."
+    },
+    {
+      "title": "Clutch pedal sticks to the floor or loses pressure: concentric slave cylinder (CSC) failure inside the bellhousing",
+      "system": "clutch/transmission",
+      "applies_to": "6MT only, 2007 and 2008. Nissan's campaign covered 2007 cars only, but 2008 cars are reported with the same failure.",
+      "symptoms": [
+        "Clutch pedal drops to the floor and stays there, or returns slowly; owners describe lifting it back up with a foot",
+        "Pedal loses pressure in stop-and-go traffic or heat and comes back after the car cools",
+        "Cannot select or leave a gear; clutch does not disengage",
+        "Clutch fluid reservoir low or empty; refilling works briefly, then the fluid is gone again",
+        "Fluid leaking from the joint between the bellhousing and the engine block",
+        "Problem returning after the slave cylinder was replaced (repeated in several NHTSA complaints)"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "The HR 6-speed uses a concentric slave cylinder mounted inside the bellhousing instead of the external slave used on earlier 350Zs. The original part fails early: a Z-specialist parts vendor attributes it to clutch-dust contamination and seal failure, a forum poster describes the body as plastic, and owners of early 2007 cars were told the part had been made incorrectly. Nissan ran Voluntary Service Campaign P7252 for the 2007 350Z 6MT clutch slave cylinder. The clutch master cylinder is also implicated: a UK buying guide says master and slave may both need replacing to cure a pedal that goes down and does not return, and dealers in several complaints replaced both.",
+      "how_to_confirm": "Check the clutch fluid reservoir level and look for fluid at the bellhousing-to-engine seam; a wet seam with a dropping reservoir points to the CSC. There is no external slave to inspect - the transmission has to come out to see or replace the CSC. If the level is not dropping but the pedal still sticks, the sources suggest looking at the master cylinder and pedal assembly as well (this is an inference from the dealer repairs they describe); follow the factory manual's clutch inspection.",
+      "fix_summary": "Remove the transmission and replace the CSC; most owners renew the clutch at the same time and many replace the master cylinder too. Owners and vendors also describe an upgraded aftermarket CSC or an external-slave conversion as alternatives. On the HR the system is bled at the CSC bleeder. Factory manual: CL (CSC pages around CL-11 to CL-16, master cylinder CL-8, pedal CL-4/CL-5), MT for transmission removal.",
+      "official_bulletins": ["NTB08-002", "NTB08-002a"],
+      "nhtsa_complaint_count": 46,
+      "confidence": "well-documented",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://www.thezstore.com/category/328/concentric-slave-issue",
+        "https://my350z.com/forum/maintenance-and-repair/585273-replacing-clutch-cylinders-csc-is-leaking-out-of-bell-housing-new-clutch.html",
+        "https://my350z.com/forum/maintenance-and-repair/528801-08-clutch-issue.html",
+        "https://my350z.com/forum/vq35hr/328151-recall-on-slave-cylinder.html",
+        "https://my350z.com/forum/2003-2009-nissan-350z/328774-recall-on-all-07-z-6-speed.html",
+        "https://my350z.com/forum/maintenance-and-repair/523170-clutch-pedal-sticks-after-release-on-07-a-2.html",
+        "https://my350z.com/forum/vq35hr/611614-2007-350z-transmission.html",
+        "https://www.carcomplaints.com/Nissan/350Z/2007/tsb/tsb-ntb08-002a.shtml",
+        "https://www.carcomplaints.com/Nissan/350Z/2007/",
+        "https://www.carcomplaints.com/Nissan/350Z/2008/clutch/power_train-clutch_assembly.shtml",
+        "https://www.pistonheads.com/news/ph-buying-guide-contents/nissan-350z-buying-guide-powertrain/32602"
+      ],
+      "notes": "This is the dominant complaint for the car: 46 of the 73 NHTSA complaints are about the clutch system (incident dates 2007-2017). By keyword pass, about 34 describe the pedal sticking/dropping/losing pressure, 17 name the slave or master cylinder or the campaign, and 4 mention fluid loss; the count of 46 also includes the noise and slipping complaints listed under the neutral-rattle issue. CAMPAIGN: local bulletin PDF NTB08-002a states campaign P7252 applied to 2007 350Z 6MT VINs JN1BZ34**7M 500002 to 552786 and JN1BZ36A*7M 650021 to 654836, and that the campaign is no longer active as of 11 August 2020 - there is no free repair available now, and 2008 cars were never in it. One complaint says the VIN range stopped just short of the owner's car. A complaint-aggregator site lists a sticking clutch and the slave cylinder among its top-three 2007 350Z problems. UNVERIFIED OWNER CLAIM (NHTSA complaint 10551028): a 'clutch orifice valve' 30589-CF00B was superseded by valve 30650-CD000 plus tube 30851-CD00A plus a clutch cover - not corroborated anywhere else; do not order parts from this. CONTRADICTION: complaints and threads disagree on whether replacing only the CSC cures the heat-related pedal drop; several say it came back with a new CSC, which is why master cylinder and aftermarket CSC upgrades are widely suggested. A forum poster also notes that a stronger aftermarket clutch can overload the standard CSC."
+    },
+    {
+      "title": "Click, pop or knock felt at the clutch pedal itself",
+      "system": "clutch/transmission",
+      "applies_to": "6MT only; reported by 2007 and 2008 HR owners",
+      "symptoms": [
+        "Click or pop from the pedal area when pressing or releasing the clutch",
+        "Notchy knock felt through the sole of the foot on every pedal stroke"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Not settled. A UK owner of a 2008 HR traced it to play at the clutch pedal's main pivot bolt in the pedal box and cured it for about 10,000 miles by greasing the bush and bolt and adding a washer; the same writer says the pedal assist spring can also be the source and is easier to reach. In a US thread in the HR section, a dealer replaced the pedal assembly and master cylinder after a slave cylinder replacement had not stopped the click, another owner fixed it by lubricating a shaft, and others (including a dealer) called the noise normal.",
+      "how_to_confirm": "Operate the pedal by hand with the engine off and feel for play or a click at the pedal pivot and assist spring. If pedal height, fluid level and clutch release are all normal, treat this noise as a separate matter from the CSC failure described in the previous issue.",
+      "fix_summary": "Lubricate and re-secure the pedal pivot and check the assist spring; a dealer in one thread replaced the pedal assembly as a unit. Access under the dash is awkward. Factory manual: CL (clutch pedal, CL-4/CL-5).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "single-source",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://350z-uk.com/topic/113544-clutch-pedal-knocking-fix-picture-heavy",
+        "https://my350z.com/forum/vq35hr/360436-clutch-pedal-click-pop-fixed.html"
+      ],
+      "notes": "Two HR sources describe the symptom, but only one identifies a cause (the pivot bolt), so the cause is single-source. Do not confuse with the pedal sticking to the floor."
+    },
+    {
+      "title": "Rattle at idle in neutral that stops when the clutch pedal is pressed",
+      "system": "clutch/transmission",
+      "applies_to": "6MT only, 2007-2008",
+      "symptoms": [
+        "Diesel-like rattle at idle in neutral with the clutch pedal up",
+        "Noise stops as soon as the clutch pedal is pressed",
+        "Loudness varies from day to day"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Disputed. In a thread about a 2008 Nismo at 22,000 miles, most posters called it normal gearbox rattle driven through the dual-mass flywheel (which is why it stops with the clutch disengaged), another 2008 owner said his started at 5,000 miles, and two posters instead blamed the release bearing or the slave cylinder. A UK buying guide says the release bearing gets noisy but keeps working for a long time. Several 2007 owners complained to NHTSA about the same kind of noise, and one says Nissan called it normal.",
+      "how_to_confirm": "Confirm the noise is only present in neutral with the pedal up and goes away with the pedal down. If it comes with pedal-pressure loss, fluid loss, slipping or grinding into gear, treat it as a clutch/CSC fault instead.",
+      "fix_summary": "No agreed fix; many owners live with it. If the transmission is out for a clutch or CSC job, that is the time to inspect the release bearing and flywheel. Factory manual: CL, MT.",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 6,
+      "confidence": "anecdotal",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/539795-car-died-barely-started-shaking-rough-idle-video-next-thread.html",
+        "https://my350z.com/forum/vq35hr/360436-clutch-pedal-click-pop-fixed.html",
+        "https://www.pistonheads.com/news/ph-buying-guide-contents/nissan-350z-buying-guide-powertrain/32602"
+      ],
+      "notes": "The first source URL opens the thread titled 'Idle rattle from my 2008 HR' (the forum redirects by thread number). The 6 NHTSA complaints (a subset of the 46 clutch complaints) describe rattling, grinding or loud clutch/throw-out noise on 2007 cars. The symptom is widely reported on HR cars; what is unproven is the cause and whether it is a defect, hence 'anecdotal'. The claim that this gearbox uses a dual-mass flywheel comes from forum posters; the local converted manual has no hit for 'dual mass'."
+    },
+    {
+      "title": "Idle surges, hunts or dips and the idle relearn will not complete, usually after throttle-body cleaning or a battery disconnect (2007 ECM software)",
+      "system": "engine",
+      "applies_to": "2007 HR in particular (owners blame the 2007 ECM software); Nissan bulletin NTB-11-019 names the 2007-2008 350Z",
+      "symptoms": [
+        "Idle hunting up and down (one owner measured 1,200-2,000 rpm) or sitting high after the throttle bodies were cleaned",
+        "Idle relearn appears to work, then the high idle returns after the next restart",
+        "Bulletin wording: engine hesitation at idle and engine speed dropping when decelerating",
+        "Low, pulsing idle around 500-600 rpm reported on a 2008"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "The HR has two electronic throttle bodies and the ECM stores a learned idle airflow. Cleaning the throttle bodies (or losing battery power) changes the airflow relative to what the ECM has learned, and the relearn must then be completed. Several 2007 owners found the relearn would not hold however often it was repeated and concluded the 2007 ECM software has an idle-relearn bug; they were cured by a software update, in some cases only by having a tuner load 2008 software. Owners are emphatic that the throttle bodies themselves are normally not faulty.",
+      "how_to_confirm": "Check the history: did the symptom start right after throttle-body cleaning, battery disconnect or ECM work? Carry out the three factory learning procedures in order - accelerator pedal released position learning, throttle valve closed position learning, then idle air volume learning - with every precondition in the manual met (owners stress a fully warm engine, good battery voltage and electrical loads off). If the relearn repeatedly fails or does not survive a restart on a 2007, the ECM software level is the next suspect; ask a Nissan dealer to check the car against bulletin NTB-11-019.",
+      "fix_summary": "Complete the idle learning procedures (EC section, around EC-72 to EC-78 in the local conversion). If that will not hold on a 2007, owners report the cure is updated ECM software: the latest Nissan software for some, and for others only 2008 software loaded by a tuner. Do not buy replacement throttle bodies as a first step.",
+      "official_bulletins": ["NTB-11-019"],
+      "nhtsa_complaint_count": 0,
+      "confidence": "well-documented",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/572528-2007-350z-idle-surging-i-know-2.html",
+        "https://my350z.com/forum/forced-induction/624626-2007-hr-ecu-vs-2008-hr-idle-issue-fix-forced-induction.html",
+        "https://my350z.com/forum/maintenance-and-repair/625432-throttle-body-clean-surging-high-idle-idle-hunt-my-experience.html",
+        "https://my350z.com/forum/maintenance-and-repair/553913-idle-air-re-learn-not-being-remembered-3.html",
+        "https://www.carcomplaints.com/Nissan/350Z/2007/tsb/tsb-ntb-11-019.shtml"
+      ],
+      "notes": "The local bulletin file has only the one-line NHTSA summary of NTB-11-019 (dated 2011-02-28, NHTSA ID 10037979); its service procedure was not available to read, so what the bulletin tells the dealer to do is NOT confirmed here. Owner-reported software identifiers (unverified): a Nissan revision for the 2007 HR from EV11A to EV11C; one 2007 Nismo ECM moved by a tuner from EV12C to a 2008 file EV52D. CONTRADICTIONS: one 2007 owner got the relearn to work with salvaged throttle bodies and no reflash; one owner fixed a non-holding relearn by leaving the battery disconnected overnight while another said that should not be needed; two owners say the newest 2007 software did not fix their cars and only 2008 software did. One owner pulled injector connectors to get the idle low enough to start the relearn - an improvised method, not a factory step. The relearn thread (553913) does not state the cars' model years."
+    },
+    {
+      "title": "Fuel tank slow or hard to fill; pump nozzle keeps clicking off",
+      "system": "fuel",
+      "applies_to": "all 2007-2008 HR; Nissan bulletin NTB17-030 covers 2003-2009 350Z",
+      "symptoms": [
+        "Filling nozzle shuts off repeatedly before the tank is full",
+        "Tank hard to fill beyond about half; owners report it stopping at a quarter, half or three-quarters",
+        "Fuel has to be trickled in slowly"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "The tank cannot vent while being filled. Nissan bulletin NTB17-030 traces it to the vent line between the fuel tank and the EVAP canister: if smoke fed into the EVAP service port (with the canister vent control valve commanded closed) does not come out of the open filler neck, the vent line is at fault. Owners of earlier cars describe a Nissan repair that fits a metal piece onto a valve inside the tank.",
+      "how_to_confirm": "Reproduce it at a pump. The bulletin's test is a smoke test: reduce fuel to a quarter tank or less, feed smoke into the EVAP service port, close the canister vent control valve with a scan tool active test, remove the fuel cap and see whether smoke comes out of the filler tube. NO smoke at the filler neck = the vent line is blocked, the bulletin applies. Smoke comes out of the filler neck = the bulletin does not apply and the rest of the EVAP system needs normal diagnosis.",
+      "fix_summary": "Per NTB17-030: if the vent line is part of the tank assembly, the fuel tank is replaced; otherwise the vent tube assembly alone is replaced. Factory manual: FL (fuel tank), EC (EVAP system).",
+      "official_bulletins": ["FE-08-003", "NTB17-030"],
+      "nhtsa_complaint_count": 2,
+      "confidence": "well-documented",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/2003-2009-nissan-350z/628563-2005-z-takes-two-forevers-to-fill-the-tank.html"
+      ],
+      "notes": "CONFIRMED LOCALLY: bulletin PDF NTB17-030 (March 20, 2017) lists '2003 - 2009 350Z (Z33)' as an applied vehicle and describes itself as an emission warranty coverage enhancement; FE-08-003 (2008-08-22) is the earlier one-line bulletin about a tank that is hard to fill past half. Two 2007-car NHTSA complaints describe it (ODI 10548951 and 11412761). The forum thread is a 2005 car: one owner fixed his by fitting the in-tank metal cover himself, and a poster says Nissan had extended coverage to 15 years - that figure is a forum statement, so check coverage with a dealer rather than assuming it. CONTRADICTION: the bulletin read locally blames the tank-to-canister vent line; owners describe an earlier in-tank fix; neither points first at the canister vent control valve. An earlier bulletin number (NTB08-082) appeared only in search results and was not read."
+    },
+    {
+      "title": "Fuel starvation (stumble or cut-out) in long, hard right-hand corners with a part-full tank",
+      "system": "fuel",
+      "applies_to": "Z33 chassis in general (tank design, not engine); reported on track or on long fast ramps, not in normal street driving",
+      "symptoms": [
+        "Engine stumbles or cuts mid-corner or at corner exit in sustained right-hand turns",
+        "Happens with the tank anywhere from about a quarter to three-quarters full depending on grip and corner length",
+        "Avoided by carrying more fuel"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Under sustained lateral load to the right, the fuel pump pickup is starved. A UK club thread about the 370Z describes a saddle-shaped tank with an internal transfer pipe; 350Z track drivers describe the same behaviour and one vendor says the 370Z suffers it far more than the 350Z.",
+      "how_to_confirm": "Note fuel level, corner direction and duration when it happens. A cut that only occurs in long right-handers with a part-full tank, and not with a full tank, is consistent with this trait rather than a failing pump.",
+      "fix_summary": "Keep the tank fuller for track use. Track cars add a surge tank or a second transfer pump. Not a repair item on a street car. Factory manual: FL for tank and pump layout.",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "anecdotal",
+      "inferred_from_other_models": true,
+      "sources": [
+        "https://my350z.com/forum/autocross-road/556381-does-anybody-experience-fuel-starvation-in-right-handers.html",
+        "https://my350z.com/forum/autocross-road/590134-fuel-starvation-issues-2.html",
+        "https://my350z.com/forum/2003-2009-nissan-350z/624495-what-are-the-symptoms-of-fuel-starvation.html",
+        "https://350z-uk.com/topic/123290-fuel-starvation-on-track"
+      ],
+      "notes": "INFERRED FOR THE HR: none of the posters states a 2007-2008 HR; one is a 2003 car, the others do not give a year, and the saddle-tank explanation was read on a 370Z thread. It is included because several independent track drivers describe it on the Z33 and the local converted manual (FL section) shows the 2007 car has a main and a sub fuel level sensor unit, which fits a two-sided tank. One poster notes a vendor's surge solution was designed for the 370Z and untested on the 350Z."
+    },
+    {
+      "title": "Fuel gauge reads empty or wrong; P0461",
+      "system": "fuel",
+      "applies_to": "Reported on 2003-2004 350Zs; the 2007 has the same two-sender arrangement per the local manual, but no 2007-2008 report was found",
+      "symptoms": [
+        "Gauge reads empty, or shows half when the tank is full",
+        "Low-fuel light on and distance-to-empty blank",
+        "Check-engine light with P0461"
+      ],
+      "trouble_codes": ["P0461"],
+      "likely_cause": "The tank has two level senders (per a forum poster: one on the fuel pump assembly and one behind the driver's seat, wired in series), so a fault in either sender or its wiring upsets the gauge. In the one solved case the sender wiring, reached by removing the subwoofer, was found torn in half and repairing the wires fixed the gauge.",
+      "how_to_confirm": "Follow the factory manual's fuel level sensor checks for both sender units and inspect the wiring and connectors at each sender before buying parts; in the solved case a new fuel pump had already been fitted without curing it.",
+      "fix_summary": "Repair the wiring or replace the failed sender unit. Factory manual: FL (fuel level sensor unit, main and sub, around FL-4 to FL-10), EC-492 (P0461), DI (fuel gauge / combination meter).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "anecdotal",
+      "inferred_from_other_models": true,
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/620563-350z-fuel-gauge-reads-empty.html",
+        "https://my350z.com/forum/maintenance-and-repair/620996-p0461-fuel-level-sensor-circuit.html"
+      ],
+      "notes": "INFERRED: both threads are earlier cars (2004 and 2003). The local 2007 manual lists P0461 'FUEL LEVEL SENSOR' and a sub fuel level sensor unit, so the layout applies, but treat this as a diagnostic pointer rather than a known 2007-2008 weak point."
+    },
+    {
+      "title": "Radiator plastic top tank cracks or bursts",
+      "system": "cooling",
+      "applies_to": "all 2007-2008 HR with the original radiator",
+      "symptoms": [
+        "Sudden coolant loss, sometimes with one or two loud pops",
+        "Visible crack along the top plastic tank of the radiator with coolant on top of it",
+        "Overheating shortly afterwards if driven; one owner could not see the leak source at first"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "The original radiator's plastic top tank cracks; the owners suspect age-related brittleness. They report it letting go without any earlier overheating: a 2008 at about 78,000 miles, another HR at 76,000 miles, and a 2008 HR that began overheating with a crack found at the top of the radiator.",
+      "how_to_confirm": "With the engine cold, inspect the top tank and its seam for cracks and coolant residue. Use the factory manual's cooling system leak check if the leak cannot be seen.",
+      "fix_summary": "Replace the radiator (owners used a new OEM unit or an aluminium aftermarket one) and refill the cooling system. One poster points out that the water pump is unrelated to this failure. Factory manual: CO (radiator around CO-13 to CO-17, coolant refill).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "well-documented",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/vq35hr/617125-radiator-blew.html",
+        "https://my350z.com/forum/2003-2009-nissan-350z/628289-overheating-issue-help-please-08-hr.html"
+      ],
+      "notes": "Two separate HR threads, four owners in total (one of them only says it happened to him too and guesses it is an HR trait). Small sample: this meets the two-source rule but is not backed by any Nissan document."
+    },
+    {
+      "title": "Radiator cooling fan motor stops working",
+      "system": "cooling",
+      "applies_to": "2007 HR (Nissan's customer letter covers some 2004-2007 350Z); 2008 is not named in the letter",
+      "symptoms": [
+        "Coolant temperature climbing in stop-and-go traffic",
+        "A/C blowing warm intermittently",
+        "One fan not spinning or not running properly",
+        "Vehicle speed limited by the engine's protection logic when coolant temperature gets too high"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Failure of the electric radiator fan motor. A Nissan customer letter reproduced by an owner says the fan motor on some 2004-2007 350Zs can stop working and raise coolant temperature, and that Nissan extended warranty coverage on the fan motor to 84 months/80,000 miles. A UK buying guide warns that fans on HR cars can stop working. A 2007 owner told NHTSA the fan failed twice.",
+      "how_to_confirm": "Check whether both fans run when the engine is hot. The factory manual's IPDM E/R auto active test (PG-20/PG-21) drives the fans directly. If one does not run, test that motor on its own and check its fuses and connector before condemning it. In a 2004 case the fans were fine and the fault was in the IPDM (the under-hood power module that switches the fans); swapping the two fan connectors showed the fault stayed with the car side rather than the motor.",
+      "fix_summary": "Replace the failed fan motor (or fan assembly), or repair the control side if the motor tests good. Factory manual: CO (cooling fan, around CO-21), EC (cooling fan control and P1217 engine over-temperature diagnosis around EC-543), PG (IPDM E/R).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 1,
+      "confidence": "well-documented",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/350z-roadster/553912-nissan-consumer-affairs-radiator-fan-motors.html",
+        "https://www.pistonheads.com/news/ph-buying-guide-contents/nissan-350z-buying-guide-powertrain/32602",
+        "https://my350z.com/forum/maintenance-and-repair/596183-cooling-fans-not-working-bad-ipdm.html"
+      ],
+      "notes": "The extended coverage ran out long ago (84 months), so it is a paid repair now; posters also found no recall or bulletin number for it, and none is in the local bulletin list. The owner who posted the letter had a 2004 car and paid about $900 for the fan repair. NHTSA complaint ODI 11048552 (2007 car) is the fan failing twice. P1217 exists in the 2007 manual but no source tied a stored code to this failure, so no code is listed."
+    },
+    {
+      "title": "Plastic heater-hose connector cracks and dumps coolant (reported on HR-era G35/G37, not confirmed on the 350Z)",
+      "system": "cooling",
+      "applies_to": "Inferred from 2008 G35 sedan and 2009 G37; not documented on a 2007-2008 350Z",
+      "symptoms": [
+        "Sudden coolant smell and fogging windscreen, temperature gauge rising",
+        "Cloud of white smoke/steam behind the car",
+        "Coolant leak at a plastic joint in the heater hoses"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "On the Infiniti V36 cars a plastic union in the heater hose breaks; owners there replace it with a metal fitting.",
+      "how_to_confirm": "Inspect the heater hoses for any plastic connector and for coolant residue around it. If the 350Z has no such plastic connector, this item does not apply.",
+      "fix_summary": "Replace the connector (G35/G37 owners fit an aluminium one) and refill the coolant. Factory manual: CO (heater hose shown around CO-28), ATC-112.",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "anecdotal",
+      "inferred_from_other_models": true,
+      "sources": [
+        "https://g35driver.com/forums/v36-general-tech-questions/463546-coolant-hose-rupture-2.html"
+      ],
+      "notes": "INFERRED ONLY: the single source is an Infiniti forum (2008 G35 sedan, 2009 G37). Whether the 350Z HR uses the same plastic connector was not confirmed on any fetched page. Use only as an inspection prompt when chasing an unexplained coolant leak."
+    },
+    {
+      "title": "Accessory drive belt shreds early; play in the idler or auto-tensioner pulley",
+      "system": "engine",
+      "applies_to": "2007-2008 HR (owner reports in one long thread)",
+      "symptoms": [
+        "Belt found shredded into threads, a rib stripped off, or the belt thrown off completely, at mileages from about 4,000 to 22,000",
+        "Belt squeal and wear on the inside edge",
+        "Wobble in the smooth idler pulley or the auto-tensioner pulley with the belt off"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Not established. Posters blame a tensioner that does not sit square, worn idler or tensioner pulley bearings, or pulley misalignment; one owner whose belt lost a rib found no pulley wobble at all. One poster says Nissan released an updated HR auto-tensioner, but gives no part number.",
+      "how_to_confirm": "Inspect the belt for missing ribs, fraying and edge wear. With the belt off, check every pulley by hand for wobble or roughness, and check that the tensioner sits flush and the belt runs in the correct grooves.",
+      "fix_summary": "Replace the belt and any pulley or tensioner with play; several owners fitted an aftermarket belt and reported no further trouble at the time of posting. Factory manual: EM (drive belts and auto-tensioner, EM-12 to EM-14), MA.",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "single-source",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/479110-what-causes-premature-serpentine-belt-tears.html",
+        "https://my350z.com/forum/maintenance-and-repair/479110-what-causes-premature-serpentine-belt-tears-2.html"
+      ],
+      "notes": "One thread, two pages. The same thread also has several HR owners whose original belts were still fine at 30,000-52,000 miles, so this is not universal. The 'updated tensioner' statement is uncorroborated. One poster says the HR has two idler pulleys."
+    },
+    {
+      "title": "High oil temperature on track days; car drops into limp mode (no factory oil temperature gauge)",
+      "system": "engine",
+      "applies_to": "2007-2008 HR used on track or driven hard in hot weather; one detailed report, on a 5AT car",
+      "symptoms": [
+        "After several hard laps on a very hot day the car would not rev past about 3,000 rpm and (automatic) would not change gear",
+        "Coolant gauge still reading normal in the middle",
+        "Car normal again after cooling down"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Posters attribute it to oil (and on the automatic, transmission fluid) temperature triggering a protection strategy; the coolant gauge does not show it. HR owners logging with a scan tool see oil at about 100 C in normal driving, and the car has no factory oil temperature gauge.",
+      "how_to_confirm": "The HR has an engine oil temperature sensor that owners read with a phone app and OBD adapter; log oil temperature during the kind of driving that triggers the problem and read stored codes afterwards (in the reported case no scan was done, so the cause was never proven).",
+      "fix_summary": "For track use, owners fit an engine oil cooler (with a thermostat) and on automatics a transmission cooler. Factory manual: EC (engine oil temperature sensor, around EC-352), LU.",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "single-source",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/vq35hr/443517-problem-i-had-at-the-track.html",
+        "https://my350z.com/forum/vq35hr/399387-hr-oil-temp.html",
+        "https://my350z.com/forum/vq35hr/618537-oil-galley-gaskets-idle-oil-pressure.html"
+      ],
+      "notes": "Temperatures quoted in the threads (for example an estimate of about 300 F, or one poster's 150 C) are posters' guesses or their own cars, not measurements from the affected car and not factory limits. The statement that an oil cooler is a must for the HR is one poster's opinion; another poster considers readings under about 125-130 C nothing to worry about. A shop in the thread suspected the throttle bodies instead. No source says a cooler is needed for street driving."
+    },
+    {
+      "title": "Isolated sensor codes on HR cars: cam position sensor P0345 and bank-2 air flow sensor P010C (no established pattern)",
+      "system": "engine",
+      "applies_to": "2007 HR owner reports; one unresolved thread each",
+      "symptoms": [
+        "P0345 with hard starting and an idle that rises and falls as if about to stall",
+        "P010C appearing right after the intake tubes were removed and refitted"
+      ],
+      "trouble_codes": ["P0345", "P010C", "P0102"],
+      "likely_cause": "Unknown in both cases. The P0345 owner had already replaced two cam sensors without a fix and found the other two sensors were a different type. The P010C owner had just disturbed the intake and its connectors; a later poster linked a Nissan bulletin covering P010C/P0102 on 2007-and-later Nissans and suggested it had been addressed in dealer scan-tool software.",
+      "how_to_confirm": "Diagnose from the factory manual's DTC pages rather than by swapping sensors: EC-394 for P0340/P0345 and around EC-208 for the bank-2 mass air flow sensor codes. Check connectors and wiring first, especially after any intake or engine work. Remember that P0011/P0021 together with low oil pressure point to the gallery gaskets, not to sensors.",
+      "fix_summary": "No pattern fix. Where a sensor is proven faulty, owners on these forums recommend genuine sensors bought from a trusted seller and distrust marketplace listings. Factory manual: EC.",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "anecdotal",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/576283-2007-dual-throttle-body-350z-p0345-code.html",
+        "https://my350z.com/forum/maintenance-and-repair/544030-p010c-code.html",
+        "https://my350z.com/forum/2003-2009-nissan-350z/623161-2008-350z-hr-codes-p0300-p0011-p0021.html",
+        "https://my350z.com/forum/2003-2009-nissan-350z/628547-camshaft-position-sensor-troubles-p0340-and-p0345-new-post.html"
+      ],
+      "notes": "Included mainly so the assistant does NOT present cam, crank or air flow sensor failure as a known HR weak point: no source established one. The genuine-sensor advice comes partly from a 2005 DE thread. Local bulletin NTB05-080A is a one-line 'airflowmeter service' entry with no readable content. The local manual's code index has separate bank-1 and bank-2 air flow sensor codes (P0102/P0103 and P010B/P010C/P010D)."
+    },
+    {
+      "title": "Clicking from the rear axle when pulling away or reversing",
+      "system": "driveline",
+      "applies_to": "Z33 chassis; one explicit 2008 coupe report plus earlier-model reports",
+      "symptoms": [
+        "Click from a rear wheel when moving off from a stop",
+        "Click when reversing or changing between forward and reverse",
+        "Can be one side only"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Movement at the rear drive shaft (axle) splines in the wheel hub; owners cure it by greasing the splines, and one attributes it to the axle nut working loose. Owners treat it as an annoying noise rather than a safety or reliability problem.",
+      "how_to_confirm": "Reproduce it by gently moving off forwards and backwards and locate which rear wheel it comes from.",
+      "fix_summary": "Owners' procedure: remove the axle nut, free the drive shaft from the hub (the fuller version removes the shaft and refits it turned half a turn from its original position), clean and re-grease the splines (they name Molykote M77 or a heavy grease), then refit. The owner following Nissan's earlier-model bulletin says it calls for a new nut, washers, bolts and cotter pin. Tighten to the factory specification. Owners warn not to hammer on the threaded end of the shaft. Factory manual: RAX (rear drive shaft, around RAX-5 to RAX-10).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "single-source",
+      "inferred_from_other_models": true,
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/554750-wtf-rear-axle-clicking-sound.html",
+        "https://my350z.com/forum/engine-drivetrain-and-forced-induction-diy/428639-clicking-noise-from-rear-axle.html"
+      ],
+      "notes": "CONFIRMED ON AN HR-ERA CAR: one 2008 coupe thread. The repair detail comes from a DIY thread on a 2003 car, whose author cites Nissan bulletin NTB04-065b for earlier models; that bulletin is NOT in the local 2007 350Z bulletin list and was not read, so the procedure here is the owners' version. The noise can come back: one owner re-greased and still had it on one side; another got about two years from simply re-tightening the nut."
+    },
+    {
+      "title": "Rear differential mounting bushing (fluid-filled, in the rear subframe) splits and leaks",
+      "system": "driveline",
+      "applies_to": "Z33/V35 chassis; one explicit 2008 350Z report plus undated 350Z and G35 reports",
+      "symptoms": [
+        "Dark fluid or dried residue running down from the bushing onto the differential cover, sometimes onto the exhaust",
+        "Banging from the rear over hard bumps (one owner); extra vibration from the rear (another)",
+        "Often no change in how the car drives"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "The rear differential's mounting bushing in the rear subframe is fluid-filled; when it fails the fluid leaks out. G35 owners state it is the only fluid-filled bushing on the chassis.",
+      "how_to_confirm": "Look at the differential cover and the bushing above it for a wet or dried dark trail, and press on the differential to see how much give is left in the bushing. Do not assume the residue is the bushing without checking the differential itself: in one thread the leak was a cracked differential cover.",
+      "fix_summary": "Nissan does not sell the bushing on its own (dealers quote a complete rear subframe/crossmember); owners instead fit aftermarket polyurethane or solid bushings, which needs the rear end lowered and adds some noise. Factory manual: RFD (rear final drive removal, RFD-17), RSU (rear suspension member, RSU-17).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "single-source",
+      "inferred_from_other_models": true,
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/582197-rear-diff-bushing-leaking-blown-2008-350z.html",
+        "https://my350z.com/forum/maintenance-and-repair/497272-blown-rear-diff-bushing.html",
+        "https://g35driver.com/forums/brakes-suspension/420471-does-look-like-torn-compression-rod-bushing.html",
+        "https://my350z.com/forum/maintenance-and-repair/413386-leaking-diff-and-rear-axle-clicking.html"
+      ],
+      "notes": "Only the first thread is explicitly a 2008 car (dealer quoted about $1,300 for a subframe). Urgency is disputed: a dealer tech called it not a major problem, some owners drove and tracked for a long time on a failed bushing, while others warn it loads the remaining mounts and axles. Packing the failed bushing with sealant was suggested by one poster and rejected by another."
+    },
+    {
+      "title": "Front compression rod bushings tear",
+      "system": "suspension/steering",
+      "applies_to": "Z33/V35 chassis generally; a parts listing covers the 350Z 2003-2008, but no thread explicitly about a 2007-2008 car was found",
+      "symptoms": [
+        "Clunk from the front suspension",
+        "Front-end rattle; light vibration at motorway speed",
+        "Visibly torn or off-centre rubber at the front compression rod bushing"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "The rubber bushing of each front compression rod tears.",
+      "how_to_confirm": "With the front raised, inspect the bushing for torn rubber or a centre that has shifted fully to the top or bottom instead of sitting centred. Before blaming it for a clunk, also check ball joints and engine mounts: in one thread a clunk when pulling away in first gear was a torn engine mount, and an earlier click was worn ball joints.",
+      "fix_summary": "Replace the complete compression rod (which comes with new bushing and ball stud), or press in a new bushing; owners say dealers normally replace the whole rod. Expect seized fasteners on older cars. Factory manual: FSU (compression rod, FSU-16/FSU-17).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "anecdotal",
+      "inferred_from_other_models": true,
+      "sources": [
+        "https://my350z.com/forum/brakes-and-suspension/459227-tearing-front-compression-rod-busings-what-are-my-options.html",
+        "https://my350z.com/forum/brakes-and-suspension/539088-compression-rod-bushing-replacement-part-numbers.html",
+        "https://g35driver.com/forums/brakes-suspension/420471-does-look-like-torn-compression-rod-bushing.html",
+        "https://my350z.com/forum/brakes-and-suspension/485561-compression-rod-problems.html",
+        "https://my350z.com/forum/2003-2009-nissan-350z/629625-clunk-compression-rod.html"
+      ],
+      "notes": "INFERRED FOR 2007-2008: widely discussed on the chassis, but the threads either give no model year or are earlier cars/G35s. PART NUMBERS AS POSTED (one thread; the first looks mistyped and the dealer gave a different number, so verify by VIN): rod '5457-CD00L' versus dealer '54468-CD00C'; bushing '5457-AC70A'; Nismo bushing 54570-Z33V35. An Infiniti bulletin ITB08-013a was cited by a G35 owner; it is not in the local Nissan list and was not read. CONTRADICTION: G35 posters state these bushings are NOT fluid-filled, yet one poster in the same thread says his failed bushing leaked thick black liquid and the dealer took that as proof of failure - so residue at the bushing is not a reliable test either way."
+    },
+    {
+      "title": "Wheel bearing / hub assembly noise",
+      "system": "suspension/steering",
+      "applies_to": "One 2007 NHTSA complaint; forum detail is from a 2005 car",
+      "symptoms": [
+        "Rhythmic 'whomp' or hum that starts around 45 mph and speeds up with road speed",
+        "Vibration from one corner; car drifting",
+        "Noise unchanged by tyre balancing"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Worn wheel bearing in the hub assembly. Forum members say the bearings fail fairly regularly on this chassis and can be noisy while showing little play.",
+      "how_to_confirm": "Raise each corner, spin the wheel by hand and feel for roughness through the knuckle or suspension. Also check tyres for inner-edge wear and get the alignment checked, since those were raised in the same case.",
+      "fix_summary": "Replace the affected hub/bearing: in the forum case the fronts were replaced as hub/bearing assemblies while the rear bearings had to be pressed. Only the failed side needs doing. Factory manual: FAX (front wheel hub, FAX-4), RAX (rear wheel hub, RAX-6).",
+      "official_bulletins": ["NTB10-126C"],
+      "nhtsa_complaint_count": 1,
+      "confidence": "single-source",
+      "inferred_from_other_models": true,
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/572989-front-wheels-whomp-noise.html"
+      ],
+      "notes": "The 2007-specific evidence is one NHTSA complaint (ODI 10249526: rear hub assembly repaired, then a front bearing weeks later, on a nearly new car). The forum case is a 2005 at about 90,000 miles. Aftermarket part numbers quoted there (MOOG 513268 front, 512346 rear) are for that 2005 car and unverified for 2007. Local bulletin NTB10-126C is a general Nissan bulletin titled wheel bearing collision damage, listed only because it is the one wheel-bearing bulletin in the local file."
+    },
+    {
+      "title": "Power window: glass does not drop/raise when the door opens and closes, auto-up fails, or the motor is failing",
+      "system": "body/electrical",
+      "applies_to": "all 2007-2008 (the door glass drops slightly when the door is opened and should rise again when it is closed)",
+      "symptoms": [
+        "Glass drops slightly when the door is opened but does not go back up when it is closed",
+        "One-touch auto up/down stops working",
+        "Window lowers on its own when the door release is pulled",
+        "Window will not go up or down"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Either the window motor has lost its learned positions (for example after glass or motor work) and needs the factory reset, or the motor itself is failing. A forum regular says the same weak motor design was used across the 350Z and G35.",
+      "how_to_confirm": "Do the factory reset first. It uses a small reset switch on the window motor itself, reached with the door trim off, and must be done exactly as written with the door switch held closed. If the reset does not restore indexing and auto-up, the motor is the next suspect; one 2007 owner found a new window switch made no difference.",
+      "fix_summary": "Reset per the factory manual (GW-52/GW-53 in the local conversion); replace the window motor if the reset fails, then reset again and check glass fit. Factory manual: GW.",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 2,
+      "confidence": "well-documented",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/2003-2009-nissan-350z/618590-2007-350z-window-issues.html",
+        "https://my350z.com/forum/maintenance-and-repair/464510-2008-window-motor-reset-procedure.html",
+        "https://www.350z-uk.com/topic/125104-350z-window-motor-regulator-replacement/"
+      ],
+      "notes": "NHTSA complaints ODI 10860640 (window motor failing) and 11412761 (window would not go up or down) are 2007 cars. In both forum cases the reset alone did NOT cure the problem (one was after non-genuine glass had been fitted), so do not promise that the reset fixes it. A UK guide describes a simpler hold-the-switch calibration after fitting a new motor; the local factory manual page describes the reset-switch method, so follow the manual. A 2007 owner refers to a Nissan window motor bulletin; none is in the local 2007 list."
+    },
+    {
+      "title": "Airbag warning light flashing / passenger airbag shown OFF: occupant classification system (OCS) in the passenger seat",
+      "system": "body/electrical",
+      "applies_to": "all 2007-2008 (coupe and roadster); NHTSA recall 08V521000 covers certain vehicles",
+      "symptoms": [
+        "Airbag warning light on or flashing",
+        "Passenger airbag OFF indicator lit",
+        "Dealer diagnosis of a faulty passenger seat sensor or seat cushion"
+      ],
+      "trouble_codes": ["B1018"],
+      "likely_cause": "The occupant classification system control unit is in the front passenger seat cushion. Under NHTSA recall 08V521000 (2007-2008 350Z and 350Z Roadster among others), a component (varistor) in the OCS control unit may be out of specification and interrupt the signal to the airbag control unit, suppressing the passenger airbag.",
+      "how_to_confirm": "Check the car's VIN for open recall 08V521000 with a Nissan dealer first. Read the airbag system codes with a scan tool that can access SRS and follow the factory manual's SRS diagnosis and its SRS precautions.",
+      "fix_summary": "Under the recall, the dealer tests the OCS signal and, if necessary, replaces the passenger seat cushion (which contains the OCS hardware). Owners whose cars were not covered were quoted for the same seat parts at their own cost. Factory manual: SRS (occupant classification system around SRS-52, DTC list including B1018 at SRS-32), SE.",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 10,
+      "confidence": "well-documented",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://carcomplaints.com/Nissan/350Z/2007/recalls/occupant-classification-system-control-unit-08v521000.shtml",
+        "https://www.cars.com/articles/2007-2009-nissan-passenger-sensor-issue-1420683403781"
+      ],
+      "notes": "CONFIRMED LOCALLY: recall 08V521000 (report received 2008-10-07, recall began November 4, 2008, 204,361 vehicles) is in the local NHTSA file. 10 of the 73 complaints are an airbag light or passenger sensor fault; several say the dealer told them their car was not in the recall, and one was quoted $2,630 plus tax for a seat assembly (ODI 10622121). One complaint reports code B1018 (ODI 11457114); the local manual lists B1018 in the SRS code table. A cars.com article dated 2016 summarises the campaign bulletin (No. 08-095D): the varistor in the passenger seat cushion is inspected and the cushion replaced free of charge, and it lists the 2007 and 2008 350Z. Three further airbag complaints are different events: two unintended side/curtain deployments (one attributed by Nissan to an impact under the car) and one non-deployment in a deer strike. Related general bulletins in the local list: NTB00042D (seat trim changes affect side airbags/OCS) and NTB08055C (SRS precautions). The recall itself is not an entry in the local bulletin file, so 'official_bulletins' is empty."
+    },
+    {
+      "title": "Original alloy wheels crack at the spokes (slow leaks, then possible spoke fracture)",
+      "system": "suspension/steering",
+      "applies_to": "2007-2008 with original equipment alloy wheels; NHTSA tied the wheel separations it investigated to wheels re-chromed by aftermarket shops",
+      "symptoms": [
+        "Repeated low tyre pressure warning with no cause found",
+        "Visible cracks in the wheel, especially where the spokes meet the hub or the rim",
+        "Grinding noise followed by the wheel breaking apart at low speed; in one complaint a rear wheel broke and the tyre left the car on a motorway"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "NHTSA investigation EA07-005 (wheel separation due to spoke fracture) found that every separation it identified involved wheels that had been chrome-plated by aftermarket shops, that the plating changed the metal's properties, and that no defect was identified in the original Nissan wheels. Nissan bulletin NTB92123D says aftermarket chroming of Nissan alloy wheels is not approved. Against that, one 2007 owner reports an untouched original wheel cracking at about 18,000 miles.",
+      "how_to_confirm": "Clean each wheel and inspect the spokes, especially at the hub and rim ends, under good light. Find out whether the wheels were ever re-chromed. A wheel that keeps losing pressure should be checked for cracks.",
+      "fix_summary": "Replace any cracked wheel. Never have original alloy wheels chrome-plated. Factory manual: WT (road wheel, around WT-5 to WT-8).",
+      "official_bulletins": ["NTB92123D"],
+      "nhtsa_complaint_count": 3,
+      "confidence": "well-documented",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/wheels-and-tires/459558-oem-cracked-wheels.html"
+      ],
+      "notes": "CONFIRMED LOCALLY: investigation EA07005 (opened 2007-04-03, closed 2008-08-04, no recall) and bulletin NTB92123D (PDF read: applies to all models). Three 2007-car complaints: ODI 11163144 (rear wheel broke away at speed), 10452249 (three of four rims cracked, found while chasing a low-pressure light), 10369611 (front wheel broke at about 46,800 miles, others cracked). CONTRADICTION: NHTSA and Nissan put the failures down to aftermarket chroming; some owners report cracks in wheels they say were never refinished. There is no wheel recall."
+    },
+    {
+      "title": "Tyre pressure warning light: failed wheel sensor or non-original wheels",
+      "system": "suspension/steering",
+      "applies_to": "2007-2008 (the local manual has a low tyre pressure warning system section)",
+      "symptoms": [
+        "Low tyre pressure warning light on",
+        "Warning returning after the dealer reset the sensor",
+        "Light on after non-original wheels and tyres were fitted"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "A failed wheel-mounted pressure sensor (transmitter), or wheels fitted without working, registered sensors. Nissan's general bulletins in the local list also cover radio interference, sensor leaks, sensor registration when wheels are moved between cars, and sensors damaged during tyre fitting.",
+      "how_to_confirm": "Set the pressures, then follow the factory manual's low tyre pressure warning system diagnosis to find which transmitter is not reporting. Check for cracked wheels as well (see the wheel-crack issue): one owner's repeated low-pressure light turned out to be cracked rims.",
+      "fix_summary": "Replace the faulty transmitter and carry out the ID registration procedure. Factory manual: WT (low tyre pressure warning system, ID registration around WT-21 to WT-33).",
+      "official_bulletins": ["NTB13088A", "NTB-09-101", "NTB15060"],
+      "nhtsa_complaint_count": 2,
+      "confidence": "single-source",
+      "inferred_from_other_models": false,
+      "sources": [],
+      "notes": "LOCAL EVIDENCE ONLY (no web page was read for this): complaint ODI 10552424 (2007 roadster, rear sensor failed at about 41,000 miles and the fault returned after resets) and ODI 10233650 (light on because the car had non-original wheels and tyres). The three bulletins are general Nissan documents in the local 2007 350Z list, not 350Z-specific defect notices. Low priority."
+    },
+    {
+      "title": "Roadster soft top stops part-way or will not latch: 5th bow motor/regulator",
+      "system": "body/electrical",
+      "applies_to": "roadster only",
+      "symptoms": [
+        "Top slows near the end of folding and has to be pushed down by hand",
+        "On closing, the rear section (5th bow) does not latch onto the frame, leaving a gap",
+        "Windows drop and latches click but the top does not move; top warning light stays on",
+        "Gets progressively worse until the top will not operate at all"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "Failure of the 5th bow motor/regulator. Owners call it the weak link of the roof mechanism; a poster compares it to a window motor whose brushes wear out.",
+      "how_to_confirm": "Ask first at which stage it stalls: stopped with the storage lid open or the roof half way is NOT this motor, see the sheet Soft top stops at one step. Check the fuse and relay first. A newly fitted top fabric can be tight until it has stretched. Follow the factory manual's soft top diagnosis to separate the 5th bow drive from the other roof motors.",
+      "fix_summary": "Replace the 5th bow motor/regulator. Elastic-strap add-ons did not fix it for two owners. Factory manual: RF (soft top, 5th bow pages from about RF-12).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "single-source",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/2003-2009-nissan-350z/628237-2007-nissan-350z-roadster-convertible-top-problems.html",
+        "https://my350z.com/forum/350z-roadster/315007-convertible-top-problem.html",
+        "https://www.carcomplaints.com/Nissan/350Z/2007/"
+      ],
+      "notes": "One thread is explicitly a 2007 roadster; the second (2007-2009 posts) does not give model years. Owner-reported part number and prices from 2008: 5th bow motor 97100-CE41A at about $691, about $1,100-$1,300 fitted at a dealer (verify the number by VIN). A complaint-aggregator site lists a different roadster problem - a cut in the convertible top - as its number-two 2007 350Z issue; that was not researched further. Not relevant to a coupe."
+    },
+    {
+      "title": "Rear hatch gas struts go weak (coupe)",
+      "system": "body/electrical",
+      "applies_to": "coupe; model year not stated in the source",
+      "symptoms": [
+        "Hatch will not stay up, or drops after a couple of seconds",
+        "Hatch no longer pops up when released",
+        "Worse in cold weather; hatch can fall on the user"
+      ],
+      "trouble_codes": [],
+      "likely_cause": "The gas struts that hold the hatch up stop holding. One owner with a large aftermarket spoiler notes how heavy his hatch is.",
+      "how_to_confirm": "Open the hatch fully and let go carefully: if it sinks or will not hold, the struts are weak. Compare warm and cold behaviour.",
+      "fix_summary": "Replace both struts; owners describe it as a simple job and use aftermarket struts at a fraction of the dealer price. Factory manual: BL (back door stay, BL-102).",
+      "official_bulletins": [],
+      "nhtsa_complaint_count": 0,
+      "confidence": "anecdotal",
+      "inferred_from_other_models": true,
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/362815-rear-hatch-struts.html"
+      ],
+      "notes": "Single 2008 thread that does not state the cars' model years (dealer quote then: $444). Included because a falling hatch can hurt someone."
+    },
+    {
+      "title": "Intermittent no-start with the security light on: NATS immobiliser does not recognise the key",
+      "system": "body/electrical",
+      "applies_to": "2007-2008 (the local manual shows a NATS key immobiliser and no Intelligent Key); the forum report does not state its model year",
+      "symptoms": [
+        "Security indicator stays solid red with the key on and the engine will not start",
+        "Starts normally on other attempts; removing and reinserting the key sometimes helps"
+      ],
+      "trouble_codes": ["P1615", "B2191"],
+      "likely_cause": "The immobiliser did not authenticate the key. Nissan bulletin NTB13-107G (local PDF) says radio interference near the key - another chip key or an RFID tag on the same ring, an aftermarket alarm or other electronic devices - can stop a NATS key being read, causing a no-start with the immobiliser light on and codes B2191 (in the BCM) and P1615 (in the ECM). The forum thread also raises the key itself, the NATS antenna and the body control module.",
+      "how_to_confirm": "Try the spare key on its own, with nothing else on the key ring and aftermarket electronic devices removed. Note whether the security light is lit during the failed attempt. Read codes from both the engine ECM and the BCM.",
+      "fix_summary": "Remove sources of interference; if it persists follow the factory manual's NATS diagnosis. Factory manual: BL (NATS, from about BL-150), EC (P1610-P1615 NATS malfunction).",
+      "official_bulletins": ["NTB13-107G", "NTB13-107F"],
+      "nhtsa_complaint_count": 0,
+      "confidence": "anecdotal",
+      "inferred_from_other_models": false,
+      "sources": [
+        "https://my350z.com/forum/2003-2009-nissan-350z/616476-nats-system-causing-car-not-to-crank.html"
+      ],
+      "notes": "The forum case was never solved and its posters disagree about whether the immobiliser stops the starter or only the fuel supply. The bulletin is a general Nissan document covering every model with a NATS or Intelligent Key; it is evidence for the interference mechanism, not for a 350Z-specific defect. Codes are taken from the bulletin text, not from a 350Z owner report. A forum poster warns that repeated failed start attempts may lock the system out; that was not verified."
+    }
+  ],
+  "does_not_apply": [
+    {
+      "title": "Heavy oil consumption of the 2005-2006 350Z engine (the DE 'Rev-Up' era)",
+      "why_not_hr": "The oil-burning problem and Nissan's low-oil-level bulletin (NTB07-088) are for 2005-2006 350Zs. HR owners comparing notes in 2008 reported little or no oil use between changes and contrasted that with 2006 cars, and a UK buying guide says the engines before and after the affected one are unaffected. If this 2007 HR is using oil, diagnose it on its own merits rather than citing the earlier engine's problem. Low oil PRESSURE on an HR is a different matter: see the gallery gasket issue.",
+      "sources": [
+        "https://m.carcomplaints.com/Nissan/350Z/2006/tsbs/tsb-ntb07-088.shtml",
+        "https://my350z.com/forum/vq35hr/344090-vq35hr-s-oil-consumption.html",
+        "https://www.pistonheads.com/news/ph-buying-guide-contents/nissan-350z-buying-guide-powertrain/32602"
+      ]
+    },
+    {
+      "title": "Crank/cam position sensor recall (NHTSA 03V455000)",
+      "why_not_hr": "That recall is listed against the 2003 350Z. It does not cover 2007-2008 cars, and no source established cam or crank sensor failure as a pattern on the HR. A cam sensor code on this car needs normal diagnosis from the EC section, and P0011/P0021 with low oil pressure point to the gallery gaskets instead.",
+      "sources": [
+        "https://carcomplaints.com/Nissan/350Z/2003/recalls/nissan-crank-cam-position-sensor-weld-03v455000.shtml"
+      ]
+    },
+    {
+      "title": "Front tyre 'feathering' covered by Nissan's 2003 bulletin and alignment change",
+      "why_not_hr": "Nissan's statement and bulletin series (NTB03-006 and revisions, as reported on the owners' forum) concerned 2003 cars and their front toe setting. Uneven tyre wear on a 2007 should be treated as an ordinary alignment or suspension-wear question, not as that known defect.",
+      "sources": [
+        "https://my350z.com/forum/2003-2009-nissan-350z/69866-tire-feathering-issue-official-nissan-response-and-tsb.html"
+      ]
+    },
+    {
+      "title": "Weak synchros / gear grinding of the early 6-speed ('CD00x' versions) and the 'just fit a CD009' advice",
+      "why_not_hr": "The well-known synchro failures belong to the early versions of the 6-speed fitted to early cars. Per a long-standing forum member, the HR gearbox is a later member of the same family, identified as JK40 or JK41 depending on build date (posted as before and after '7/7'), with the same internals and ratios as the CD009 but a different bellhousing pattern and clutch actuation (concentric slave cylinder), so a CD009 from a DE car is not suitable for an HR. A grinding gear on a 2007 is therefore not the early-box defect: forum advice is to check the clutch hydraulics and the gearbox oil first.",
+      "sources": [
+        "https://my350z.com/forum/engine-and-drivetrain/616933-350z-3rd-gear-grind-how-long-until-tranny-blows.html",
+        "https://my350z.com/forum/2003-2009-nissan-350z/626086-so-i-bought-a-2007-nismo-350z-and.html",
+        "https://my350z.com/forum/vq35hr/611614-2007-350z-transmission.html",
+        "https://my350z.com/forum/maintenance-and-repair/575733-gears-grinding-need-cd009-or-replace-fluid.html",
+        "https://www.pistonheads.com/news/ph-buying-guide-contents/nissan-350z-buying-guide-powertrain/32602"
+      ]
+    },
+    {
+      "title": "External clutch slave cylinder replacement (the earlier 350Z layout)",
+      "why_not_hr": "Advice to swap a slave cylinder from outside the gearbox is for the earlier cars. The HR 6MT has a concentric slave cylinder inside the bellhousing; the transmission must be removed to replace it, and the system is bled at the CSC bleeder. The local 2007 manual's CL section is written around the CSC.",
+      "sources": [
+        "https://my350z.com/forum/vq35hr/611614-2007-350z-transmission.html",
+        "https://my350z.com/forum/maintenance-and-repair/585273-replacing-clutch-cylinders-csc-is-leaking-out-of-bell-housing-new-clutch.html",
+        "https://www.thezstore.com/category/328/concentric-slave-issue"
+      ]
+    },
+    {
+      "title": "Steering wheel lock unit failure causing a no-start",
+      "why_not_hr": "That is a 370Z problem: a complaint site lists 'steering wheel lock unit failed' against the 2010 370Z. The 2007 350Z uses a conventional key with the NATS immobiliser: the local converted manual has no mention of ESCL, a steering lock unit, Intelligent Key or a push-button start, and none of the 73 NHTSA complaints for the 2007 350Z mentions it. A no-start on this car should not be blamed on a steering lock module.",
+      "sources": [
+        "https://www.carcomplaints.com/Nissan/370Z/2010/steering/steering_wheel_lock_unit_failed.shtml"
+      ]
+    },
+    {
+      "title": "Air/fuel sensor codes P1273 and P1283",
+      "why_not_hr": "These codes are discussed on earlier cars (the thread read was a 2005). Neither code appears anywhere in the local 2007 manual's EC section, so they should not be offered as a 2007 HR diagnosis. Use the 2007 EC code index for air/fuel sensor faults.",
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/610862-p1273-and-p1283.html"
+      ]
+    },
+    {
+      "title": "Oil filling the spark plug tubes (valve cover tube seals) as a routine fault",
+      "why_not_hr": "This is known from the earlier VQ engines. On the HR, owners on the Infiniti G35 (V36) forum say it has not been an issue to anything like the extent of the earlier engines; the only reports found were a few high-mileage G35x cars (roughly 106,000-160,000 miles) with oil in a plug well. On a 2007 350Z HR treat oil in a plug well as possible but uncommon, not as the default explanation for a misfire. No 350Z HR report was found.",
+      "sources": [
+        "https://g35driver.com/forums/g35-sedan-v36-2007-08/418124-redesigned-valve-covers-v36-another-spark-plug-tube-seal-thread.html"
+      ]
+    },
+    {
+      "title": "Single throttle body / single air flow sensor procedures and part advice from earlier 350Zs",
+      "why_not_hr": "The HR has two throttle bodies (owners refer to the 2007 as the dual throttle body car) and the 2007 manual lists separate bank-2 air flow sensor codes P010B/P010C/P010D alongside the bank-1 codes. Throttle cleaning, idle relearn and intake advice written for the earlier single-throttle engine does not transfer directly; follow the 2007 EC section.",
+      "sources": [
+        "https://my350z.com/forum/maintenance-and-repair/576283-2007-dual-throttle-body-350z-p0345-code.html",
+        "https://my350z.com/forum/maintenance-and-repair/625432-throttle-body-clean-surging-high-idle-idle-hunt-my-experience.html"
+      ]
+    }
+  ]
+}

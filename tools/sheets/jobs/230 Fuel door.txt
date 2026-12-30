@@ -1,0 +1,18 @@
+=== Fuel door | Fuel door does not open with the button (fuel filler lid opener) | gas door stuck, fuel lid, gas flap, cannot refuel, fuel door button
+--- fuel door will not open: quick checks
+The button is below the dash. The coupe and the roadster are wired differently [BL-52] [BL-53]
+1. Listen at the fuel door while someone presses the button. Click but stuck: press on the door while the button is pressed; dirt or ice (general advice, not from the manual)
+2. Roadster: it stays locked while the alarm is armed. Unlock the car with the key or remote first [BL-52]
+3. Coupe: fuse 22 (10A) inside the car, then the fuel lid opener relay behind the dash [BL-53] [PG-71]
+4. Roadster: fuse 18 (10A) inside the car and link F (40A) in the engine bay [BL-52]
+5. The manual shows no emergency cable for the fuel door. The opener can be reached from inside the luggage area after the side trim is out (general advice, not from the manual)
+--- fuel door: tests with a multimeter
+Button, plug M13: terminals 1 and 2 connected when pressed, not connected when released [BL-58]. That page is for the roadster; the coupe button has the same plug number M13 [BL-53]
+Button ground (roadster): M13 terminal 2 to ground: continuity [BL-58]
+Roadster, body computer (BCM) plug B83, meter from terminal 58 to ground: battery voltage released, 0 V pressed [BL-56]
+Roadster, B83, meter from terminal 70 to ground: battery voltage for 0.5s when you press [BL-57]. No pulse although the button signal is good: BCM [BL-57]
+Roadster, opener plug T19: terminal 1 has continuity to B83 terminal 70, terminal 2 to ground. Both good: replace the opener [BL-57]
+Coupe: no step-by-step test in the manual, this follows its wiring diagram [BL-53]:
+1. Relay plug M59 (relay out): both green/white wires always have battery voltage. No: fuse 22 or its wire [BL-53]
+2. Relay in, button pressed: opener plug T19 terminal 1 has battery voltage. Yes, and its black wire has ground: the opener is bad [BL-53]
+3. No voltage there: button and its ground at M13 first, then the relay [BL-53]

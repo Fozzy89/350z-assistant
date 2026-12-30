@@ -1,0 +1,482 @@
+[
+ {
+  "id": 701,
+  "kind": "wide",
+  "ask": "upper intake collector gasket reuse?",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 702,
+  "kind": "wide",
+  "ask": "throttle body bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 703,
+  "kind": "wide",
+  "ask": "fuel rail bolts torque and order",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 704,
+  "kind": "wide",
+  "ask": "exhaust cam cap bolt torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 705,
+  "kind": "wide",
+  "ask": "oil pump bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 706,
+  "kind": "wide",
+  "ask": "piston ring direction",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 707,
+  "kind": "wide",
+  "ask": "crank pulley bolt can i reuse it",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 708,
+  "kind": "wide",
+  "ask": "oil jet bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 709,
+  "kind": "wide",
+  "ask": "water outlet bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 710,
+  "kind": "wide",
+  "ask": "radiator hose clamp position",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 711,
+  "kind": "wide",
+  "ask": "how much coolant total",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 712,
+  "kind": "wide",
+  "ask": "brake fluid which dot",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 713,
+  "kind": "wide",
+  "ask": "front rotor minimum thickness",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 714,
+  "kind": "wide",
+  "ask": "rear pad minimum",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 715,
+  "kind": "wide",
+  "ask": "abs unit bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 716,
+  "kind": "wide",
+  "ask": "brake pedal height",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 717,
+  "kind": "wide",
+  "ask": "handbrake how many clicks",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 718,
+  "kind": "wide",
+  "ask": "steering lock to lock pump pressure",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 719,
+  "kind": "wide",
+  "ask": "rack mounting bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 720,
+  "kind": "wide",
+  "ask": "rear knuckle to lower link bolt",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 721,
+  "kind": "wide",
+  "ask": "front shock top nut torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 722,
+  "kind": "wide",
+  "ask": "upper arm bolts front torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 723,
+  "kind": "wide",
+  "ask": "diff oil how much",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 724,
+  "kind": "wide",
+  "ask": "diff backlash number",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 725,
+  "kind": "wide",
+  "ask": "driveshaft runout limit",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 726,
+  "kind": "wide",
+  "ask": "gearbox weight or how do i lift it down safely",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 727,
+  "kind": "wide",
+  "ask": "automatic fluid which one can i use dexron",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 728,
+  "kind": "wide",
+  "ask": "automatic fluid level check how",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 729,
+  "kind": "wide",
+  "ask": "p0705 no start in park",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 730,
+  "kind": "wide",
+  "ask": "p0171 and p0174 together",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 731,
+  "kind": "wide",
+  "ask": "p0420 only one bank",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 732,
+  "kind": "wide",
+  "ask": "p0101",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 733,
+  "kind": "wide",
+  "ask": "p0117",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 734,
+  "kind": "wide",
+  "ask": "p0327",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 735,
+  "kind": "wide",
+  "ask": "p0441",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 736,
+  "kind": "wide",
+  "ask": "p0500",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 737,
+  "kind": "wide",
+  "ask": "p0605",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 738,
+  "kind": "wide",
+  "ask": "p1610 or nats light blinking",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 739,
+  "kind": "wide",
+  "ask": "c1109",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 740,
+  "kind": "wide",
+  "ask": "b1xxx how do i read airbag codes without a tool",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 741,
+  "kind": "wide",
+  "ask": "engine revs up by itself at idle",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 742,
+  "kind": "wide",
+  "ask": "engine cuts out at full throttle",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 743,
+  "kind": "wide",
+  "ask": "black smoke when i step on it",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 744,
+  "kind": "wide",
+  "ask": "oil in the air intake tube",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 745,
+  "kind": "wide",
+  "ask": "oil use 1 quart per 1000 miles ok?",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 746,
+  "kind": "wide",
+  "ask": "ticking that goes away when warm",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 747,
+  "kind": "wide",
+  "ask": "whistle from the engine at idle",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 748,
+  "kind": "wide",
+  "ask": "windshield washer sprays only on one side",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 749,
+  "kind": "wide",
+  "ask": "low beams both out high beams work",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 750,
+  "kind": "wide",
+  "ask": "brake lights stay on",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 751,
+  "kind": "wide",
+  "ask": "dash lights dim by themselves",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 752,
+  "kind": "wide",
+  "ask": "one speaker crackles",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 753,
+  "kind": "wide",
+  "ask": "seat heater dead driver side",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 754,
+  "kind": "wide",
+  "ask": "ac compressor clicks on and off fast",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 755,
+  "kind": "wide",
+  "ask": "water dripping under the car after ac",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 756,
+  "kind": "wide",
+  "ask": "roadster top leaks at the header",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 757,
+  "kind": "wide",
+  "ask": "key stuck in ignition",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 758,
+  "kind": "wide",
+  "ask": "alarm goes off by itself at night",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 759,
+  "kind": "wide",
+  "ask": "i overtightened the drain plug and it stripped",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 760,
+  "kind": "wide",
+  "ask": "i mixed green and blue coolant",
+  "answer": "",
+  "must": [],
+  "pages": []
+ }
+]

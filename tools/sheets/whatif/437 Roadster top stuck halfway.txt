@@ -1,0 +1,19 @@
+=== Roadster top stuck halfway | Roadster soft top stops halfway, will not close or latch | convertible top stuck, convertible top won't close, rain coming in, soft top wont close, top stopped, close top manually, top half open
+--- what to do now
+Do not drive with the top partly open (owner's manual). Keep hands out of the linkage
+1. Let go of the switch. Car stopped, parking brake on, engine running, brake pedal pressed, then press and hold the switch again (owner's manual, Pre-driving checks)
+2. Battery weak: charge it, the top draws a lot (general advice, not from the manual)
+3. Something in the way: things on the storage lid, floorboard, luggage, trunk lid not shut, seat (general advice, not from the manual). Below freezing or wet the top must not be worked at all (owner's manual)
+4. Rear section stops, or does not latch: a known weak part is the motor of that section, called the 5th bow motor [known issues]
+5. Check the fuses of the top, then the sheet for soft top repair (general advice, not from the manual)
+It can be closed by hand, never opened by hand (owner's manual). Two people: parts are very heavy
+--- closing the top by hand, from the owner's manual
+1. Car in a safe place away from traffic, two people. Open the trunk lid. Battery flat: use the string handle in the floor box behind the passenger seat
+2. Remove the trunk floorboard. Unplug the storage lid motor, back right side of the trunk, by pulling its plug downward
+3. Pull down the lock release cables right and left until each clicks. Lift the storage lid from both sides, it is extremely heavy
+4. Unplug the top motor on each side: only the plugs shown in the owner's manual picture, not the others
+5. One person on each side: pull the top slowly to closed, lock the latch lever to the body at the front
+6. Push the storage lid down until both locks click
+7. Rear section: hold it by hand, because it falls when its shock absorbers are off. Take off the shock on both sides, pry the holder with a flat screwdriver
+8. Lower the rear part and push it onto the storage lid. It is not fully tight
+Afterwards: no high speed, do not leave it out in the rain, have it repaired soon

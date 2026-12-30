@@ -1,0 +1,482 @@
+[
+ {
+  "id": 601,
+  "kind": "wide",
+  "ask": "how do i get the plenum off, just the steps",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 602,
+  "kind": "wide",
+  "ask": "front caliper bracket bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 603,
+  "kind": "wide",
+  "ask": "brembo rear caliper bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 604,
+  "kind": "wide",
+  "ask": "how thin can the rear rotor get",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 605,
+  "kind": "wide",
+  "ask": "what oil weight if its really cold here",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 606,
+  "kind": "wide",
+  "ask": "lower control arm to knuckle nut torque front",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 607,
+  "kind": "wide",
+  "ask": "steering wheel nut torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 608,
+  "kind": "wide",
+  "ask": "camshaft sprocket bolt torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 609,
+  "kind": "wide",
+  "ask": "connecting rod bolts torque and angle",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 610,
+  "kind": "wide",
+  "ask": "main bearing cap bolts order",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 611,
+  "kind": "wide",
+  "ask": "oil pressure at idle hot",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 612,
+  "kind": "wide",
+  "ask": "what is the ignition timing supposed to be",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 613,
+  "kind": "wide",
+  "ask": "idle speed in drive",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 614,
+  "kind": "wide",
+  "ask": "how do i test a coil",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 615,
+  "kind": "wide",
+  "ask": "maf sensor voltage at idle",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 616,
+  "kind": "wide",
+  "ask": "throttle relearn how",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 617,
+  "kind": "wide",
+  "ask": "how do i test the starter relay",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 618,
+  "kind": "wide",
+  "ask": "alternator output how many amps",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 619,
+  "kind": "wide",
+  "ask": "parasitic draw test how",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 620,
+  "kind": "wide",
+  "ask": "where is the obd port",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 621,
+  "kind": "wide",
+  "ask": "p0011 meaning",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 622,
+  "kind": "wide",
+  "ask": "p0335 what do i check",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 623,
+  "kind": "wide",
+  "ask": "p0102 what now",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 624,
+  "kind": "wide",
+  "ask": "p0128",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 625,
+  "kind": "wide",
+  "ask": "u1000 code",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 626,
+  "kind": "wide",
+  "ask": "p1572",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 627,
+  "kind": "wide",
+  "ask": "c1130 abs code what",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 628,
+  "kind": "wide",
+  "ask": "tcs light comes on in turns",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 629,
+  "kind": "wide",
+  "ask": "brake pedal goes down slow at a red light",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 630,
+  "kind": "wide",
+  "ask": "brakes squeak after new pads",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 631,
+  "kind": "wide",
+  "ask": "handbrake cable replacement how",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 632,
+  "kind": "wide",
+  "ask": "clutch slips in 5th and 6th",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 633,
+  "kind": "wide",
+  "ask": "shifter feels loose sloppy",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 634,
+  "kind": "wide",
+  "ask": "reverse light doesnt work manual",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 635,
+  "kind": "wide",
+  "ask": "clunk when i let the clutch out",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 636,
+  "kind": "wide",
+  "ask": "vibration when i press the clutch",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 637,
+  "kind": "wide",
+  "ask": "transmission wont go in gear when cold",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 638,
+  "kind": "wide",
+  "ask": "automatic slips from 3 to 4",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 639,
+  "kind": "wide",
+  "ask": "whats the torque converter bolt torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 640,
+  "kind": "wide",
+  "ask": "front end clunks over bumps",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 641,
+  "kind": "wide",
+  "ask": "rear end feels loose on the highway",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 642,
+  "kind": "wide",
+  "ask": "inner tire wear front",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 643,
+  "kind": "wide",
+  "ask": "what alignment numbers should i ask for",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 644,
+  "kind": "wide",
+  "ask": "tire size front and rear stock",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 645,
+  "kind": "wide",
+  "ask": "can i rotate the tires",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 646,
+  "kind": "wide",
+  "ask": "ac smells like old socks",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 647,
+  "kind": "wide",
+  "ask": "blower only works on high",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 648,
+  "kind": "wide",
+  "ask": "heater hose replacement",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 649,
+  "kind": "wide",
+  "ask": "fan runs after i turn the car off",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 650,
+  "kind": "wide",
+  "ask": "overheats only in traffic",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 651,
+  "kind": "wide",
+  "ask": "radiator hose burst on the highway what now",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 652,
+  "kind": "wide",
+  "ask": "exhaust leak sound at cold start",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 653,
+  "kind": "wide",
+  "ask": "hydrocarbon smell in the garage overnight",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 654,
+  "kind": "wide",
+  "ask": "fuel pump how to test",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 655,
+  "kind": "wide",
+  "ask": "fuel filter change",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 656,
+  "kind": "wide",
+  "ask": "gas smell after filling up",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 657,
+  "kind": "wide",
+  "ask": "trunk hatch struts dont hold",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 658,
+  "kind": "wide",
+  "ask": "rain gets in at the top of the window",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 659,
+  "kind": "wide",
+  "ask": "where does the 6mm pin go when i do the belt",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 660,
+  "kind": "wide",
+  "ask": "i forgot to torque the wheels and drove 50 miles",
+  "answer": "",
+  "must": [],
+  "pages": []
+ }
+]

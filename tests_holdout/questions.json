@@ -1,0 +1,683 @@
+[
+ {
+  "id": 101,
+  "kind": "lookup",
+  "ask": "torque for the bolts holding the front wheel bearing/hub to the knuckle?",
+  "answer": "88.3 N·m (65 ft-lb) [FAX-4]",
+  "must": [
+   "hub and bearing assembly",
+   "88.3 N·m"
+  ],
+  "pages": [
+   "FAX-4"
+  ]
+ },
+ {
+  "id": 102,
+  "kind": "lookup",
+  "ask": "how tight does the big rear axle nut go, the one w the cotter pin",
+  "answer": "240 N·m (177 ft-lb), drive shaft lock nut [RAX-6, RAX-10]",
+  "must": [
+   "240 N·m",
+   "lock nut"
+  ],
+  "pages": [
+   "RAX-6",
+   "RAX-10"
+  ]
+ },
+ {
+  "id": 103,
+  "kind": "lookup",
+  "ask": "pressure plate bolts torque? do u do it in steps",
+  "answer": "Two steps: 15 N·m (11 ft-lb) first, then 39 N·m (29 ft-lb) final [CL-16]",
+  "must": [
+   "clutch cover",
+   "15 N·m",
+   "39 N·m"
+  ],
+  "pages": [
+   "CL-16"
+  ]
+ },
+ {
+  "id": 104,
+  "kind": "lookup",
+  "ask": "driveshaft to diff flange bolts, what torqe",
+  "answer": "73.5 N·m (54 ft-lb), propeller shaft fixing bolts at the rear flange yoke [PR-6, RFD-17]",
+  "must": [
+   "propeller shaft",
+   "73.5 N·m"
+  ],
+  "pages": [
+   "PR-6",
+   "RFD-17"
+  ]
+ },
+ {
+  "id": 105,
+  "kind": "lookup",
+  "ask": "starter bolts torque spec",
+  "answer": "48.0 N·m (35 ft-lb), both starter motor mounting bolts [SC-17]",
+  "must": [
+   "starter motor mounting bolt",
+   "48.0 N·m"
+  ],
+  "pages": [
+   "SC-17"
+  ]
+ },
+ {
+  "id": 106,
+  "kind": "lookup",
+  "ask": "putting new tpms sensors in, how tight is the little nut on the valve stem",
+  "answer": "8.0 N·m (71 in-lb), turned slower than 10 rpm [WT-37]",
+  "must": [
+   "transmitter",
+   "8.0 N·m"
+  ],
+  "pages": [
+   "WT-37"
+  ]
+ },
+ {
+  "id": 107,
+  "kind": "lookup",
+  "ask": "steering wheel center nut ft lbs?",
+  "answer": "29.4-39.2 N·m (22-28 ft-lb) [PS-10]",
+  "must": [
+   "steering wheel lock nut",
+   "29.4-39.2 N·m||29.4 - 39.2 N·m"
+  ],
+  "pages": [
+   "PS-10"
+  ]
+ },
+ {
+  "id": 108,
+  "kind": "lookup",
+  "ask": "front wiper arm keeps slipping, what do i tighten the nut to",
+  "answer": "23.6 N·m (2.4 kg-m; printed as 18 ft-lb) [WW-30]",
+  "must": [
+   "front wiper arm nut",
+   "23.6 N·m"
+  ],
+  "pages": [
+   "WW-30"
+  ]
+ },
+ {
+  "id": 109,
+  "kind": "lookup",
+  "ask": "torque for the nuts where the y pipe bolts up to the cats",
+  "answer": "52.5 N·m (39 ft-lb), exhaust front tube front flange to catalyst [EX-3]",
+  "must": [
+   "exhaust front tube",
+   "52.5 N·m"
+  ],
+  "pages": [
+   "EX-3"
+  ]
+ },
+ {
+  "id": 110,
+  "kind": "lookup",
+  "ask": "ac compressor mounting bolts torque",
+  "answer": "30.8 N·m (23 ft-lb) [ATC-125]",
+  "must": [
+   "compressor mounting bolt",
+   "30.8 N·m"
+  ],
+  "pages": [
+   "ATC-125"
+  ]
+ },
+ {
+  "id": 111,
+  "kind": "lookup",
+  "ask": "rear shock lower bolt torque",
+  "answer": "110 N·m (81 ft-lb), shock absorber lower mounting bolt to axle [RSU-7]",
+  "must": [
+   "shock absorber",
+   "lower mounting bolt",
+   "110 N·m"
+  ],
+  "pages": [
+   "RSU-7"
+  ]
+ },
+ {
+  "id": 112,
+  "kind": "lookup",
+  "ask": "header/exhaust manifold nuts to the head, whats the torque",
+  "answer": "30.5 N·m (22 ft-lb), both banks; nuts No. 1 and 2 are tightened in two steps [EM-22, EM-24]",
+  "must": [
+   "exhaust manifold",
+   "mounting nut",
+   "30.5 N·m"
+  ],
+  "pages": [
+   "EM-22"
+  ]
+ },
+ {
+  "id": 113,
+  "kind": "lookup",
+  "ask": "brembo front caliper bolts how many ft lbs",
+  "answer": "153.5 N·m (113 ft-lb), also shown as 152.1 - 154.9 N·m (113 - 114 ft-lb) [BR-28, BR-32]",
+  "must": [
+   "caliper (10) mounting bolt||bolts securing the caliper assembly",
+   "153.5 N·m||152.1 - 154.9 N·m"
+  ],
+  "pages": [
+   "BR-28",
+   "BR-32"
+  ]
+ },
+ {
+  "id": 114,
+  "kind": "lookup",
+  "ask": "hatch wont latch right so im moving the striker, torque for the 2 screws after?",
+  "answer": "24.0 - 32.0 N·m (18 - 23 ft-lb), back door striker mounting screws [BL-101]",
+  "must": [
+   "back door striker mounting screws",
+   "24.0 - 32.0 N·m"
+  ],
+  "pages": [
+   "BL-101"
+  ]
+ },
+ {
+  "id": 115,
+  "kind": "lookup",
+  "ask": "how much gear oil does the rear diff take and what kind",
+  "answer": "About 1.4 L (3 US pt) of API GL-5 SAE 80W-90 [MA-11, MA-23, RFD-9, RFD-59]",
+  "must": [
+   "1.4",
+   "3 pt||3 US pt||1.4 (3, 2-1/2)",
+   "differential||oil capacity"
+  ],
+  "pages": [
+   "MA-11",
+   "MA-23",
+   "RFD-9",
+   "RFD-59",
+   "FWD p.4"
+  ]
+ },
+ {
+  "id": 116,
+  "kind": "lookup",
+  "ask": "how many clicks should the hand brake pull up",
+  "answer": "6 to 7 notches at 196 N (44 lb) pull [PB-3, PB-7]",
+  "must": [
+   "6 to 7 notches||6 - 7 notches"
+  ],
+  "pages": [
+   "PB-3",
+   "PB-7"
+  ]
+ },
+ {
+  "id": 117,
+  "kind": "lookup",
+  "ask": "when is a clutch disc worn out, how deep to the rivets",
+  "answer": "Limit is 0.3 mm (0.012 in) depth to the rivet head [CL-17, CL-19]",
+  "must": [
+   "rivet head",
+   "0.3 mm (0.012 in)||0.3 (0.012)"
+  ],
+  "pages": [
+   "CL-17",
+   "CL-19"
+  ]
+ },
+ {
+  "id": 118,
+  "kind": "lookup",
+  "ask": "how much freon does the ac hold",
+  "answer": "0.55 kg (1.21 lb) of HFC-134a (R-134a) [ATC-142]",
+  "must": [
+   "0.55 (1.21)||0.55 kg | 1.21"
+  ],
+  "pages": [
+   "ATC-142",
+   "FWD p.4"
+  ]
+ },
+ {
+  "id": 119,
+  "kind": "lookup",
+  "ask": "did a compresion test, whats the lowest psi thats ok and how far apart can cylinders be",
+  "answer": "Minimum 981 kPa (142 psi), standard 1,275 kPa (185 psi), max 98 kPa (14 psi) difference, at 300 rpm [EM-89, EM-136]",
+  "must": [
+   "981 (10.0, 142)||981 kPa",
+   "98 (1.0, 14)||98 kPa"
+  ],
+  "pages": [
+   "EM-89",
+   "EM-136",
+   "FWD p.3"
+  ]
+ },
+ {
+  "id": 120,
+  "kind": "lookup",
+  "ask": "min thickness front brembo rotors before i gotta toss em",
+  "answer": "Wear limit 28.4 mm (1.118 in); new is 30.0 mm [BR-38, BR-52]",
+  "must": [
+   "28.4 mm||28.4mm||28.4 (1.118)"
+  ],
+  "pages": [
+   "BR-38",
+   "BR-52",
+   "MA-25",
+   "FWD p.4"
+  ]
+ },
+ {
+  "id": 121,
+  "kind": "lookup",
+  "ask": "can i use my vacuum bleeder on the clutch? how do i bleed it",
+  "answer": "No vacuum/power bleeder: it will not purge all the air. Pump pedal slowly and fully several times 2-3 s apart and hold, open bleeder, close, release and wait 5 s, repeat until no bubbles [CL-7]",
+  "must": [
+   "vacuum assist",
+   "wait for 5 seconds"
+  ],
+  "pages": [
+   "CL-7"
+  ]
+ },
+ {
+  "id": 122,
+  "kind": "lookup",
+  "ask": "power steering whines and foams up after i changed a hose, how to get the air out",
+  "answer": "Engine off: turn wheel lock to lock several times. Then idle, turn fully right and fully left holding about 3 s each, repeat; never hold at lock over 10 s; keep the reservoir topped up [PS-6]",
+  "must": [
+   "about three seconds",
+   "more than 10 seconds"
+  ],
+  "pages": [
+   "PS-6"
+  ]
+ },
+ {
+  "id": 123,
+  "kind": "lookup",
+  "ask": "how do i kill the fuel pressure without a scan tool before pulling the fuel line",
+  "answer": "Pull the 15A fuel pump fuse in the IPDM E/R, start the engine, after it stalls crank 2-3 times, ignition OFF, refit fuse after the work [EC-80]",
+  "must": [
+   "remove fuel pump fuse",
+   "after engine stalls, crank it two or three times"
+  ],
+  "pages": [
+   "EC-80",
+   "EC-374",
+   "EC-409",
+   "EC-709"
+  ]
+ },
+ {
+  "id": 124,
+  "kind": "lookup",
+  "ask": "got an alignment done, do i need to reset the steering angel sensor? how",
+  "answer": "Yes, required after alignment. Wheels straight, ignition ON, CONSULT ABS > WORK SUPPORT > ANGLE SENSOR ADJUSTMENT, START, do not touch the wheel, END after about 10 s, cycle ignition; signal must be within 0 +/- 2.5 deg [BRC-79]",
+  "must": [
+   "adjusting wheel alignment",
+   "angle sensor adjustment"
+  ],
+  "pages": [
+   "BRC-79"
+  ]
+ },
+ {
+  "id": 125,
+  "kind": "lookup",
+  "ask": "idle hangs weird since i cleaned the throttle bodies, how to do the idle relearn w the gas pedal",
+  "answer": "After pedal and throttle closed-position learning, warm engine, ignition OFF 10 s, ON 3 s, press/release pedal 5 times within 5 s, wait 7 s, hold pedal down about 20 s until MIL stops blinking and stays on, release within 3 s, start and idle 20 s [EC-78, EC-79]",
+  "must": [
+   "five times within 5 seconds||approx. 20 seconds until the MIL stops blinking"
+  ],
+  "pages": [
+   "EC-78",
+   "EC-79"
+  ]
+ },
+ {
+  "id": 126,
+  "kind": "lookup",
+  "ask": "just put new pads n rotors on, how do i bed them in",
+  "answer": "Burnishing: on a straight flat road brake to a stop within 3 to 5 seconds, then drive a few minutes without braking to cool, repeat until fitted [BR-38]",
+  "must": [
+   "within 3 to 5 seconds",
+   "a few minutes to cool brake"
+  ],
+  "pages": [
+   "BR-38"
+  ]
+ },
+ {
+  "id": 127,
+  "kind": "lookup",
+  "ask": "how do i check the auto trans fluid level, hot or cold?",
+  "answer": "Final check at about 65 C (149 F) on the HOT range, engine idling in P; pre-check at 30-50 C (86-122 F) on the COLD range; insert the gauge reversed, wipe with lint-free paper [AT-12, AT-13]",
+  "must": [
+   "65°C (149°F)||30 to 50°C (86 to 122°F)",
+   "A/T fluid level"
+  ],
+  "pages": [
+   "AT-12",
+   "AT-13",
+   "MA-21"
+  ]
+ },
+ {
+  "id": 128,
+  "kind": "lookup",
+  "ask": "bought a used key fob on ebay how do i program it to the car myself",
+  "answer": "Close all doors, insert and fully remove the key more than six times within 10 s (hazards flash twice), key to ACC, press any fob button once (hazards flash twice), open driver door to end; max five fobs [BL-90]",
+  "must": [
+   "six times within 10 seconds",
+   "ACC position"
+  ],
+  "pages": [
+   "BL-90"
+  ]
+ },
+ {
+  "id": 129,
+  "kind": "lookup",
+  "ask": "airbag light, i did the key trick to make it blink and it gives 7 blinks. what is it",
+  "answer": "Diagnosis sensor unit (airbag control unit) circuit: check connections, harness, then replace the unit [SRS-33]",
+  "must": [
+   "seven flashes indicate malfunctioning diagnosis sensor unit"
+  ],
+  "pages": [
+   "SRS-33"
+  ]
+ },
+ {
+  "id": 130,
+  "kind": "lookup",
+  "ask": "tire light flashes for like a minute when i start it then stays on, tires are fine",
+  "answer": "TPMS malfunction, not low pressure: run self-diagnosis, register transmitter IDs [WT-3, WT-11]",
+  "must": [
+   "flashes 1min||flashes 1 min||flash for approximately 1 minute"
+  ],
+  "pages": [
+   "WT-3",
+   "WT-11",
+   "2-13",
+   "2-14",
+   "5-5",
+   "6-2",
+   "8-38"
+  ]
+ },
+ {
+  "id": 131,
+  "kind": "lookup",
+  "ask": "tried a bunch of times with an unprogramed key and now it wont start at all, security light on. P1610",
+  "answer": "NATS lock mode. With a registered key: ON 5 s (no start), OFF 5 s, three cycles total, then start [BL-157, BL-165]",
+  "must": [
+   "escape",
+   "lock mode",
+   "wait 5 seconds||total of three cycles"
+  ],
+  "pages": [
+   "BL-165"
+  ]
+ },
+ {
+  "id": 132,
+  "kind": "lookup",
+  "ask": "abs light with C1155",
+  "answer": "Brake fluid level low (or short to ground in the fluid level switch circuit): check and top up fluid first [BRC-98, BRC-121]",
+  "must": [
+   "C1155",
+   "brake fluid level has dropped"
+  ],
+  "pages": [
+   "BRC-98"
+  ]
+ },
+ {
+  "id": 133,
+  "kind": "lookup",
+  "ask": "P0507 idles too high what should i look at",
+  "answer": "Idle over target by 200 rpm or more: electric throttle control actuator, intake air leak, PCV system [EC-500]",
+  "must": [
+   "P0507",
+   "intake air leak",
+   "PCV system"
+  ],
+  "pages": [
+   "EC-500"
+  ]
+ },
+ {
+  "id": 134,
+  "kind": "lookup",
+  "ask": "auto 350z code P0744, revs stay up on the highway",
+  "answer": "Lock-up/TCC solenoid valve function: harness, torque converter clutch solenoid valve, hydraulic control circuit [AT-127]",
+  "must": [
+   "torque converter clutch solenoid valve",
+   "hydraulic control circuit"
+  ],
+  "pages": [
+   "AT-127"
+  ]
+ },
+ {
+  "id": 135,
+  "kind": "lookup",
+  "ask": "6 speed keeps popping out of gear, what goes bad",
+  "answer": "First worn shift control linkage, check plug return spring and check ball; then worn shift fork or gear [MT-6]",
+  "must": [
+   "jumps out of gear",
+   "shift fork",
+   "check ball"
+  ],
+  "pages": [
+   "MT-6"
+  ]
+ },
+ {
+  "id": 136,
+  "kind": "lookup",
+  "ask": "P0014 code what causes it",
+  "answer": "Bank 1 exhaust valve timing control performance: crank sensor, cam sensor (PHASE), EVT control position sensor, EVT magnet retarder, debris on the camshaft signal pick-up [EC-161]",
+  "must": [
+   "P0014",
+   "exhaust valve timing control magnet retarder",
+   "accumulation of debris"
+  ],
+  "pages": [
+   "EC-161"
+  ]
+ },
+ {
+  "id": 137,
+  "kind": "lookup",
+  "ask": "which fuse is for the front wipers, theyre dead",
+  "answer": "30A fuse No. 73, in the IPDM E/R under the hood [WW-4]",
+  "must": [
+   "30 A fuse||30A fuse",
+   "No.73||No. 73"
+  ],
+  "pages": [
+   "WW-4"
+  ]
+ },
+ {
+  "id": 138,
+  "kind": "lookup",
+  "ask": "outside temp reads wrong, where is that sensor",
+  "answer": "Ambient sensor on the hood lock stay [ATC-92]",
+  "must": [
+   "ambient sensor is attached on the hood lock stay"
+  ],
+  "pages": [
+   "ATC-92"
+  ]
+ },
+ {
+  "id": 139,
+  "kind": "lookup",
+  "ask": "what fuse does the alternator use for voltage sensing",
+  "answer": "10A fuse No. 36 in the fuse and fusible link block, to alternator terminal 4 (S terminal) [SC-20, SC-23]",
+  "must": [
+   "No. 36||36, letter B",
+   "“S” terminal"
+  ],
+  "pages": [
+   "SC-20",
+   "SC-23"
+  ]
+ },
+ {
+  "id": 140,
+  "kind": "lookup",
+  "ask": "where the heck is the horn relay",
+  "answer": "In the fuse, fusible link and relay box in the engine compartment (next to the shift lock relay) [PG-86]",
+  "must": [
+   "horn relay",
+   "fuse, fusible link and relay box||fuse, fusible; link and relay box"
+  ],
+  "pages": [
+   "PG-86",
+   "PG-70"
+  ]
+ },
+ {
+  "id": 141,
+  "kind": "lookup",
+  "ask": "which pins on the body computer should have battery power all the time",
+  "answer": "BCM connector M91 terminals 42 (GY) and 55 (R): battery voltage [BL-158 and others]",
+  "must": [
+   "42 (GY)||42 | GY",
+   "55 (R)||55 | R",
+   "battery voltage"
+  ],
+  "pages": []
+ },
+ {
+  "id": 142,
+  "kind": "lookup",
+  "ask": "how many ohms should a good injector read",
+  "answer": "11.1 - 14.3 ohm at 10 - 60 C (50 - 140 F) [EC-690, EC-719]",
+  "must": [
+   "11.1 - 14.3Ω||11.1 - 14.3 Ω"
+  ],
+  "pages": [
+   "EC-690",
+   "EC-719"
+  ]
+ },
+ {
+  "id": 143,
+  "kind": "lookup",
+  "ask": "alternator charging volts whats normal",
+  "answer": "Regulated output voltage 14.1 - 14.7 V [SC-29]",
+  "must": [
+   "regulated output voltage",
+   "14.1 - 14.7"
+  ],
+  "pages": [
+   "SC-29"
+  ]
+ },
+ {
+  "id": 144,
+  "kind": "lookup",
+  "ask": "fuel gauge stuck, how do i ohm out the sending unit in the tank",
+  "answer": "Main unit, terminals 2 and 5: about 80 ohm empty, about 3 ohm full [DI-23]",
+  "must": [
+   "approx. 80",
+   "approx. 3",
+   "2 and 5"
+  ],
+  "pages": [
+   "DI-23"
+  ]
+ },
+ {
+  "id": 145,
+  "kind": "lookup",
+  "ask": "nock sensor resistance to ground??",
+  "answer": "About 532 - 588 kohm at 20 C (68 F); needs a meter reading over 10 Mohm [EC-383, EC-385]",
+  "must": [
+   "532 - 588 kΩ||532 - 588kΩ"
+  ],
+  "pages": [
+   "EC-383",
+   "EC-385"
+  ]
+ },
+ {
+  "id": 146,
+  "kind": "lookup",
+  "ask": "swapped window motor and now the window doesnt drop when i open the door, how to reset it",
+  "answer": "Set the limit switch: door open, close window fully with switch, get in and close door, hold reset switch and run window fully down, release reset, run fully up, open door - glass should drop slightly [GW-52, GW-53]",
+  "must": [
+   "press and hold the reset switch",
+   "door glass is fully opened"
+  ],
+  "pages": [
+   "GW-53"
+  ]
+ },
+ {
+  "id": 147,
+  "kind": "lookup",
+  "ask": "roadster top stuck down battery dead, can i close it by hand",
+  "answer": "Yes, with two people: pull the emergency cable in the rear floor box to open the trunk, unplug storage lid motor, pull the storage lid release cables, lift lid, unplug roof actuators, lift top by hand and lock the front [RF-120]",
+  "must": [
+   "pull the emergency cable upper surface||pull up the soft top right and left sides"
+  ],
+  "pages": [
+   "RF-120"
+  ]
+ },
+ {
+  "id": 148,
+  "kind": "lookup",
+  "ask": "hood sits higher than the fenders how do i lower it",
+  "answer": "Remove the hood lock, turn the bumper rubbers until the height matches the spec (front end 1 to 1.5 mm below the fender; surface 0 +/- 1.0 mm), refit and centre the lock on the striker, torque the lock bolts [BL-13, BL-14]",
+  "must": [
+   "bumper rubber",
+   "fender",
+   "lower than the fender||surface height difference"
+  ],
+  "pages": [
+   "BL-13",
+   "BL-14"
+  ]
+ },
+ {
+  "id": 149,
+  "kind": "lookup",
+  "ask": "what battery goes in the key remote",
+  "answer": "CR2025 or equivalent [Owner's manual 8-24]",
+  "must": [
+   "CR2025"
+  ],
+  "pages": [
+   "8-24"
+  ]
+ },
+ {
+  "id": 150,
+  "kind": "lookup",
+  "ask": "can a automatic z be towed with the back wheels on the ground",
+  "answer": "No, never with the rear wheels or all four on the ground, it can seriously damage the transmission: rear wheels off the ground, dollies, or a flatbed [Owner's manual 6-11, 6-12]",
+  "must": [
+   "never tow an automatic transmission model||driving (rear) wheels off the ground||serious and expensive damage to the transmission||using towing dollies under the rear wheels"
+  ],
+  "pages": [
+   "6-11",
+   "6-12",
+   "GI-42"
+  ]
+ }
+]

@@ -1,0 +1,14 @@
+=== Manual gearbox oil | Manual gearbox oil (manual transmission fluid) change and level check, 6-speed manual (M/T oil) | tranny fill plug, manual gearbox oil, gearbox oil change, gear oil change, change the transmission fluid manual, gearbox oil level, notchy shifting, transmission drain plug
+--- whole job, drain, refill, torques
+Parts: about 2.93 L (6-1/4 US pints, a little over 3 quarts) of oil [MT-9]: Nissan Manual Transmission Fluid HQ Multi 75W-85, or API GL-4 gear oil in 75W-85 or 75W-90 [MA-11]. Two new plug gaskets, always new [MT-9]
+GL-4 oil, not the GL-5 used in the differential [MA-11]
+1. Drive until the gearbox is warm, then stop the engine [MT-9]
+2. Car level on stands. Undo the filler plug first: if it will not come out, do not drain (general advice, not from the manual)
+3. Filler plug out, then the drain plug, and let the oil run out [MT-9]. The oil can be hot
+4. Drain plug back with a new gasket: 34.5 N·m (3.5 kg-m, 25 ft-lb) [MT-22]
+5. Pump new oil in through the filler hole until it is level with the edge of the hole [MT-9]
+6. Filler plug with a new gasket, start it by hand [MT-9], then 34.5 N·m (3.5 kg-m, 25 ft-lb) [MT-22]
+7. Drive, then look for leaks at both plugs (general advice, not from the manual)
+Checking only the level: engine off, never running, filler plug out, oil should reach the edge of the hole. New gasket when it goes back [MT-9]
+When: the manual only asks to inspect it every 15,000 miles (24,000 km) or 12 months [MA-10]
+Hard to shift: first check for wrong oil or too much oil [MT-6]

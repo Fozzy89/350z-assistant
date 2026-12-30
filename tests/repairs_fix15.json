@@ -1,0 +1,266 @@
+[
+ {
+  "id": "z_timingjob",
+  "title": "z_timingjob",
+  "turns": [
+   {
+    "say": "rattle on startup for 3 seconds then gone",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is it the chain",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i get the front cover off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "crank bolt wont budge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it. cover bolts, are they all the same length",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cover off, one guide is broken in pieces",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where did the pieces go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new chains, how do the marks go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tensioner wont stay in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "marks look off by one tooth on the right side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fixed. sealer on the cover how wide",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "started it, loud rattle now and p0011",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "z_acandheat",
+  "title": "z_acandheat",
+  "turns": [
+   {
+    "say": "ac is warm on both sides",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compressor clutch doesnt click",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fan works",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pressure is 30 and 30 or something with it off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so its empty, can i just fill it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "found oil on the condenser corner",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i swap it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how much oil goes in the new one",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "o rings need anything",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how much refrigerant",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "works now but heater wont get hot anymore",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "did i break something",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "z_fueltrouble",
+  "title": "z_fueltrouble",
+  "turns": [
+   {
+    "say": "wont start, cranks fine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no pump sound with key on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which fuse and relay",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuse good, how do i test the relay",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "relay clicks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "12v at the pump plug when key goes on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so pump. how do i let the pressure out if it doesnt run",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where is the pump, do i drop the tank",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tank is full",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cover off, ring wont turn",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new pump in, fuel gauge says empty now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "smells of gas in the car",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_transswap",
+  "title": "y_transswap",
+  "turns": [
+   {
+    "say": "trans is slipping bad, got a used one from a junkyard",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "same year but from a different car, how do i check it fits",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starting to pull ours, what first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "exhaust and driveshaft off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "converter bolts, only see one at a time",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "crank turned backwards a bit, bad?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "12 bolts out, wont separate",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it moved but the converter stayed on the engine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one going in, how do i know the converter is seated",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "20 mm from the edge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bolts torque now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "in, filled 4 quarts, wont move",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

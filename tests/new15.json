@@ -1,0 +1,1028 @@
+[
+ {
+  "id": 13000,
+  "ask": "engine died on the highway and wont restart, cranks faster than normal",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13001,
+  "ask": "one click from the starter then nothing, lights stay bright",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13002,
+  "ask": "starts only if i hold the gas down a little",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13003,
+  "ask": "long crank every morning, fine rest of the day",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13004,
+  "ask": "rpm drops and almost dies when i turn the wheel at a stop",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13005,
+  "ask": "cuts out at 6600 like it hits a wall",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13006,
+  "ask": "smells like burnt plastic near the fuse box under the hood",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13007,
+  "ask": "puff of blue smoke after idling a long time",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13008,
+  "ask": "clatter from the front of the engine only when warm",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13009,
+  "ask": "squeal for 2 seconds at start in the rain",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13010,
+  "ask": "both exhaust pipes drip water, is that the head gasket",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13011,
+  "ask": "coolant in the overflow is brown",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13012,
+  "ask": "low coolant but no puddle anywhere",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13013,
+  "ask": "oil light flickers on hard braking",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13014,
+  "ask": "too much oil in it, about a quart",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13015,
+  "ask": "oil cap wont come off",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13016,
+  "ask": "oil cooler or the o ring there leaks, whats the bolt torque",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13017,
+  "ask": "upper oil pan off, whats the order of the bolts",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13018,
+  "ask": "oil pump out, what do i check on it",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13019,
+  "ask": "timing chain slack guide worn, how much is too much",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13020,
+  "ask": "chain tensioner shot out when i took it off",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13021,
+  "ask": "i marked the chain with paint instead of using the links, ok?",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13022,
+  "ask": "rear timing case, where does the sealer go",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13023,
+  "ask": "number 1 at tdc, how do i know its the right one",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13024,
+  "ask": "cam bearing cap scored",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13025,
+  "ask": "cam end play spec",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13026,
+  "ask": "rocker cover bolts sequence and sealer spots",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13027,
+  "ask": "valve cover off, oil in the plug wells",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13028,
+  "ask": "what size are the plugs and how far apart",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13029,
+  "ask": "intake valves are thick with carbon, how do i clean them",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13030,
+  "ask": "valve seat width and angle",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13031,
+  "ask": "valve stem bent one, whats the stem size",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13032,
+  "ask": "which piston rings go where and where do the gaps point",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13033,
+  "ask": "rod side clearance reads .020",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13034,
+  "ask": "main cap bolts stripped the thread in the block",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13035,
+  "ask": "crank thrust bearing which side do the grooves face",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13036,
+  "ask": "flex plate bolts torque and do i reuse them",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13037,
+  "ask": "pilot thing in the back of the crank for the automatic",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13038,
+  "ask": "engine out, what do i replace while its out",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13039,
+  "ask": "ground strap by the engine, where are they all",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13040,
+  "ask": "pulled the ecm plug with the battery on",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13041,
+  "ask": "idle air volume learn wont take",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13042,
+  "ask": "throttle body gasket tore, can i use rtv",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13043,
+  "ask": "air box clips broken, does it matter",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13044,
+  "ask": "collector and plenum, what gasket goes between",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13045,
+  "ask": "egr on this car?",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13046,
+  "ask": "catalyst rattles when cold",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13047,
+  "ask": "muffler bolts rusted solid",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13048,
+  "ask": "exhaust leak at the front pipe flange, bolt torque and gasket",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13049,
+  "ask": "fuel pump fuse and relay location",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13050,
+  "ask": "fuel lines at the tank smell, which hoses are there",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13051,
+  "ask": "filled it with diesel by mistake a few gallons",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13052,
+  "ask": "p0051 and p0037",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13053,
+  "ask": "p0183",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13054,
+  "ask": "p0607",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13055,
+  "ask": "p0740",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13056,
+  "ask": "p2100 and p2135",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13057,
+  "ask": "u1000 and nothing else",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13058,
+  "ask": "b1055",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13059,
+  "ask": "c1121",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13060,
+  "ask": "c1130 and cruise wont work",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13061,
+  "ask": "tire light flashes for a minute then stays on",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13062,
+  "ask": "front left clicks when i turn at low speed",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13063,
+  "ask": "grinding from front right only when turning right",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13064,
+  "ask": "steering wheel shakes at 40 and at 70, not between",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13065,
+  "ask": "front end floats over bumps",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13066,
+  "ask": "rear end steps sideways over bumps",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13067,
+  "ask": "creaks in the back when i get in the car",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13068,
+  "ask": "front strut leaks oil, do both sides?",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13069,
+  "ask": "lower ball joint how much play is ok",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13070,
+  "ask": "upper arm in front, what do i need to take off",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13071,
+  "ask": "front hub bolts torque and the axle nut, is there one",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13072,
+  "ask": "rear hub off, bolts and nut numbers",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13073,
+  "ask": "axle shaft boot kit, how much grease",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13074,
+  "ask": "diff side seal leaks on the left, how far do i push the new one in",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13075,
+  "ask": "diff bolts at the front, how tight",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13076,
+  "ask": "clunk when i put it in drive",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13077,
+  "ask": "trans temp too hot after towing something",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13078,
+  "ask": "shudder at 45 light throttle",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13079,
+  "ask": "manual mode doesnt work with the lever",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13080,
+  "ask": "trans dipstick tube came loose",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13081,
+  "ask": "how much fluid goes in after the pan was off",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13082,
+  "ask": "trans pan bolts broke one",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13083,
+  "ask": "radiator lower hose which clamp and direction",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13084,
+  "ask": "drain plug on the radiator broke",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13085,
+  "ask": "ac belt and alternator belt how tight",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13086,
+  "ask": "front pads whole job from start",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13087,
+  "ask": "front rotor lateral runout with the wheel off how do i do it",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13088,
+  "ask": "rear caliper bolts torque",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13089,
+  "ask": "brake pedal squeaks and brake lights flicker",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13090,
+  "ask": "abs unit swap, does it need programming",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13091,
+  "ask": "pulled the abs fuse to bleed, ok?",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13092,
+  "ask": "handbrake lever ratchets but doesnt hold",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13093,
+  "ask": "battery terminal melted",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13094,
+  "ask": "car wont take a jump",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13095,
+  "ask": "headlight fogged inside, how do i open or change it",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13096,
+  "ask": "fog light bulb",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13097,
+  "ask": "third brake light cover",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13098,
+  "ask": "dash lights dont dim",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13099,
+  "ask": "radio out how",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13100,
+  "ask": "cigarette lighter fuse",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13101,
+  "ask": "passenger window switch doesnt work but driver one does",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13102,
+  "ask": "door panel off, how, and where are the hidden screws",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13103,
+  "ask": "hatch glass struts wont hold and rear wiper dead",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13104,
+  "ask": "lost the only key",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13105,
+  "ask": "seat belt buckle red light",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13106,
+  "ask": "driver seat out, whats the bolt torque",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13107,
+  "ask": "both sun visors flop",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13108,
+  "ask": "ac condenser out steps",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13109,
+  "ask": "heater stuck on hot",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13110,
+  "ask": "defrost doesnt clear the windshield",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13111,
+  "ask": "fender liner loose rubbing the tire",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13112,
+  "ask": "side skirt off",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 13113,
+  "ask": "someone jacked it by the diff cover",
+  "kind": "new15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ }
+]

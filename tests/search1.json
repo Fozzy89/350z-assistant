@@ -1,0 +1,119 @@
+[
+ {
+  "id": 11000,
+  "ask": "crank end play measured .014 inch",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11010,
+  "ask": "crank end play measured .012 inch is that ok",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11011,
+  "ask": "piston ring gap .4mm top ring ok?",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11012,
+  "ask": "rod bearing clearance .003 in, too much?",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11013,
+  "ask": "head warped .1 mm can i run it",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11014,
+  "ask": "brake rotor 21mm front still good",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11015,
+  "ask": "compression 140 all six",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11016,
+  "ask": "is 7 notches on the handbrake ok",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11017,
+  "ask": "valve clearance .35 exhaust cold ok or no",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11018,
+  "ask": "coolant cap pops at 10 psi",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11019,
+  "ask": "lug nut torque",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11020,
+  "ask": "oil capacity with filter",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 11021,
+  "ask": "idle is 900 warm normal?",
+  "kind": "fix13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ }
+]

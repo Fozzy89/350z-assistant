@@ -1,0 +1,1226 @@
+[
+ {
+  "id": 9700,
+  "ask": "engine shuts off going around a long right turn with a quarter tank",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9701,
+  "ask": "misses only when its raining",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9702,
+  "ask": "cylinder 2 misfire followed the coil, so what now",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9703,
+  "ask": "swapped the coil and cyl 2 still misses",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9704,
+  "ask": "engine shakes at idle but no codes at all",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9705,
+  "ask": "hesitates only on the first drive of the day",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9706,
+  "ask": "popping sound under the car when i let off the gas",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9707,
+  "ask": "revs hang when i let off",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9708,
+  "ask": "sounds like marbles when i go up a hill",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9709,
+  "ask": "high idle in the cold for how long is normal",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9710,
+  "ask": "whistling from the engine bay at idle",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9711,
+  "ask": "loud suction noise and stumbling after i did the air filters",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9712,
+  "ask": "brake cleaner sprayed on the intake changed the idle, meaning what",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9713,
+  "ask": "fuel pressure drops right after shut off",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9714,
+  "ask": "pump runs but pressure is only 30 psi",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9715,
+  "ask": "injector o ring leaks a bit of gas when cold",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9716,
+  "ask": "fuel filter where is it and when does it get changed",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9717,
+  "ask": "evap smoke came out near the back of the tank",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9718,
+  "ask": "gas door is stuck shut and im on empty",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9719,
+  "ask": "coolant in cylinder 6 plug hole",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9720,
+  "ask": "bubbles in the radiator with the engine running",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9721,
+  "ask": "heater hose split at the firewall",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9722,
+  "ask": "thermostat, how do i test the old one in a pot",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9723,
+  "ask": "what coolant and how do i mix it",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9724,
+  "ask": "fan runs after i shut it off",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9725,
+  "ask": "oil pressure sensor leaks oil out the plug",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9726,
+  "ask": "how do i drain the oil completely and how much goes back",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9727,
+  "ask": "oil in the air intake pipe",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9728,
+  "ask": "found glitter in the oil filter",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9729,
+  "ask": "engine knocks for one second at cold start then quiet",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9730,
+  "ask": "alternator pulley squeals with the belt off when i spin it",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9731,
+  "ask": "idler pulley is rough",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9732,
+  "ask": "crank seal in front leaks, how do i swap just the seal",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9733,
+  "ask": "cam sensor code after i did the valve cover",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9734,
+  "ask": "p0340",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9735,
+  "ask": "p0345 and it cranks long",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9736,
+  "ask": "p0021 only on one side",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9737,
+  "ask": "p0300 on the highway only",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9738,
+  "ask": "p0140",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9739,
+  "ask": "p0420 after a misfire i fixed",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9740,
+  "ask": "p0118 right after i did the plenum",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9741,
+  "ask": "p0123",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9742,
+  "ask": "p0615",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9743,
+  "ask": "p1550",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9744,
+  "ask": "p1574",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9745,
+  "ask": "c1111",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9746,
+  "ask": "c1142",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9747,
+  "ask": "abs light only, brakes feel normal",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9748,
+  "ask": "abs pump motor runs all the time with key off",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9749,
+  "ask": "brake warning light on, fluid is full",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9750,
+  "ask": "brakes grab in the morning then fine",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9751,
+  "ask": "left rear wheel locks up first on wet",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9752,
+  "ask": "brakes smoke on the front right",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9753,
+  "ask": "squealing pads, what grease and where",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9754,
+  "ask": "how thin can the rotors go, front and rear",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9755,
+  "ask": "runout on the front rotor, how do i measure",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9756,
+  "ask": "caliper bolt threads stripped in the knuckle",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9757,
+  "ask": "master cylinder leaks into the booster",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9758,
+  "ask": "hand brake cable stuck, rear wheels drag",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9759,
+  "ask": "how much free play should the brake pedal have",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9760,
+  "ask": "tie rod end torque and do i need a new cotter pin",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9761,
+  "ask": "steering wheel shakes and tie rod is loose, ok to drive slow?",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9762,
+  "ask": "power steering cooler line leaks",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9763,
+  "ask": "no power assist at idle, fine when i rev",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9764,
+  "ask": "rear toe wont come in, bolt is seized",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9765,
+  "ask": "front lower arm out, order and torque",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9766,
+  "ask": "camber is off on one side in front after a curb",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9767,
+  "ask": "rear knuckle bushing is squeaking",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9768,
+  "ask": "spring broke at the bottom coil in the rear",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9769,
+  "ask": "car sits lower on one corner",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9770,
+  "ask": "tires the staggered kind, can i rotate them",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9771,
+  "ask": "tire pressures front and rear",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9772,
+  "ask": "tpms light after new tires",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9773,
+  "ask": "spare tire on the front ok?",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9774,
+  "ask": "driveshaft center bearing, does this car have one",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9775,
+  "ask": "u joint clicks, can it be replaced",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9776,
+  "ask": "diff cover leaks, how do i reseal it",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9777,
+  "ask": "diff mount is torn",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9778,
+  "ask": "whine only on accel from the rear at 40",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9779,
+  "ask": "auto wont upshift past 3rd",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9780,
+  "ask": "auto stays in 5th and dash shows at check light",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9781,
+  "ask": "atf cooler line leaks at the radiator",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9782,
+  "ask": "auto starts only in neutral",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9783,
+  "ask": "kickdown doesnt work",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9784,
+  "ask": "shifter knob button stuck",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9785,
+  "ask": "trans pan gasket leaks, torque and order",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9786,
+  "ask": "trans pan came off and there was metal fuzz on the magnet",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9787,
+  "ask": "engine revs but car crawls after it gets hot",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9788,
+  "ask": "torque converter rattles",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9789,
+  "ask": "battery cable gets hot when cranking",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9790,
+  "ask": "starter spins but doesnt grab",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9791,
+  "ask": "click click click no crank",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9792,
+  "ask": "starter stays engaged after i let go of the key",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9793,
+  "ask": "radio memory gone every morning",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9794,
+  "ask": "fuse for the radio keeps blowing",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9795,
+  "ask": "power outlet dead",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9796,
+  "ask": "interior lights dim with the doors shut",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9797,
+  "ask": "windows do nothing on both sides",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9798,
+  "ask": "auto down works, auto up doesnt",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9799,
+  "ask": "mirrors dont adjust",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9800,
+  "ask": "rear defogger dead",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9801,
+  "ask": "wipers wont park",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9802,
+  "ask": "wiper speed only high",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9803,
+  "ask": "hood latch stuck closed",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9804,
+  "ask": "door lock spins with the key",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9805,
+  "ask": "immobilizer light blinks fast, one key works one doesnt",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9806,
+  "ask": "hatch struts, how do i change them",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9807,
+  "ask": "water drips in by the rear hatch",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9808,
+  "ask": "seat belt light stays on buckled",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9809,
+  "ask": "seat motor clicks but doesnt move",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9810,
+  "ask": "passenger airbag off light stays off with nobody there",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9811,
+  "ask": "ac smells like chemicals",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9812,
+  "ask": "ac pressures 60 low 150 high",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9813,
+  "ask": "ac pressures 20 low 120 high",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9814,
+  "ask": "ac compressor clutch gap",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9815,
+  "ask": "blower only blows on speed 4",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9816,
+  "ask": "heat blows cold on the driver side only",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9817,
+  "ask": "cabin filter where",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9818,
+  "ask": "speedo jumps around",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9819,
+  "ask": "tach dead",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9820,
+  "ask": "oil temp gauge pegged",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9821,
+  "ask": "odometer blank",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9822,
+  "ask": "clunk under the floor when shifting into reverse",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9823,
+  "ask": "exhaust gasket at the cat leaks, do i need new bolts",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9824,
+  "ask": "exhaust hanger broke off",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9825,
+  "ask": "heat shield buzz at 3000",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9826,
+  "ask": "manifold to head gasket which way does it go",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9827,
+  "ask": "flex plate cracked",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9828,
+  "ask": "engine mount broke, revs make it jump",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9829,
+  "ask": "knock sensor code after the engine swap",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9830,
+  "ask": "valve spring height and what to check on them",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9831,
+  "ask": "crank end play measured .014 inch",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9832,
+  "ask": "piston skirt scuffed, can it be honed",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9833,
+  "ask": "cam lobes worn, limit?",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9834,
+  "ask": "oil pump clearances",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9835,
+  "ask": "block deck and head can be cut how much",
+  "kind": "new12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ }
+]

@@ -1,0 +1,38 @@
+=== Brake calipers replace | Brake caliper replacement, front and rear, standard and Brembo | seized caliper, caliper stuck, leaking caliper, brake dragging on one side, new caliper
+--- standard sliding calipers, front and rear
+Parts: caliper, two new copper washers per hose, always new [BR-27], new DOT 3 fluid [BR-31]
+Do one side at a time, so the other side shows how it goes together (general advice, not from the manual)
+1. Wheel off, hold the rotor with a wheel nut. Ignition OFF and ABS unit or battery negative cable unplugged, drain fluid at the bleeder [BR-31] [BR-10]
+2. Remove the hose's union (banjo) bolt, catch the fluid, cover the hose end [BR-31]
+3. Remove the two bracket (torque member) bolts and take the caliper off, without dropping the pads [BR-31] (rear: [BR-44])
+4. Wipe oil and grease off the bracket's mounting face and washer seats [BR-31]
+5. Caliper on, bracket bolts: front 153.5 N·m (16 kg-m, 113 ft-lb) [BR-27], rear 84.3 N·m (8.6 kg-m, 62 ft-lb) [BR-40]
+6. Slide pin bolts, if undone: front 26.5 N·m (2.7 kg-m, 20 ft-lb) [BR-27], rear 43 N·m (4.4 kg-m, 32 ft-lb) [BR-40]
+7. Hose seated against its stop on the caliper, new copper washers both sides, union bolt 18.2 N·m (1.9 kg-m, 13 ft-lb) [BR-27] [BR-40]
+8. Then the last stage: bleeding and checks [BR-11]
+--- Brembo calipers, front and rear, removal
+Parts: caliper, new DOT 3 fluid [BR-32]. Pads come out first [BR-32]
+Never touch the four bolts that hold the two caliper halves together: not out, not tighter [BR-36] [BR-49]
+1. Wheel off, ignition OFF, ABS unit or battery negative cable unplugged, drain fluid at the bleeder [BR-10]
+2. Clip, pad pins and cross spring off, pads out [BR-30] (rear: [BR-42])
+3. Undo the brake tube nut at the caliper with a flare nut wrench [BR-32] (rear: [BR-45])
+4. Front: tube bracket off the knuckle. Rear: remove the brake hose bolt and move the hose aside [BR-32] [BR-45]
+5. Remove the two caliper bolts and the caliper [BR-32] (rear: [BR-45])
+--- Brembo calipers, front and rear, installation and torques
+1. Wipe oil off the mounting faces and washers [BR-32]
+2. Two caliper bolts: front 153.5 N·m (16 kg-m, 113 ft-lb) [BR-28], rear 84.3 N·m (8.6 kg-m, 62 ft-lb) [BR-41]
+3. Brake tube nut started by hand. Front: tube bracket bolt 10.8 - 15.6 N·m (1.1 - 1.5 kg-m, 8 - 11 ft-lb) [BR-33]. Rear: hose bolt 19.6 - 22.5 N·m (2.0 - 2.2 kg-m, 15 - 16 ft-lb) [BR-14]
+4. Tube nut at the caliper: 14.8 - 17.6 N·m (1.5 - 1.7 kg-m, 11 - 12 ft-lb) [BR-33] [BR-45]
+5. Pads in, the one with the wear sensor on the outer side, pins, cross spring, clips fully seated or the pads can fall out [BR-31] [BR-44]
+6. Then the last stage: bleeding and checks [BR-11]
+--- bleeding and checks before driving, all calipers
+Standard: bracket bolts front 153.5 N·m (113 ft-lb), rear 84.3 N·m (62 ft-lb); slide pins front 26.5 N·m (20 ft-lb), rear 43 N·m (32 ft-lb) [BR-27] [BR-40]; hose bolt with two NEW copper washers 18.2 N·m (13 ft-lb) [BR-27]
+Brembo: caliper bolts front 153.5 N·m (113 ft-lb) [BR-28], rear 84.3 N·m (62 ft-lb) [BR-41]; tube nut 14.8 - 17.6 N·m (11 - 12 ft-lb) [BR-33]; pads, pins, spring, clips in [BR-31]
+1. ABS unit still unplugged. Bleed rear right, front left, rear left, front right [BR-11]
+2. Bleeders: standard front 7.8 N·m (69 in-lb) [BR-27], rear 8.4 N·m (74 in-lb) [BR-40]; Brembo, two per caliper, 13.5 N·m (10 ft-lb) [BR-28] [BR-41]
+3. ABS unit or battery back on [BR-10], reservoir between MIN and MAX [BR-10]
+4. Pedal pumped firm, rotor must not drag [BR-29]
+5. Engine running, press hard about 5 seconds: no leaks [BR-14]
+6. Steering fully left and right: hoses must not twist or touch [BR-12]
+7. {LUG}
+8. New pads or rotors: bed them in [BR-38]

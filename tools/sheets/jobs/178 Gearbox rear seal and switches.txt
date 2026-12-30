@@ -1,0 +1,29 @@
+=== Gearbox rear seal and switches | Rear oil seal of the gearbox, manual and automatic; back-up lamp switch and park/neutral switch of the manual gearbox | transmission leak at the driveshaft, output shaft seal, reverse lights not working, back up light switch, neutral switch, tail shaft seal
+--- rear oil seal
+Part: rear oil seal, always new [MT-10] [AT-234]; new driveshaft bolts and nuts [PR-6]
+1. Driveshaft off, do not dent its tube [MT-10]: sheet Driveshaft. Automatic: exhaust front pipe and center muffler off first [AT-234]
+2. Look at the sleeve of the driveshaft: a deep groove will make a new seal leak too (general advice, not from the manual)
+3. Manual: pull the seal with a seal puller [MT-10]. Automatic: pry it out with a flat screwdriver, do not scratch the housing [AT-234]
+4. Manual: grease on the lip, drive it in straight until it stands 1.2 - 2.2 mm (0.047 - 0.087 in) out of the housing edge [MT-10]
+Automatic: automatic fluid on the seal, drive it in until flush [AT-234]
+5. Driveshaft on, marks in line, new bolts and nuts 73.5 N·m (7.5 kg-m, 54 ft-lb) [PR-6]
+6. Exhaust back on with new gaskets and its torques: sheet Catalysts, front pipe and muffler
+7. Check the level: manual at the filler hole [MT-10], automatic with the dipstick, sheet Automatic fluid [AT-234]
+--- back-up lamp switch and park/neutral switch, manual gearbox
+Test with an ohmmeter, switch unplugged [MT-11]
+Back-up lamp switch: connected only in reverse [MT-11]
+Park/neutral switch: connected only in neutral [MT-11]
+Reverse lamps dead on both sides: check the fuse and bulbs first (general advice, not from the manual)
+1. Both switches sit on the rear part of the gearbox, the picture shows them [MT-11]. The plug of the back-up lamp switch is only reachable with the gearbox lowered a little on a jack [MT-20]
+2. Lowering: support the gearbox, remove the crossmember bolts, lower only a little and watch hoses and wiring. Refit 49 N·m (5.0 kg-m, 36 ft-lb) [MT-18]
+3. Unscrew the switch, catch some oil. Clean the old sealant off the thread [MT-59]
+4. The park/neutral switch has a loose plunger behind it: do not lose it, it goes back in first [MT-59]
+5. Silicone RTV sealant on the thread [MT-59], switch 28.0 N·m (2.9 kg-m, 21 ft-lb) [MT-23]
+6. Plug in, test, check the gearbox oil level [MT-9]
+--- torques and checks before driving
+1. Driveshaft: marks in line, new bolts and nuts 73.5 N·m (54 ft-lb) [PR-6]
+2. Exhaust: rear muffler brackets 14.2 N·m (10 ft-lb). Automatic, front pipe and center muffler were off: front pipe to catalysts 52.5 N·m (39 ft-lb), to center muffler 57.9 N·m (43 ft-lb), rear joint 34.8 N·m (26 ft-lb), new gaskets [EX-3]
+3. Gearbox was lowered: rear mount and crossmember bolts 49 N·m (36 ft-lb), jack out [MT-18]
+4. Manual: both switches plugged in, 28.0 N·m (21 ft-lb) [MT-23]. Oil up to the filler hole [MT-10], plug 34.5 N·m (25 ft-lb) [MT-22]
+5. Automatic: fluid level right, sheet Automatic fluid [AT-234]
+6. Start in neutral: reverse lamps only in reverse, no drips at the seal after a short drive (general advice, not from the manual)

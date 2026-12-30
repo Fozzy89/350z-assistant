@@ -1,0 +1,24 @@
+=== Clutch does not release | Clutch pedal stays on the floor or is soft, or the clutch does not disengage | clutch pedal stuck to the floor, no clutch pressure, pedal went to the floor, can't get into gear, grinds into reverse, spongy clutch, clutch fluid gone, slave cylinder failure
+--- what to do right now, easy checks
+1. Not safe to drive: you may not be able to stop the engine from pushing the car. Stop, engine off, have it towed (general advice, not from the manual)
+2. Clutch reservoir under the hood: low or empty means a leak. The fluid eats paint [CL-7]
+3. Look at the bottom seam between engine and gearbox housing: wet there with a falling level points to the slave cylinder (CSC) inside the housing [known issues]
+4. Look for fluid in the driver's footwell at the pedal rod and under the hood at the master cylinder and pipes (general advice, not from the manual)
+5. This is the best known weak spot of the manual gearbox cars with this engine: pedal falls, stays down or loses pressure in heat and traffic, sometimes comes back when cool [known issues]
+6. Topping up helps for a short time only. The leak stays (general advice, not from the manual)
+--- causes in the factory order
+1. Pedal: the pin between pedal and master cylinder rod must float freely, and the pedal must move freely with the pin out [CL-4] [CL-5]
+2. Air in the line: bleed it with the pedal and a helper. Do NOT use a vacuum or pressure bleeder: it leaves air inside [CL-7]. See the sheet Clutch bleeding and pedal
+3. Master cylinder piston cup damaged [CL-4]. See the sheet Clutch master cylinder
+4. Slave cylinder (CSC) worn, dirty or damaged [CL-4]: gearbox out. There is no slave cylinder outside on this car [known issues]
+5. Clutch disc bent, lining broken, dirty, oily, or splines without grease [CL-4]
+6. Diaphragm spring damaged or uneven, then the pressure plate bent [CL-4]
+7. No leak, no air, pedal still falls: master cylinder first, it can be changed with the gearbox in (general advice, not from the manual)
+--- what to replace together, after the repair
+1. Gearbox out means always new: slave cylinder body and its tube [CL-16]
+2. Clutch disc and cover only as a set [CL-17]. Many owners change the clutch at the same time, and the master cylinder too [known issues]
+3. Bleed until no bubbles come out: press the pedal slowly several times and hold it down, open, close, let go, wait 5 seconds [CL-7]
+4. Bleeder 4.5 N·m (0.46 kg-m, 40 in-lb), inch-pounds [CL-11]
+5. Test before driving: engine running, clutch pressed, wait a moment, reverse must go in without grinding (general advice, not from the manual)
+6. Nissan had a service campaign for this part on 2007 cars: ask a dealer with the VIN what was done [known issues]
+7. The whole job: see the sheet Clutch

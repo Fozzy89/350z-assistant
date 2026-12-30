@@ -1,0 +1,2900 @@
+[
+{
+"id": 7001,
+"ask": "clutch kit is here and im doing it saturday, what else do i need to buy and whats first",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "001"
+},
+{
+"id": 7002,
+"ask": "back pads look thin, how do i swap them",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "002"
+},
+{
+"id": 7003,
+"ask": "front brakes normal ones, pads and rotors, how do i do it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "003"
+},
+{
+"id": 7004,
+"ask": "got the brembos, how do the pads come out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "004"
+},
+{
+"id": 7005,
+"ask": "need the big intake top off, how",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "005"
+},
+{
+"id": 7006,
+"ask": "never changed the plugs, 110k. how hard and how tight",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "006"
+},
+{
+"id": 7007,
+"ask": "oil sweating at the edge of the valve cover drivers side",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "007"
+},
+{
+"id": 7008,
+"ask": "front shocks are shot, can i do it at home",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "008"
+},
+{
+"id": 7009,
+"ask": "want new shocks in the back",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "009"
+},
+{
+"id": 7010,
+"ask": "bushing torn on the front lower arm, how does the arm come out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "010"
+},
+{
+"id": 7011,
+"ask": "alternators dead for sure, how do i get it out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "011"
+},
+{
+"id": 7012,
+"ask": "starter tested bad, how do i get to it. stick",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "012"
+},
+{
+"id": 7013,
+"ask": "radiator tank is cracked, putting a new one in",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "013"
+},
+{
+"id": 7014,
+"ask": "coolant is brown, want to swap it and the thermostat too",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "014"
+},
+{
+"id": 7015,
+"ask": "serpentine belt is cracked how does it route and come off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "015"
+},
+{
+"id": 7016,
+"ask": "first oil change on this thing, whats it take",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "016"
+},
+{
+"id": 7017,
+"ask": "front hub is growling, bearing time",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "017"
+},
+{
+"id": 7018,
+"ask": "rear bearing is bad left side, what comes off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "018"
+},
+{
+"id": 7019,
+"ask": "window motor is burned out drivers door",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "019"
+},
+{
+"id": 7020,
+"ask": "fuel pump dead, where do i even get to it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "020"
+},
+{
+"id": 7021,
+"ask": "front cover leaks at the bottom corner, need to reseal",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "021"
+},
+{
+"id": 7101,
+"ask": "one injector is bad, how do i change it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "101"
+},
+{
+"id": 7102,
+"ask": "water pump leaks, im doing it myself",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "102"
+},
+{
+"id": 7103,
+"ask": "chain guides are worn, need to do all the chains",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "103"
+},
+{
+"id": 7104,
+"ask": "which sensor is the exhaust cam one and how does it come out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "104"
+},
+{
+"id": 7105,
+"ask": "want to pull the throttle bodies and clean them",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "105"
+},
+{
+"id": 7106,
+"ask": "o2 sensor before the cat right side, how to change",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "106"
+},
+{
+"id": 7107,
+"ask": "swapping cats, what gaskets and how tight",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "107"
+},
+{
+"id": 7108,
+"ask": "header stud broke on the drivers side, how do i get the manifold off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "108"
+},
+{
+"id": 7109,
+"ask": "bottom oil pan is dented, new one",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "109"
+},
+{
+"id": 7110,
+"ask": "the aluminum oil pan leaks, does the engine come out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "110"
+},
+{
+"id": 7111,
+"ask": "oil behind the crank pulley",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "111"
+},
+{
+"id": 7112,
+"ask": "rear main leaks, trans is already out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "112"
+},
+{
+"id": 7113,
+"ask": "how do i hook up a real oil gauge and what should it read",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "113"
+},
+{
+"id": 7114,
+"ask": "one of the two radiator fans dont spin",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "114"
+},
+{
+"id": 7115,
+"ask": "coolant drips but i cant find where from",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "115"
+},
+{
+"id": 7116,
+"ask": "how do i do a compression test on this",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "116"
+},
+{
+"id": 7117,
+"ask": "head gasket blown for sure, how big is this job",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "117"
+},
+{
+"id": 7118,
+"ask": "how do i check valve lash",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "118"
+},
+{
+"id": 7119,
+"ask": "air filters, how many and where",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "119"
+},
+{
+"id": 7120,
+"ask": "pcv valve location and how to test",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "120"
+},
+{
+"id": 7121,
+"ask": "whats the fuel pressure supposed to be and how do i measure it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "121"
+},
+{
+"id": 7122,
+"ask": "gas pedal assembly swap",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "122"
+},
+{
+"id": 7123,
+"ask": "had the battery off, idles weird now, whats the procedure",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "123"
+},
+{
+"id": 7124,
+"ask": "coolant temp sensor where is it and how do i test it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "124"
+},
+{
+"id": 7125,
+"ask": "knock sensor where is it on this motor",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "125"
+},
+{
+"id": 7126,
+"ask": "vtc solenoid test",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "126"
+},
+{
+"id": 7127,
+"ask": "where is the purge valve",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "127"
+},
+{
+"id": 7128,
+"ask": "heard about oil galley gaskets on these, how do i do them",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "128"
+},
+{
+"id": 7129,
+"ask": "motor mounts collapsed, how to change",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "129"
+},
+{
+"id": 7130,
+"ask": "pulling the engine, up or down and what do i unhook",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "130"
+},
+{
+"id": 7131,
+"ask": "spun a bearing, rebuilding the bottom end, what clearances",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "131"
+},
+{
+"id": 7132,
+"ask": "burns oil on startup, valve seals. can i do them in the car",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "132"
+},
+{
+"id": 7133,
+"ask": "bent valve, what are the seat and guide specs",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "133"
+},
+{
+"id": 7134,
+"ask": "gas gauge sender swap",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "134"
+},
+{
+"id": 7135,
+"ask": "dropping the gas tank",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "135"
+},
+{
+"id": 7136,
+"ask": "strut bar off to get to stuff, how tight does it go back",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "136"
+},
+{
+"id": 7137,
+"ask": "just hit 60k miles what should i do to it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "137"
+},
+{
+"id": 7138,
+"ask": "ecu is bad supposedly, how do i swap it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "138"
+},
+{
+"id": 7141,
+"ask": "change trans fluid 6 speed, what and how much",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "141"
+},
+{
+"id": 7142,
+"ask": "auto trans fluid check, theres no normal dipstick",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "142"
+},
+{
+"id": 7143,
+"ask": "rear diff fluid change",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "143"
+},
+{
+"id": 7144,
+"ask": "flush brake fluid whats the wheel order",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "144"
+},
+{
+"id": 7145,
+"ask": "clutch pedal is mushy, how do i bleed it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "145"
+},
+{
+"id": 7146,
+"ask": "clutch master is leaking into the footwell",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "146"
+},
+{
+"id": 7147,
+"ask": "new caliper front right, how",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "147"
+},
+{
+"id": 7148,
+"ask": "rebuilding calipers with a seal kit",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "148"
+},
+{
+"id": 7149,
+"ask": "brake line to the front left hose is rusty",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "149"
+},
+{
+"id": 7150,
+"ask": "brake master swap, do i bench bleed it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "150"
+},
+{
+"id": 7151,
+"ask": "how do i test the brake booster",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "151"
+},
+{
+"id": 7152,
+"ask": "brake lights stay on all the time",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "152"
+},
+{
+"id": 7153,
+"ask": "hand brake pulls up like 12 clicks",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "153"
+},
+{
+"id": 7154,
+"ask": "parking brake shoes, how do i change them",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "154"
+},
+{
+"id": 7155,
+"ask": "ebrake cable snapped",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "155"
+},
+{
+"id": 7156,
+"ask": "abs sensor rear left, replace",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "156"
+},
+{
+"id": 7157,
+"ask": "need to swap the abs pump thing",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "157"
+},
+{
+"id": 7158,
+"ask": "outer tie rod ends both sides",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "158"
+},
+{
+"id": 7159,
+"ask": "rack is leaking, take it out how",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "159"
+},
+{
+"id": 7160,
+"ask": "ps pump swap",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "160"
+},
+{
+"id": 7161,
+"ask": "steering fluid flush",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "161"
+},
+{
+"id": 7162,
+"ask": "steering column has play",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "162"
+},
+{
+"id": 7163,
+"ask": "front sway bar bushings",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "163"
+},
+{
+"id": 7164,
+"ask": "rear sway end links",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "164"
+},
+{
+"id": 7165,
+"ask": "front upper arm ball joint is loose",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "165"
+},
+{
+"id": 7166,
+"ask": "rear lower arm where the spring sits, how does it come off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "166"
+},
+{
+"id": 7167,
+"ask": "rear upper arm replacement",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "167"
+},
+{
+"id": 7168,
+"ask": "cv boot ripped rear right",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "168"
+},
+{
+"id": 7169,
+"ask": "driveshaft out, what bolts and torque",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "169"
+},
+{
+"id": 7170,
+"ask": "diff leaks where the axle goes in",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "170"
+},
+{
+"id": 7171,
+"ask": "leak at the front of the diff where the driveshaft bolts",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "171"
+},
+{
+"id": 7172,
+"ask": "taking the whole diff out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "172"
+},
+{
+"id": 7173,
+"ask": "dropping the rear subframe",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "173"
+},
+{
+"id": 7174,
+"ask": "alignment specs please, stock height",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "174"
+},
+{
+"id": 7175,
+"ask": "wheel torque and stud snapped",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "175"
+},
+{
+"id": 7176,
+"ask": "new tpms sensor, how do i register it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "176"
+},
+{
+"id": 7177,
+"ask": "shifter feels sloppy 6 speed",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "177"
+},
+{
+"id": 7178,
+"ask": "leak at the tail of the 6 speed",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "178"
+},
+{
+"id": 7179,
+"ask": "3rd gear synchro is gone, rebuild it?",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "179"
+},
+{
+"id": 7180,
+"ask": "auto trans has to come out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "180"
+},
+{
+"id": 7181,
+"ask": "auto shifter cable adjust",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "181"
+},
+{
+"id": 7182,
+"ask": "valve body or tcm on the auto, whats inside and how to swap",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "182"
+},
+{
+"id": 7183,
+"ask": "front crossmember off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "183"
+},
+{
+"id": 7191,
+"ask": "new battery what size and what order",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "191"
+},
+{
+"id": 7192,
+"ask": "low beam is out, xenon i think",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "192"
+},
+{
+"id": 7193,
+"ask": "front turn signal bulb and side marker",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "193"
+},
+{
+"id": 7194,
+"ask": "tail light has water in it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "194"
+},
+{
+"id": 7195,
+"ask": "front bumper cover off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "195"
+},
+{
+"id": 7196,
+"ask": "rear bumper cover removal",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "196"
+},
+{
+"id": 7197,
+"ask": "fender liner is flapping",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "197"
+},
+{
+"id": 7198,
+"ask": "hood is not lined up",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "198"
+},
+{
+"id": 7199,
+"ask": "door card off without breaking clips",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "199"
+},
+{
+"id": 7200,
+"ask": "outside door handle broke",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "200"
+},
+{
+"id": 7201,
+"ask": "side mirror got smacked",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "201"
+},
+{
+"id": 7202,
+"ask": "window whistles at highway speed",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "202"
+},
+{
+"id": 7203,
+"ask": "rear hatch wont stay up",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "203"
+},
+{
+"id": 7204,
+"ask": "trunk wont latch on my roadster",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "204"
+},
+{
+"id": 7205,
+"ask": "front wiper arms wobble",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "205"
+},
+{
+"id": 7206,
+"ask": "back wiper doesnt move",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "206"
+},
+{
+"id": 7207,
+"ask": "washer sprays nothing but i hear a buzz",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "207"
+},
+{
+"id": 7208,
+"ask": "horn dead",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "208"
+},
+{
+"id": 7209,
+"ask": "heater fan only works on high or not at all",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "209"
+},
+{
+"id": 7210,
+"ask": "heater core leaking on the carpet passenger side",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "210"
+},
+{
+"id": 7211,
+"ask": "ac compressor seized",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "211"
+},
+{
+"id": 7212,
+"ask": "how much refrigerant and what oil does the ac take",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "212"
+},
+{
+"id": 7213,
+"ask": "condenser has a rock hole",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "213"
+},
+{
+"id": 7214,
+"ask": "evaporator leaks, how do i get at it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "214"
+},
+{
+"id": 7215,
+"ask": "the flap motor under the dash clicks all the time",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "215"
+},
+{
+"id": 7216,
+"ask": "steering wheel swap, how do i get the airbag off safe",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "216"
+},
+{
+"id": 7217,
+"ask": "passenger airbag has a cracked cover",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "217"
+},
+{
+"id": 7218,
+"ask": "seat belt wont retract",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "218"
+},
+{
+"id": 7219,
+"ask": "driver seat rocks a bit when i brake",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "219"
+},
+{
+"id": 7220,
+"ask": "which fuse is for the cig lighter",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "220"
+},
+{
+"id": 7221,
+"ask": "where are the body computer and the under hood fuse computer",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "221"
+},
+{
+"id": 7222,
+"ask": "whole dash has to come out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "222"
+},
+{
+"id": 7223,
+"ask": "center console off for the shifter",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "223"
+},
+{
+"id": 7224,
+"ask": "gauge cluster out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "224"
+},
+{
+"id": 7225,
+"ask": "factory radio out for aftermarket",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "225"
+},
+{
+"id": 7226,
+"ask": "combo switch for lights is loose, how to change",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "226"
+},
+{
+"id": 7227,
+"ask": "lost a key, how do i get a new one going",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "227"
+},
+{
+"id": 7228,
+"ask": "convertible top wont move at all",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "228"
+},
+{
+"id": 7229,
+"ask": "soft top fabric replacement",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "229"
+},
+{
+"id": 7230,
+"ask": "gas door wont pop open",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "230"
+},
+{
+"id": 7231,
+"ask": "wet carpet after rain",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "231"
+},
+{
+"id": 7232,
+"ask": "windshield is cracked, can i replace it myself",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "232"
+},
+{
+"id": 7233,
+"ask": "clock is wrong and garage opener buttons programming",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "233"
+},
+{
+"id": 7234,
+"ask": "carpet out to dry",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "234"
+},
+{
+"id": 7235,
+"ask": "seat heater only warms the back part",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "235"
+},
+{
+"id": 7301,
+"ask": "turn key get nothing, lights work",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "301"
+},
+{
+"id": 7302,
+"ask": "cranks forever, no fire",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "302"
+},
+{
+"id": 7303,
+"ask": "red car light on dash flashing and wont start",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "303"
+},
+{
+"id": 7304,
+"ask": "dies when i come to a stop",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "304"
+},
+{
+"id": 7305,
+"ask": "takes 5 sec of cranking every morning",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "305"
+},
+{
+"id": 7306,
+"ask": "idle goes up and down 600 to 1200",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "306"
+},
+{
+"id": 7307,
+"ask": "how do i teach it to idle again, no scan tool",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "307"
+},
+{
+"id": 7308,
+"ask": "p0304 and shakes",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "308"
+},
+{
+"id": 7309,
+"ask": "bogs when i step on it from 2k",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "309"
+},
+{
+"id": 7310,
+"ask": "wont rev past like 2500, no power",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "310"
+},
+{
+"id": 7311,
+"ask": "pinging uphill in summer",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "311"
+},
+{
+"id": 7312,
+"ask": "pops through the exhaust when i let off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "312"
+},
+{
+"id": 7313,
+"ask": "temp creeps up in traffic only",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "313"
+},
+{
+"id": 7314,
+"ask": "adding coolant every week, no puddle",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "314"
+},
+{
+"id": 7315,
+"ask": "oil pressure gauge drops low at hot idle",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "315"
+},
+{
+"id": 7316,
+"ask": "how do i pull codes with just the pedal",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "316"
+},
+{
+"id": 7317,
+"ask": "p0171 and p0174",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "317"
+},
+{
+"id": 7318,
+"ask": "p2135",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "318"
+},
+{
+"id": 7319,
+"ask": "p0335 came up",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "319"
+},
+{
+"id": 7320,
+"ask": "p0011 with no noise",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "320"
+},
+{
+"id": 7321,
+"ask": "p0327",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "321"
+},
+{
+"id": 7322,
+"ask": "p0420, cat dead?",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "322"
+},
+{
+"id": 7323,
+"ask": "p0455 but cap is tight",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "323"
+},
+{
+"id": 7324,
+"ask": "failed smog, monitors not ready",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "324"
+},
+{
+"id": 7325,
+"ask": "puff of blue smoke in the morning",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "325"
+},
+{
+"id": 7326,
+"ask": "oil spots, where do these usually leak",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "326"
+},
+{
+"id": 7327,
+"ask": "using a quart every 800 miles",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "327"
+},
+{
+"id": 7328,
+"ask": "ticking noise from the top",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "328"
+},
+{
+"id": 7329,
+"ask": "smells like gas when i park it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "329"
+},
+{
+"id": 7330,
+"ask": "rotten egg smell after a hard drive",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "330"
+},
+{
+"id": 7331,
+"ask": "battery light on, drives fine",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "331"
+},
+{
+"id": 7332,
+"ask": "dead if i dont drive it 3 days",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "332"
+},
+{
+"id": 7333,
+"ask": "jumped it and it died again when i pulled the cables",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "333"
+},
+{
+"id": 7334,
+"ask": "whole car vibrates at a red light",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "334"
+},
+{
+"id": 7335,
+"ask": "12 mpg what gives",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "335"
+},
+{
+"id": 7336,
+"ask": "temp gauge never gets to the middle",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "336"
+},
+{
+"id": 7351,
+"ask": "squeaks when i brake light",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "351"
+},
+{
+"id": 7352,
+"ask": "pedal goes halfway before it bites",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "352"
+},
+{
+"id": 7353,
+"ask": "brake pedal is rock hard",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "353"
+},
+{
+"id": 7354,
+"ask": "steering wheel shakes when braking from 70",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "354"
+},
+{
+"id": 7355,
+"ask": "car dives left when i brake",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "355"
+},
+{
+"id": 7356,
+"ask": "red brake light flickers in corners",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "356"
+},
+{
+"id": 7357,
+"ask": "slip light and vdc off both on",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "357"
+},
+{
+"id": 7358,
+"ask": "ebrake doesnt hold on a hill",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "358"
+},
+{
+"id": 7359,
+"ask": "clunk over speed bumps up front",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "359"
+},
+{
+"id": 7360,
+"ask": "thud from the back when i shift",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "360"
+},
+{
+"id": 7361,
+"ask": "shakes at 65 smooth at 80",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "361"
+},
+{
+"id": 7362,
+"ask": "drone that gets louder with speed",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "362"
+},
+{
+"id": 7363,
+"ask": "steering is heavy when parking",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "363"
+},
+{
+"id": 7364,
+"ask": "groans when i turn the wheel at a stop",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "364"
+},
+{
+"id": 7365,
+"ask": "wanders all over the highway",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "365"
+},
+{
+"id": 7366,
+"ask": "inside of the rear tires is bald",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "366"
+},
+{
+"id": 7367,
+"ask": "rpm jumps but car doesnt in 5th",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "367"
+},
+{
+"id": 7368,
+"ask": "cant get into first, grinds reverse",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "368"
+},
+{
+"id": 7369,
+"ask": "chirp that goes away with clutch down",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "369"
+},
+{
+"id": 7370,
+"ask": "2nd gear crunches when cold",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "370"
+},
+{
+"id": 7371,
+"ask": "auto wont go in drive takes 5 seconds",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "371"
+},
+{
+"id": 7372,
+"ask": "auto slams 2 to 3",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "372"
+},
+{
+"id": 7373,
+"ask": "click when i pull off, from the back",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "373"
+},
+{
+"id": 7374,
+"ask": "whine from the back at 50 on coast",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "374"
+},
+{
+"id": 7375,
+"ask": "red drip in the middle of the car",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "375"
+},
+{
+"id": 7376,
+"ask": "tire light stays on, pressures are right",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "376"
+},
+{
+"id": 7377,
+"ask": "airbag light blinking",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "377"
+},
+{
+"id": 7378,
+"ask": "ac blows warm",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "378"
+},
+{
+"id": 7379,
+"ask": "no heat driver side",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "379"
+},
+{
+"id": 7380,
+"ask": "vents smell like old socks",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "380"
+},
+{
+"id": 7381,
+"ask": "can the climate control test itself",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "381"
+},
+{
+"id": 7382,
+"ask": "passenger window goes down but not up",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "382"
+},
+{
+"id": 7383,
+"ask": "remote stopped working, key works",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "383"
+},
+{
+"id": 7384,
+"ask": "alarm goes off at night for no reason",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "384"
+},
+{
+"id": 7385,
+"ask": "dome light wont shut off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "385"
+},
+{
+"id": 7386,
+"ask": "one low beam and one brake light out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "386"
+},
+{
+"id": 7387,
+"ask": "blinker clicks super fast",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "387"
+},
+{
+"id": 7388,
+"ask": "wipers stop in the middle of the glass",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "388"
+},
+{
+"id": 7389,
+"ask": "horn beeps by itself when turning",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "389"
+},
+{
+"id": 7390,
+"ask": "speedo stopped working",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "390"
+},
+{
+"id": 7391,
+"ask": "gas gauge says half and it ran out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "391"
+},
+{
+"id": 7392,
+"ask": "trip computer thing shows dashes",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "392"
+},
+{
+"id": 7393,
+"ask": "constant beep when i open the door",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "393"
+},
+{
+"id": 7394,
+"ask": "steering wheel volume buttons dead",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "394"
+},
+{
+"id": 7395,
+"ask": "rear defrost only clears half",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "395"
+},
+{
+"id": 7396,
+"ask": "top stops halfway folding",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "396"
+},
+{
+"id": 7397,
+"ask": "hatch wont open with the button",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "397"
+},
+{
+"id": 7398,
+"ask": "rattle behind my head",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "398"
+},
+{
+"id": 7399,
+"ask": "sat 8 months in a garage, what before i start it",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "399"
+},
+{
+"id": 7501,
+"ask": "p0131",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "501"
+},
+{
+"id": 7502,
+"ask": "p0037",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "502"
+},
+{
+"id": 7503,
+"ask": "p0138",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "503"
+},
+{
+"id": 7504,
+"ask": "p0101",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "504"
+},
+{
+"id": 7505,
+"ask": "p0113",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "505"
+},
+{
+"id": 7506,
+"ask": "p0117",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "506"
+},
+{
+"id": 7507,
+"ask": "p0197",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "507"
+},
+{
+"id": 7508,
+"ask": "p0182",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "508"
+},
+{
+"id": 7509,
+"ask": "p0447",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "509"
+},
+{
+"id": 7510,
+"ask": "p0463",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "510"
+},
+{
+"id": 7511,
+"ask": "p0500",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "511"
+},
+{
+"id": 7512,
+"ask": "p0550",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "512"
+},
+{
+"id": 7513,
+"ask": "p0605",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "513"
+},
+{
+"id": 7514,
+"ask": "p0643",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "514"
+},
+{
+"id": 7515,
+"ask": "p0850",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "515"
+},
+{
+"id": 7516,
+"ask": "p1212",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "516"
+},
+{
+"id": 7517,
+"ask": "p050e",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "517"
+},
+{
+"id": 7518,
+"ask": "cruise wont set",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "518"
+},
+{
+"id": 7519,
+"ask": "p1805",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "519"
+},
+{
+"id": 7520,
+"ask": "u1001",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "520"
+},
+{
+"id": 7521,
+"ask": "p0744",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "521"
+},
+{
+"id": 7522,
+"ask": "p0705",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "522"
+},
+{
+"id": 7523,
+"ask": "p0710",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "523"
+},
+{
+"id": 7524,
+"ask": "p0731",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "524"
+},
+{
+"id": 7525,
+"ask": "p0745",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "525"
+},
+{
+"id": 7526,
+"ask": "c1101",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "526"
+},
+{
+"id": 7527,
+"ask": "c1110",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "527"
+},
+{
+"id": 7528,
+"ask": "c1143",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "528"
+},
+{
+"id": 7529,
+"ask": "c1704",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "529"
+},
+{
+"id": 7530,
+"ask": "b1049",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "530"
+},
+{
+"id": 7531,
+"ask": "got 5 codes at once, p0011 p0300 p0420 p0171 c1130",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "531"
+},
+{
+"id": 7532,
+"ask": "cuts out randomly for a second",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "532"
+},
+{
+"id": 7533,
+"ask": "new cat sensor and code came back next day",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "533"
+},
+{
+"id": 7534,
+"ask": "feels down on power, no lights",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "534"
+},
+{
+"id": 7535,
+"ask": "how do i check if a relay is good",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "535"
+},
+{
+"id": 7536,
+"ask": "lights dim and gauges twitch when i rev",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "536"
+},
+{
+"id": 7537,
+"ask": "previous owner put an alarm in, weird stuff happens",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "537"
+},
+{
+"id": 7538,
+"ask": "just bought it, seller says no codes ever",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "538"
+},
+{
+"id": 7539,
+"ask": "what should i write down when it acts up",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "539"
+},
+{
+"id": 7550,
+"ask": "weird noise, dont know from where, how do i narrow it down",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "550"
+},
+{
+"id": 7401,
+"ask": "jack put a dent in the sill, is that spot ok to lift",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "401"
+},
+{
+"id": 7402,
+"ask": "fuel sprayed on me when i cracked the line",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "402"
+},
+{
+"id": 7403,
+"ask": "kid pushed the brake pedal while caliper was hanging",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "403"
+},
+{
+"id": 7404,
+"ask": "did pads and pedal goes to the floor",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "404"
+},
+{
+"id": 7405,
+"ask": "piston wont push back in",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "405"
+},
+{
+"id": 7406,
+"ask": "caliper was hanging by its hose all night",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "406"
+},
+{
+"id": 7407,
+"ask": "got brake fluid on the new pads",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "407"
+},
+{
+"id": 7408,
+"ask": "it overheated once last month, runs fine now",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "408"
+},
+{
+"id": 7409,
+"ask": "started it after the oil change and light stayed on, forgot the filter",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "409"
+},
+{
+"id": 7410,
+"ask": "over torqued lugs with an impact, one spins",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "410"
+},
+{
+"id": 7411,
+"ask": "can i use two ratchet straps on the spring",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "411"
+},
+{
+"id": 7412,
+"ask": "airbag light after i took the seat out",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "412"
+},
+{
+"id": 7413,
+"ask": "steering wheel spun a couple times while the shaft was off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "413"
+},
+{
+"id": 7414,
+"ask": "went way past torque on a valve cover bolt",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "414"
+},
+{
+"id": 7415,
+"ask": "snapped an exhaust stud flush",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "415"
+},
+{
+"id": 7416,
+"ask": "spark plug hole threads came out with the plug",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "416"
+},
+{
+"id": 7417,
+"ask": "bolt head is round on the caliper bracket",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "417"
+},
+{
+"id": 7418,
+"ask": "dropped a nut down the intake",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "418"
+},
+{
+"id": 7419,
+"ask": "got one bolt left, car is together",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "419"
+},
+{
+"id": 7420,
+"ask": "reused the old plenum gasket, ok?",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "420"
+},
+{
+"id": 7421,
+"ask": "rotor wont come off the hub",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "421"
+},
+{
+"id": 7422,
+"ask": "lock nut key is gone",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "422"
+},
+{
+"id": 7423,
+"ask": "ball joint wont separate",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "423"
+},
+{
+"id": 7424,
+"ask": "clutch pedal stays on the floor after the job",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "424"
+},
+{
+"id": 7425,
+"ask": "trans is an inch from the engine and wont go",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "425"
+},
+{
+"id": 7426,
+"ask": "idles at 1500 after i did plugs",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "426"
+},
+{
+"id": 7427,
+"ask": "cel on right after i did the intake",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "427"
+},
+{
+"id": 7428,
+"ask": "wont start after i changed the alternator",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "428"
+},
+{
+"id": 7429,
+"ask": "put coolant in the washer tank",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "429"
+},
+{
+"id": 7430,
+"ask": "oil is a half inch over full",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "430"
+},
+{
+"id": 7431,
+"ask": "mixed green and orange coolant",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "431"
+},
+{
+"id": 7432,
+"ask": "belt got soaked in coolant",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "432"
+},
+{
+"id": 7433,
+"ask": "window wont go up all the way since the battery was off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "433"
+},
+{
+"id": 7434,
+"ask": "keys are in the car",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "434"
+},
+{
+"id": 7435,
+"ask": "battery dead and the battery is behind a locked hatch?",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "435"
+},
+{
+"id": 7436,
+"ask": "auto stuck in park",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "436"
+},
+{
+"id": 7437,
+"ask": "roadster roof stuck and its starting to rain",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "437"
+},
+{
+"id": 7438,
+"ask": "squeal since i did the front brakes",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "438"
+},
+{
+"id": 7439,
+"ask": "yellow engine light on steady, 300 mile trip tomorrow",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "439"
+},
+{
+"id": 7440,
+"ask": "how do i get it on a tow truck, its low",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "440"
+},
+{
+"id": 7441,
+"ask": "brakes are half apart and store closed, can i leave it like this",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "441"
+},
+{
+"id": 7442,
+"ask": "my kids play in the garage where the car is up",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "442"
+},
+{
+"id": 7443,
+"ask": "sparks flew when i hooked the battery up",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "443"
+},
+{
+"id": 7444,
+"ask": "chain jumped a tooth i think while i had it off",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "444"
+},
+{
+"id": 7445,
+"ask": "dropped the maf on concrete",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "445"
+},
+{
+"id": 7446,
+"ask": "battery acid on my hands",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "446"
+},
+{
+"id": 7447,
+"ask": "street was flooded, drove thru up to the doors",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "447"
+},
+{
+"id": 7448,
+"ask": "put diesel in",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "448"
+},
+{
+"id": 7449,
+"ask": "not sure i pulled the pin on the belt tensioner",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "449"
+},
+{
+"id": 7450,
+"ask": "slid into a curb, wheel sits funny",
+"kind": "new7",
+"answer": "",
+"must": [],
+"pages": [],
+"sheet": "450"
+}
+]

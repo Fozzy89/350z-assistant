@@ -1,0 +1,19 @@
+=== Clutch pedal on the floor | Clutch pedal stays down after a job, or was pressed with the clutch line open | clutch pedal stuck down after job, can I press the clutch pedal, no clutch pedal, pressed clutch with line off, slave cylinder popped out, clutch wont bleed
+--- pedal pressed with the line open, or gearbox out
+STOP pressing the pedal. With the line open or the gearbox out, nobody touches it [MT-20]
+1. Line open, gearbox in: fluid pumped out, air went in. Catch the fluid, wash paint with water at once [MT-20]
+2. Close the line: clutch tube flare nut 16.2 N·m (1.7 kg-m, 12 ft-lb) [CL-15], then bleed, next part
+3. Gearbox out: with the gearbox off, nothing stops the slave cylinder in the housing, its piston can come off [CL-13]. The manual replaces the slave cylinder (CSC body) and its tube anyway whenever the gearbox was out [CL-11] [MT-20]
+4. Never push the new slave cylinder in and out by hand [CL-13]
+5. Pressed again after the new slave cylinder was on, gearbox still out: look at it, leaking or off its seat means another new one (general advice, not from the manual)
+--- pedal on the floor or soft after the job
+Do not start it in gear and do not drive: the clutch may not release (general advice, not from the manual)
+1. Pull the pedal up by hand. Look at the clutch reservoir and fill it with new DOT 3 to between MIN and MAX [MA-20] [CL-2]
+2. Look for leaks: master cylinder at the pedal, hose, tube, and where engine and gearbox meet (general advice, not from the manual)
+3. Bleed by hand, never with vacuum or pressure: they leave air in [CL-7]
+4. Press the pedal slowly and fully several times, 2 to 3 seconds apart, and hold it. Open the bleeder, close it, release the pedal, wait 5 seconds. Repeat until no bubbles come [CL-7]
+5. Never let the reservoir run empty [CL-7]
+6. Bleeder: 4.5 N·m (0.46 kg-m, 40 in-lb), inch-pounds, very little [CL-11]
+7. Many rounds and still nothing: look at the pin between pedal and master cylinder rod [CL-5], then the master cylinder, then the slave cylinder in the gearbox housing
+8. Fluid drops and no wet spot outside: the slave cylinder leaks inside the housing, the gearbox must come out again (general advice, not from the manual)
+9. Test: engine running, pedal down, reverse must go in without grinding. Try it on a flat, empty place (general advice, not from the manual)

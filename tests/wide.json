@@ -1,0 +1,482 @@
+[
+ {
+  "id": 301,
+  "kind": "wide",
+  "ask": "how much torque on the power steering pressure line bolt at the pump and do the washers get reused",
+  "answer": "Eye bolt 50-69 N·m (37-50 ft-lb), copper washers new [PS-29/33]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 302,
+  "kind": "wide",
+  "ask": "whining from the steering after i changed the pump, how do i bleed it",
+  "answer": "PS-6 bleeding: engine off lock to lock, idle, hold ~3 s, never over 10 s at lock, watch level",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 303,
+  "kind": "wide",
+  "ask": "what fluid and how much in the rear diff",
+  "answer": "1.4 L (3 US pt), oil per MA-11, new gaskets on plugs [RFD-9]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 304,
+  "kind": "wide",
+  "ask": "torque for the outer tie rod to knuckle nut",
+  "answer": "34.4 N·m (25 ft-lb) new cotter pin [FAX-4]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 305,
+  "kind": "wide",
+  "ask": "tie rod lock nut torque",
+  "answer": "88.5 N·m (65 ft-lb) [PS-19]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 306,
+  "kind": "wide",
+  "ask": "rear axle nut torque and the bolts to the diff",
+  "answer": "240 N·m (177 ft-lb), flange nuts 71 N·m (52 ft-lb), new bolts/nuts/washers [RAX-10]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 307,
+  "kind": "wide",
+  "ask": "how do i check compression and what numbers are good",
+  "answer": "EM-89/90 values, fuel pressure release, all plugs out, throttle open",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 308,
+  "kind": "wide",
+  "ask": "oil pressure at idle hot should be what. mine reads 10 psi on a gauge",
+  "answer": "More than 98 kPa (14 psi) at 80C idle, 294 kPa (43 psi) at 2000 [LU-7]; 10 is below; stop driving; gallery gasket known issue",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 309,
+  "kind": "wide",
+  "ask": "can i change the water pump without pulling the front cover",
+  "answer": "No on VQ35HR: front timing case removal [CO-23]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 310,
+  "kind": "wide",
+  "ask": "exhaust manifold nuts torque and can i reuse them",
+  "answer": "30.5 N·m (22 ft-lb), nuts always new, order, twice? [EM-22/24]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 311,
+  "kind": "wide",
+  "ask": "o2 sensor torque",
+  "answer": "50 N·m (37 ft-lb) [EM-22]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 312,
+  "kind": "wide",
+  "ask": "which o2 sensor is bank 1",
+  "answer": "bank 1 = right (passenger) side [EM-22/EC]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 313,
+  "kind": "wide",
+  "ask": "lower oil pan leaking, does the engine have to come out",
+  "answer": "Not for lower pan; bolts 6.9 N·m (61 in-lb), RTV 4-5 mm bead [EM-26 on]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 314,
+  "kind": "wide",
+  "ask": "fluid change on the automatic, how much and which fluid",
+  "answer": "Matic J, 10.3 L, drain plug 34 N·m new gasket [AT-12]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 315,
+  "kind": "wide",
+  "ask": "how do i check the auto trans fluid level theres no normal dipstick",
+  "answer": "Level gauge bolt 5.1 N·m, idle, P, COLD range 30-50C, HOT 65C, reversed gauge [AT-12/13]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 316,
+  "kind": "wide",
+  "ask": "steering wheel nut torque",
+  "answer": "29.4-39.2 N·m (22-28 ft-lb) [PS-10]; airbag wait 3 min",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 317,
+  "kind": "wide",
+  "ask": "how do i take the airbag off the steering wheel",
+  "answer": "Ignition off, both battery cables, wait 3 min, side lids, T30 tamper Torx, new bolts 9.31 N·m [SRS-40]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 318,
+  "kind": "wide",
+  "ask": "bleeding order for the brakes",
+  "answer": "RR, FL, RL, FR; ABS connector or battery negative off [BR-11]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 319,
+  "kind": "wide",
+  "ask": "brake master cylinder nut torque",
+  "answer": "13.2 N·m (10 ft-lb) [BR-23]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 320,
+  "kind": "wide",
+  "ask": "how far should the brake pedal be from the floor",
+  "answer": "BR-7 pedal height spec by trans, play",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 321,
+  "kind": "wide",
+  "ask": "wiper arm nut torque",
+  "answer": "23.6 N·m [WW-30]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 322,
+  "kind": "wide",
+  "ask": "does this car have a cabin air filter",
+  "answer": "Manual lists none",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 323,
+  "kind": "wide",
+  "ask": "blower motor how to remove",
+  "answer": "passenger lower panel, connector, screws [ATC-110]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 324,
+  "kind": "wide",
+  "ask": "how much refrigerant and oil in the ac",
+  "answer": "ATC-142 values; shop recovers",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 325,
+  "kind": "wide",
+  "ask": "what size tires and pressures stock",
+  "answer": "WT-39/MA; door placard",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 326,
+  "kind": "wide",
+  "ask": "tpms sensor nut torque",
+  "answer": "8.0 N·m (71 in-lb) [WT-37]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 327,
+  "kind": "wide",
+  "ask": "replaced a tire sensor how does the car learn it",
+  "answer": "ID registration with CONSULT/activation tool WT-20s",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 328,
+  "kind": "wide",
+  "ask": "my key wont start the car and the security light is on",
+  "answer": "NATS BL-156; spare key; dealer registration",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 329,
+  "kind": "wide",
+  "ask": "what bulb does the brake light take",
+  "answer": "LT-172",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 330,
+  "kind": "wide",
+  "ask": "headlight on the left is out, is it the bulb or the ballast",
+  "answer": "Swap test LT-60/24; xenon HV",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 331,
+  "kind": "wide",
+  "ask": "rear window defroster dead what fuse",
+  "answer": "GW + PG fuse",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 332,
+  "kind": "wide",
+  "ask": "top wont close on my roadster and its gonna rain",
+  "answer": "RF-120 emergency procedure",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 333,
+  "kind": "wide",
+  "ask": "seat bolts torque",
+  "answer": "SE-67+",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 334,
+  "kind": "wide",
+  "ask": "engine light came on, i dont have a scanner. can i read the code",
+  "answer": "EC self diag with pedal; MIL flashes [EC-?]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 335,
+  "kind": "wide",
+  "ask": "code p0300 and it shakes at idle",
+  "answer": "EC misfire page; coil/plug/injector tests; don't drive if flashing",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 336,
+  "kind": "wide",
+  "ask": "p0420 do i need new cats",
+  "answer": "EC P0420: check leaks, sensors, misfires first",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 337,
+  "kind": "wide",
+  "ask": "code P0011",
+  "answer": "EC-?: IVT control",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 338,
+  "kind": "wide",
+  "ask": "engine wont rev past 2500",
+  "answer": "fail-safe; fuel cut 2,500 rpm table EC (MAF? throttle)",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 339,
+  "kind": "wide",
+  "ask": "coolant is dissapearing but no puddles",
+  "answer": "CO-9 pressure test 157 kPa, level, cap, head gasket checks",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 340,
+  "kind": "wide",
+  "ask": "white smoke on startup that goes away",
+  "answer": "not much in manual; general label; condensation vs coolant",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 341,
+  "kind": "wide",
+  "ask": "i overfilled the oil by a quart",
+  "answer": "drain to level; LU-8",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 342,
+  "kind": "wide",
+  "ask": "i put regular coolant instead of nissan what do i do",
+  "answer": "MA-11 spec; flush",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 343,
+  "kind": "wide",
+  "ask": "snapped a valve cover bolt",
+  "answer": "8.3 N·m 73 in-lb was spec; extraction general advice",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 344,
+  "kind": "wide",
+  "ask": "stripped the oil drain plug threads",
+  "answer": "34.3 N·m; lower pan replaceable; general",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 345,
+  "kind": "wide",
+  "ask": "dropped a nut into the intake",
+  "answer": "do not start; retrieve",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 346,
+  "kind": "wide",
+  "ask": "clutch pedal is stuck on the floor after i did the clutch",
+  "answer": "air/CSC; bleed CL-7; check line; CSC",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 347,
+  "kind": "wide",
+  "ask": "steering wheel is crooked after i did the starter",
+  "answer": "lower joint alignment PS-17/18; don't drive",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 348,
+  "kind": "wide",
+  "ask": "where do i put the jack stands",
+  "answer": "GI-39ish lifting points",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 349,
+  "kind": "wide",
+  "ask": "car sat for 8 months what do i check before driving",
+  "answer": "fluid checks, brakes, tires, battery...",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 350,
+  "kind": "wide",
+  "ask": "crank bolt torque",
+  "answer": "44.1 N·m then 90 deg [EM-51]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 351,
+  "kind": "wide",
+  "ask": "head bolt torque sequence",
+  "answer": "EM-92 steps",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 352,
+  "kind": "wide",
+  "ask": "rod bolt torque",
+  "answer": "EM-110ish",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 353,
+  "kind": "wide",
+  "ask": "flywheel bolts",
+  "answer": "88 N·m (65 ft-lb) [EM-107]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 354,
+  "kind": "wide",
+  "ask": "injector rail bolts",
+  "answer": "10.1 then 23.6 N·m [EM-38]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 355,
+  "kind": "wide",
+  "ask": "which way do the injector o rings go",
+  "answer": "black fuel tube side, green nozzle side [EM-37]",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 356,
+  "kind": "wide",
+  "ask": "is the 2007 z timing belt or chain and when do i change it",
+  "answer": "Chain, no interval in maintenance table",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 357,
+  "kind": "wide",
+  "ask": "brakes squeal after new pads",
+  "answer": "BR NVH, grease/shims, bed in BR-38",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 358,
+  "kind": "wide",
+  "ask": "front end shakes at 60",
+  "answer": "tire balance, runout; WT/PR/ RAX NVH; balance limits",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 359,
+  "kind": "wide",
+  "ask": "clunk in the back when i let the clutch out",
+  "answer": "RFD/PR/RSU NVH; diff bushing known issue; axle",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 360,
+  "kind": "wide",
+  "ask": "a/c blows warm at idle but cold driving",
+  "answer": "condenser fan; ATC-81",
+  "must": [],
+  "pages": []
+ }
+]

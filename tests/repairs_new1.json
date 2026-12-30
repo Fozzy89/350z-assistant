@@ -1,0 +1,529 @@
+[
+ {
+  "id": "n_struts",
+  "title": "n_struts",
+  "turns": [
+   {
+    "say": "im doing front struts this weekend never done it before. what do i need",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "car is on stands both front wheels off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok shock is out of the car with the spring on it. can i just undo the top nut",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "borrowed a compressor from the parts store. spring is squeezed, go on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new shock is in the spring. how do i know the spring sits right",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its back in the car, tighten everything now?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "list me every torque for this",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "drove it, now it pulls a bit to the right and steering wheel is off center",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_injector",
+  "title": "n_injector",
+  "turns": [
+   {
+    "say": "cylinder 3 injector is dead, tested it with a spare. how do i swap it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "does the plenum have to come off for that",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuel pressure, how do i get rid of it. there is no valve on the rail",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok pressure is off, plenum is off. next",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "smells like gas now and a little dripped in the valley",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new injector in, the o rings look the same both ends does it matter",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rail is on. torque and what order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cranks but wont start now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_radiator",
+  "title": "n_radiator",
+  "turns": [
+   {
+    "say": "radiator has a crack in the plastic tank. can i do that myself in a day",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "automatic btw",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i drain it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fans and shroud out now?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "radiator is out. dropped one of the rubber mounts and dont see it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one is in, fill it up now?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is there anything with the trans fluid i need to do since the lines were off",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_steeringrack",
+  "title": "n_steeringrack",
+  "turns": [
+   {
+    "say": "power steering fluid leaking from the rack boot drivers side. bad?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so i need a rack. how big of a job",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "wheels straight, steering wheel tied. go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lines are off, rack bolts are out but it wont come out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new rack in. torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "forgot to count the threads on the tie rods when i swapped them",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "steering wheel is a quarter turn off now and theres a light on",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_window",
+  "title": "n_window",
+  "turns": [
+   {
+    "say": "passenger window went down and wont come back up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i can hear the motor click",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok door panel off how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "broke two of the clips, matter?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "regulator and motor out. the glass is just taped up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one in, now the window goes up but doesnt drop when i open the door",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "while im here the door lock on that side only works sometimes",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_evap",
+  "title": "n_evap",
+  "turns": [
+   {
+    "say": "code p0455 what is it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cap clicks. its an old cap tho",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cleared it came back after 3 days",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "also have p0441 now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what can i test with only a multimeter",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "valve clicks when i put 12v on it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "gas pump keeps clicking off when i fill up since a while, same thing?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_diff",
+  "title": "n_diff",
+  "turns": [
+   {
+    "say": "whine from the back at 50 to 60 gets louder when i let off the gas",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i know its the diff not the wheel bearings",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "diff fluid has silver paste on the magnet",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "left side is wet where the axle goes in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok doing the seal. do i have to take the whole diff out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "seal is in, axle back in. torques please",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how much oil goes in and how do i know its full",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_ac",
+  "title": "n_ac",
+  "turns": [
+   {
+    "say": "ac blows cold for 10 min then warm",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fan in the front is running when ac is on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "gauges say 30 low 300 high at idle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just add a can of refrigerant",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "someone put uv dye in and its glowing at the compressor front",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so new compressor. can i take the lines off at home",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how much oil goes in the new one",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt back on, which way does it go around",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_parkedbrake",
+  "title": "n_parkedbrake",
+  "turns": [
+   {
+    "say": "handbrake doesnt hold on my driveway anymore",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "9 clicks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rear pads are new tho",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "adjusted it at the lever still weak",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "took the rotor off theres shoes in there, how thin is too thin",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lining is oily on the right one",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok fixed the leak and got new shoes. put together order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all done anything before i drive",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_returns",
+  "title": "n_returns",
+  "turns": [
+   {
+    "say": "hey im gonna do plugs and the plenum gasket and maybe the pcv valve in one go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "6 speed 2007 coupe. plenum is off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "kid needs me gotta stop here. what do i do so nothing falls in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok back its been 3 days where were we",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plugs are in, 20 ft lbs right",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dropped a washer i think it went in the intake port on the left",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "found it with a magnet!! continue",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all together started it and it idles at 1500",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still 1500 after the relearn",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_shudder",
+  "title": "n_shudder",
+  "turns": [
+   {
+    "say": "car shakes at 70 mph",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new tires 2 weeks ago",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shakes in the seat not the wheel",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "only when im on the gas",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "driveshaft? how do i check it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "theres play in the back joint",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i replace just the joint",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "torque for the bolts and do they need to be new",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "n_wrong",
+  "title": "n_wrong",
+  "turns": [
+   {
+    "say": "my friend told me the 350z has a timing belt i should change at 60k",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "he also said use 0w20 oil",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "and gl5 in the transmission is fine he has done it for years",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok what about dot 5 brake fluid i have a bottle here",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "already put it in the reservoir",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "didnt press the pedal yet",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "good. what else do people get wrong with this car",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,21 @@
+=== Shift lever manual | Shift lever, shift knob, boots and control rod, 6-speed manual (shift control) | gear stick, loose shifter, sloppy shifter, shift knob removal, torn shift boot, short shifter, noise from the shifter
+--- shift knob and removal of the lever
+Parts: knob insulator, always new [MT-12]; medium strength thread locker for the knob [MT-15]
+1. Unclip the shift boot from the console, push the two rubber boots down [MT-13]
+2. Hold the lever with padded pliers, turn the knob counterclockwise with a padded wrench. It is glued and stays stiff for a while: keep holding the lever [MT-13]
+3. Insulator, seat and boot off, center console out, felt out [MT-13]
+4. From below: remove the bolt between control rod and lever [MT-14]. Car on stands, exhaust cold
+5. Hole cover bolts, hole cover, boot B, hole insulator and boot A off [MT-14]
+6. WARNING: hold the guide plate down while undoing its bolts, the spring can throw the lever out [MT-14]
+7. Lever and spring out [MT-14]
+--- installation, guide plate setting, torques
+1. Spring, lever and guide plate in, plate held down, bolts only light [MT-14]
+2. Control rod bolt 14.2 N·m (1.4 kg-m, 10 ft-lb) [MT-12], rod boot in its groove [MT-14]
+3. Lever in 6th, push it right towards reverse until it stops, move the plate until its stopper touches the claw of the lever, bolt A light [MT-15]
+4. Lever in 5th, push it right until it stops, plate against the claw again, tighten bolt C, then bolts A and B [MT-15]: all 9.6 N·m (0.98 kg-m, 85 in-lb), inch-pounds [MT-12]
+5. Boot A in its groove, hole insulator, boot B, hole cover: bolts 5.7 N·m (0.58 kg-m, 50 in-lb), inch-pounds [MT-15] [MT-12]
+6. Felt, console, boot clips. Seat with its chamfer down, new insulator [MT-15]
+7. Knob: old glue off, thread locker on, tighten to the straight position, never back it off to line it up. If it lines up within half a turn after resistance begins, give it 1 more turn; if it needs more than half a turn, stop when it is straight [MT-16]
+8. Leave the knob alone for 30 minutes [MT-16]
+Check: every gear goes in without binding, lever springs back to the middle, reverse only goes in with the lever pressed down [MT-16]
+Hard to shift in general: first the oil, wrong kind or too much of it, then a worn linkage [MT-6]

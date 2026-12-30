@@ -1,0 +1,23 @@
+=== Manual gearbox rebuild | Manual gearbox overhaul overview, 6-speed FS6R31A | open up the manual trans, transmission overhaul, shift fork, grinding gears, synchro, synchros worn, rebuild transmission manual, gear noise, pops out of gear, replace gearbox
+--- where to look, what it needs
+Before opening it: check oil kind and level, then the shift linkage [MT-6], and that the clutch releases fully (general advice, not from the manual)
+Jumps out of gear: linkage and check ball springs first, then shift fork and gears [MT-6]
+Gearbox out and in: sheet Clutch. The clutch slave cylinder and its tube are always new then [MT-18]
+It needs a press, pullers, special drifts and selected snap rings: normally a shop job, or fit a good used gearbox (general advice, not from the manual)
+Pages: parts pictures [MT-22] to [MT-27], taking apart from [MT-27], checks [MT-38], synchro ring gaps [MT-39], gears back together from [MT-42], case from [MT-56]
+Synchro ring (baulk ring) gap, replace when down to the limit: 5th, 6th and reverse 0.5 mm (0.020 in); 1st to 4th have several gaps, limits 0.3 mm (0.012 in) and 0.7 mm (0.028 in) [MT-62]
+Shaft end play 0 - 0.10 mm (0 - 0.004 in), set with snap rings [MT-62]
+Always new: all oil seals, gaskets, snap rings, retaining pins, sliding ball bearings [MT-22] [MT-23] [MT-26]. When the shafts come apart also the synchro hubs and sleeves and the 3rd and 4th main gears [MT-24]
+--- key torques of the case
+Rear housing (rear extension) bolts 27.5 N·m (2.8 kg-m, 20 ft-lb), in the order of the assembly text [MT-23]
+Rear housing upper cover 6.37 N·m (0.65 kg-m, 56 in-lb), inch-pounds [MT-23]
+Front cover bolts 18.1 N·m (1.8 kg-m, 13 ft-lb) [MT-22]; the four marked in the picture are always new [MT-57]
+Main shaft bearing retainer 21.6 N·m (2.2 kg-m, 16 ft-lb) [MT-22]
+Baffle plate has three different ones: 8.14 N·m (72 in-lb), 6.92 N·m (61 in-lb), nut 5.3 N·m (47 in-lb), see the picture [MT-22]
+--- key torques of the shift parts
+Shift levers 3rd-4th and 5th-6th inside 21.5 N·m (2.2 kg-m, 16 ft-lb), check ball plugs 15 N·m (1.5 kg-m, 11 ft-lb) [MT-26]
+Shift lever housing 19.6 N·m (2.0 kg-m, 14 ft-lb), return spring plugs 24.5 N·m (2.5 kg-m, 18 ft-lb), check shift pin 24 N·m (2.4 kg-m, 18 ft-lb), its bracket 9.05 N·m (0.92 kg-m, 80 in-lb) [MT-27]
+Return springs: right brown, left blue. They are different, do not swap them [MT-59]
+Switches 28.0 N·m (2.9 kg-m, 21 ft-lb) with sealant [MT-23] [MT-59]
+Filler and drain plug 34.5 N·m (3.5 kg-m, 25 ft-lb), new gaskets [MT-22]. Oil about 2.93 L (6-1/4 US pt) [MT-61]
+Gearbox back in the car: fill the oil BEFORE the first start, then everything else, starter, clutch line, driveshaft, exhaust, bars: last stages of job sheet Clutch

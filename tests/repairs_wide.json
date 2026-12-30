@@ -1,0 +1,290 @@
+[
+ {
+  "id": "oilpan",
+  "title": "oilpan",
+  "turns": [
+   {
+    "say": "oil dripping from the bottom of the engine, looks like the pan. can i reseal it at home",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok im doing it this weekend. give me the plan",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "oil is drained and undercover is off. next",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bolts are out but the pan wont come off, can i pry it with a screwdriver",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it off. how do i put it back, sealant and torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i fill it with oil right away and drive",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "pspump",
+  "title": "pspump",
+  "turns": [
+   {
+    "say": "power steering pump is leaking from the shaft, i want to replace the whole pump",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starting now. first steps",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt is off. how do i get the pump out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new pump is bolted in. all the torques please",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "done. what do i do before i drive it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it groans when i turn the wheel now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "axle",
+  "title": "axle",
+  "turns": [
+   {
+    "say": "left rear axle boot is torn and slinging grease. can i swap the whole axle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "wheel is off. whats next",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "nut wont budge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle is loose at the diff but stuck in the hub",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new axle in, torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "anything i shouldnt reuse?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "manifold",
+  "title": "manifold",
+  "turns": [
+   {
+    "say": "exhaust manifold gasket is leaking on the passenger side, how big of a job is this",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lets do it. first stage",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "a manifold stud snapped off flush with the head",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it out and new stud in. torque for the stud and the nuts",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cats back on now, what torque and what parts have to be new",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ready to start?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "waterpump",
+  "title": "waterpump",
+  "turns": [
+   {
+    "say": "coolant leaking from behind the front of the engine, shop says water pump. how hard is it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "im gonna try it. what parts do i need",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "front of the engine is exposed, everything unbolted. how do i get the pump out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it pulled out with the bolts. new pump on, what about the o rings and torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "timing cover back on, torques and order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "crank pulley bolt",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i dropped one of the small cover bolts somewhere and i cant find it, can i just start it",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "misfire",
+  "title": "misfire",
+  "turns": [
+   {
+    "say": "cel is flashing and the car shakes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "code is p0302",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "swapped the coil with cylinder 4 and now its p0304",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "put a new coil in. torque?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "light is still on but it runs fine now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "brakefluid",
+  "title": "brakefluid",
+  "turns": [
+   {
+    "say": "pedal is soft since i changed my front caliper",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what order do i bleed them",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "oh i let the reservoir run empty while bleeding",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still soft",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok firm now. torque on the bleeders and what else should i check. standard brakes",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "buyer",
+  "title": "buyer",
+  "turns": [
+   {
+    "say": "hi",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok so my z has a rattle on cold start, a clunk in the back and the ac is weak. where do i start",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rattle first. it lasts like 2 seconds then goes away",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "oil was a quart low. i topped it up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok now the clunk, happens when i shift from 1st to 2nd",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "and the ac? blows cool but not cold",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what should i fix first",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

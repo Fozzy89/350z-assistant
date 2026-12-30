@@ -1,0 +1,388 @@
+[
+ {
+  "id": "d_misfire_lean",
+  "title": "d_misfire_lean",
+  "turns": [
+   {
+    "say": "check engine light came on and it feels kinda rough. where do i even start",
+    "want": "Read the codes first; do not clear them; ask what codes / what it does; if blinking, ease off",
+    "must": []
+   },
+   {
+    "say": "got p0171 p0174 and p0300",
+    "want": "Both banks lean + random misfire. Causes EC-324 (air leak, fuel pressure, MAF, PCV hose, exhaust leak, injector). Both banks = something shared. All three are priority 3 on EC-88, so none goes first by the chart",
+    "must": []
+   },
+   {
+    "say": "what does p0174 even mean",
+    "want": "Fuel injection system too lean, bank 2 (left)",
+    "must": [
+     "ank 2"
+    ]
+   },
+   {
+    "say": "now its flashing",
+    "want": "Misfire that can damage the catalyst [EC-371]; stop driving hard / stop",
+    "must": []
+   },
+   {
+    "say": "ok parked. i did the air filters last weekend could that be it",
+    "want": "Yes: ducts, clamps, PCV hose, MAF plugs (2 MAFs) disturbed; check those first",
+    "must": []
+   },
+   {
+    "say": "found a hose off near the filter box on the left. pushed it back on. now what",
+    "want": "Clear codes, drive, see whether it returns; check other hoses; may need relearn of fuel trim",
+    "must": []
+   },
+   {
+    "say": "codes came back but only p0174 this time",
+    "want": "Now one bank only: bank 2 = left side; look for a leak or part on that side: MAF left? A/F sensor bank 2, injectors, exhaust leak; not shared parts",
+    "must": [
+     "ank 2"
+    ]
+   },
+   {
+    "say": "which side is bank 2 again and which cylinders",
+    "want": "Left (driver) side, 2 4 6",
+    "must": [
+     "2, 4"
+    ]
+   },
+   {
+    "say": "could i just swap the a/f sensors side to side to see",
+    "want": "Possible in principle; code moving shows the sensor; dropped sensor must be thrown away; 50 N·m [EM-22]; cold engine",
+    "must": [
+     "50"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d_cam_nostart",
+  "title": "d_cam_nostart",
+  "turns": [
+   {
+    "say": "car cranks a long time before it starts, sometimes it doesnt",
+    "want": "Ask codes, battery, fuel, security light; first simple checks",
+    "must": []
+   },
+   {
+    "say": "p0340 and p0345",
+    "want": "Cam position sensor bank 1 and bank 2; causes include weak battery / starter [EC-395], shared cause for both; sensor plugs; do battery first",
+    "must": [
+     "attery"
+    ]
+   },
+   {
+    "say": "battery was dead last week actually had to jump it",
+    "want": "That can set it: dead (weak) battery is a listed cause [EC-395]; charge/test, clear, see if it returns",
+    "must": []
+   },
+   {
+    "say": "charged it, cleared them, only p0340 is back",
+    "want": "Bank 1 = right side sensor/wiring; check 5V at terminal 1 with plug off, ignition ON [EC-402]; grounds",
+    "must": [
+     "5"
+    ]
+   },
+   {
+    "say": "how do i tell which one is the cam sensor, theres 2 on that side",
+    "want": "Bank 1 rear of head: cam position sensor (PHASE) and exhaust valve timing control position sensor; EC-402/EM-40",
+    "must": []
+   },
+   {
+    "say": "i get 5 volts there. so sensor?",
+    "want": "OK -> step 9 onward: ground circuit, signal circuit, sensor, camshaft; not proof yet",
+    "must": []
+   },
+   {
+    "say": "swapped the sensor, torque?",
+    "want": "7.0 N·m, 62 in-lb, new O-ring [EM-40]",
+    "must": [
+     "7.0"
+    ]
+   },
+   {
+    "say": "still p0340 lol",
+    "want": "Check signal wire/ground continuity, camshaft signal pickup debris/damage, starter system [EC-395]; ask whether cleared",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "d_many_codes",
+  "title": "d_many_codes",
+  "turns": [
+   {
+    "say": "my reader shows like 6 codes help. u1000 p0500 p0101 p0420 p1212 p0456",
+    "want": "U1000 first [EC-87], P0500 and P1212 follow from it; then P0101 (priority 1), then P0420/P0456 (3)",
+    "must": [
+     "U1000"
+    ]
+   },
+   {
+    "say": "why that one first",
+    "want": "Communication line; others can be only a result; EC-87/EC-496 say so",
+    "must": []
+   },
+   {
+    "say": "how do i check it without the nissan tool",
+    "want": "Plugs, battery, grounds, fuses; clear and see; lines between control units measured; LAN chapter needs CONSULT for selecting; be honest",
+    "must": []
+   },
+   {
+    "say": "battery terminal was loose, tightened it, cleared codes. p0101 and p0420 are left",
+    "want": "P0101 next [EC-87/88 priority 1 before 3]. A bad MAF/air leak can lead to others; one step",
+    "must": [
+     "P0101"
+    ]
+   },
+   {
+    "say": "what is p0101 on this car, i have two of those sensors right",
+    "want": "Yes two; P0101 bank 1 = right side; causes EC-197; P010B for bank 2",
+    "must": []
+   },
+   {
+    "say": "cleaned it, gone. now p0420 only",
+    "want": "Catalyst bank 1; before buying: exhaust leak before cat, air leak, timing, injector, spark/plugs [EC-407-409]",
+    "must": []
+   },
+   {
+    "say": "muffler shop says i need both cats now",
+    "want": "No: P0420 is bank 1 only; do checks first; both not shown by the code",
+    "must": []
+   },
+   {
+    "say": "is it ok to drive meanwhile",
+    "want": "Generally yes if it runs right and light is steady; stop if flashing, smell, loss of power",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "d_vvt_gallery",
+  "title": "d_vvt_gallery",
+  "turns": [
+   {
+    "say": "p0011 and p0021 and rattles for a sec when cold",
+    "want": "Timing both banks; oil level/pressure first; causes EC-157; known oil gallery gasket issue (from outside the manual); chain tensioner",
+    "must": []
+   },
+   {
+    "say": "oil level is a bit low",
+    "want": "Top up right oil; check pressure warning; low oil may cause; amount/spec",
+    "must": []
+   },
+   {
+    "say": "topped up, still there. someone said gallery gasket??",
+    "want": "Plausible known problem on early VQ35HR (not from manual); confirm with oil pressure test first before opening",
+    "must": [
+     "pressure"
+    ]
+   },
+   {
+    "say": "how do i test the pressure",
+    "want": "LU-7: remove switch, gauge, warm engine, spec idle >98 kPa 14 psi, 2000 rpm >294 kPa 43 psi",
+    "must": []
+   },
+   {
+    "say": "8 psi at idle hot. bad?",
+    "want": "Below the 14 psi spec: yes; stop driving; do not run",
+    "must": [
+     "14"
+    ]
+   },
+   {
+    "say": "ok so im doing the gasket. how big is this job",
+    "want": "Front timing cover off, rear timing chain case; big; chains; tools; days; offer stage 1",
+    "must": []
+   },
+   {
+    "say": "what do i need to buy",
+    "want": "Gaskets, O-rings, RTV, seal, oil, coolant, filter; new water pump optional",
+    "must": []
+   },
+   {
+    "say": "wait can i drive it to a shop first",
+    "want": "No: low oil pressure, tow it",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "d_automatic",
+  "title": "d_automatic",
+  "turns": [
+   {
+    "say": "auto trans. it wont shift out of what feels like one gear and the at light blinked when i started",
+    "want": "Fail-safe; A/T CHECK lamp; stop, ask codes; stays in one gear on purpose; fluid level",
+    "must": []
+   },
+   {
+    "say": "p0720 and p0705",
+    "want": "Position switch and speed sensor. AT-45 order; causes AT-102, AT-108; both inside/at the control valve & TCM assembly? wiring; PNP",
+    "must": []
+   },
+   {
+    "say": "fluid is where on the stick? is there even a stick",
+    "want": "Filler pipe/gauge exists behind; bolt; check hot 65C; procedure AT-12..14; clean, right fluid Matic J",
+    "must": []
+   },
+   {
+    "say": "its dark and smells burnt",
+    "want": "Internal wear; do not only flush; have it looked at; codes first though",
+    "must": []
+   },
+   {
+    "say": "if i unplug the battery will it go back to normal",
+    "want": "May clear for a moment; not a fix; codes return; battery relearns",
+    "must": []
+   },
+   {
+    "say": "speedo still works tho so how can the speed sensor be bad",
+    "want": "The A/T revolution sensor is a separate one in the gearbox; speedo gets the signal from ABS [EC-496, AT-108]",
+    "must": []
+   },
+   {
+    "say": "can i do that sensor myself",
+    "want": "It is in the control valve with TCM assembly; hard; page; honest",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "d_intermittent",
+  "title": "d_intermittent",
+  "turns": [
+   {
+    "say": "car dies randomly while driving then starts again after like 10 min",
+    "want": "P0335/P0340 heat related sensor, fuel pump, relay; safety; read codes",
+    "must": []
+   },
+   {
+    "say": "no light no codes",
+    "want": "1st trip/pending codes can exist without light [EC-52]; read pending; note when it happens",
+    "must": []
+   },
+   {
+    "say": "theres a pending p0335",
+    "want": "Crank position sensor (POS); pending = seen on one trip; causes; first check plug/wiring",
+    "must": []
+   },
+   {
+    "say": "where is it",
+    "want": "On the engine at the rear of the oil pan/bell housing area EM-26/EM-107; job sheet",
+    "must": []
+   },
+   {
+    "say": "wiggled the plug and it died lol",
+    "want": "Strong sign: connector/wiring; repair it before the sensor",
+    "must": []
+   },
+   {
+    "say": "fixed the plug, but is it safe to go on the highway now",
+    "want": "Not yet proven: test near home first; it stops without warning; loses power steering/brake assist",
+    "must": []
+   },
+   {
+    "say": "if i change the sensor anyway what torque",
+    "want": "7.0 N·m [EM-107]",
+    "must": [
+     "7.0"
+    ]
+   },
+   {
+    "say": "do i have to relearn anything after",
+    "want": "No for the CKP by itself per manual; idle etc if battery off",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "d_security_electrical",
+  "title": "d_security_electrical",
+  "turns": [
+   {
+    "say": "wont start, clicks once, red key light on dash is on",
+    "want": "Battery/starter vs security; click = starter side; security light while key ON = immobiliser code; first: battery voltage",
+    "must": []
+   },
+   {
+    "say": "12.6v",
+    "want": "Good; so check while cranking; starter signal, clutch/PN switch; S terminal; connections",
+    "must": []
+   },
+   {
+    "say": "now it cranks but doesnt start and the light stays on",
+    "want": "Security light on with ignition ON: NATS P1610-1615 [BL-156]; try other key, remove other keys/transponders",
+    "must": []
+   },
+   {
+    "say": "the other key works!",
+    "want": "First key chip not recognised; needs registering with CONSULT/dealer or locksmith; start with good key",
+    "must": []
+   },
+   {
+    "say": "can i program the key myself",
+    "want": "Not with home tools; needs CONSULT (NVIS); be honest",
+    "must": []
+   },
+   {
+    "say": "also the windows dont go down one touch since i had the battery off, related?",
+    "want": "No: window limit relearn after battery; steps EI/GW",
+    "must": []
+   },
+   {
+    "say": "worked. and the idle is hunting",
+    "want": "Idle air volume learning / throttle closed position after battery off; EC-78",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "d_abs_lights",
+  "title": "d_abs_lights",
+  "turns": [
+   {
+    "say": "abs vdc off and slip lights all on after i did the front brakes",
+    "want": "Wheel sensor wire/connector disturbed at front; what was moved",
+    "must": []
+   },
+   {
+    "say": "brakes feel normal",
+    "want": "Normal braking works without ABS; careful; read chassis codes",
+    "must": []
+   },
+   {
+    "say": "code says c1105 but thats the back right??",
+    "want": "C1105 = rear RH sensor [BRC-97]; believe it; look there; not the front",
+    "must": [
+     "ear"
+    ]
+   },
+   {
+    "say": "i didnt touch the back",
+    "want": "Can be coincidence/old, dirt, cable; check plug, gap, rotor teeth; clear and see",
+    "must": []
+   },
+   {
+    "say": "sensor bolt was loose. torque",
+    "want": "10.8-15.6 N·m [BRC-34/128]",
+    "must": [
+     "10.8"
+    ]
+   },
+   {
+    "say": "lights went off after driving. do i need the steering angle thing",
+    "want": "Only after steering/suspension/alignment/sensor work [BRC-79]; not for wheel sensor bolt",
+    "must": []
+   },
+   {
+    "say": "while im here my brake pedal is a bit soft since the pads",
+    "want": "Pump; air; fluid level; if a line was opened bleed BR-11; do not drive if it sinks",
+    "must": []
+   }
+  ]
+ }
+]

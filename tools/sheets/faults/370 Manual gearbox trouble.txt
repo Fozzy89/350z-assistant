@@ -1,0 +1,23 @@
+=== Manual gearbox trouble | Manual gearbox: hard to shift, grinds, jumps out of gear, noise, leaks | gears crunch into 2nd, stick wont go into first when cold, notchy shifter, grinding 3rd gear, pops out of gear, won't go into gear, wont go in gear when cold, hard to shift cold, gearbox whine, bad synchro, transmission noise manual
+--- will not go into gear or reverse, hard to shift, also when cold, or grinding
+1. Will it go into all gears easily with the engine OFF, but not with it running? Then the clutch does not release: see the sheet Clutch does not release (general advice, not from the manual)
+2. Cold stiffness for the first minutes is common with manual gearboxes; do not force it (general advice, not from the manual)
+3. Factory list, first: wrong oil or oil level too high [MT-6]. MANUAL gearbox only: level is right at the edge of the filler hole, engine off, never running [MT-9]
+4. Right oil: Nissan MTF HQ Multi 75W-85 or API GL-4 [MA-11]. About 2.93 L (6-1/4 US pt) [MT-9]. See the sheet Manual gearbox oil
+5. Then: worn shift linkage, worn synchro ring (baulk ring), broken insert spring [MT-6]. The linkage can be reached from below: see the sheet Shift lever manual
+6. Grinding in one gear only with a good clutch and the right oil: that synchro is worn: gearbox out and opened, usually a specialist job (general advice, not from the manual)
+7. Advice about weak synchros and swapping in the gearbox of an earlier car is for those earlier cars; that gearbox does not suit this engine [known issues]
+--- jumps out of gear
+1. Shift lever hitting the console or a boot, for example after work or with a short shifter: check first (general advice, not from the manual)
+2. Factory list: worn shift linkage, then the check ball and its spring in the gearbox [MT-6]
+3. Next: worn shift fork, worn gear [MT-6]
+4. Loose engine or gearbox mounts can pull the lever out of gear too (general advice, not from the manual)
+5. Do not hold the lever in with your hand all the time, it wears the forks (general advice, not from the manual)
+--- noise and leaks
+1. Noise, factory order: oil level low, wrong oil, then worn gears or bearings [MT-6]
+2. Drive no further with a loud growl or a gearbox without oil: it can seize (general advice, not from the manual)
+3. Metal: a fine grey paste on the drain plug magnet is normal wear, chips and pieces are not (general advice, not from the manual)
+4. Leak, factory order: oil level too high, then gasket or oil seal, then wrong oil [MT-6]
+5. Leak at the back, at the driveshaft: rear seal. See the sheet Gearbox rear seal and switches
+6. Drain and filler plug: new gasket every time [MT-9], 34.5 N·m (3.5 kg-m, 25 ft-lb) [MT-22]
+7. Rattle in neutral that stops with the clutch pressed: see the sheet Clutch noises

@@ -1,0 +1,30 @@
+{
+ "Headlight bulb TYPE, low and high beam (bi-xenon HID) - bulb type designation, NOT a Nissan part number|D2S": {
+  "status": "manual",
+  "notes": "From the 2007 350Z owner's manual in this pack, page 8-26/8-27: D2S (35W) xenon low/high beam. High voltage: Nissan says to have it replaced by a dealer."
+ },
+ "Front turn signal bulb TYPE - bulb trade number, NOT a Nissan part number|3457NA": {
+  "status": "manual",
+  "notes": "From the light bulb table in the 2007 350Z owner's manual in this pack, page 8-27. 28/8 W, bulb no. 3457NA. An aftermarket chart lists 3157/3156 instead: go by the owner's manual and the old bulb."
+ },
+ "Front park light bulb TYPE - bulb trade number, NOT a Nissan part number|T10 (5W) = 168/194 wedge": {
+  "status": "manual",
+  "notes": "From the light bulb table in the 2007 350Z owner's manual in this pack, page 8-27."
+ },
+ "Rear turn signal bulb TYPE (lower rear combination lamp) - bulb base/wattage designation, NOT a Nissan part number|T20 (21W)": {
+  "status": "manual",
+  "notes": "From the light bulb table in the 2007 350Z owner's manual in this pack, page 8-27. 21 W, T20. An aftermarket chart lists 7443: go by the owner's manual and the old bulb."
+ },
+ "Back-up (reverse) light bulb TYPE (lower rear combination lamp) - bulb base/wattage designation, NOT a Nissan part number|T20 (21W)": {
+  "status": "manual",
+  "notes": "From the light bulb table in the 2007 350Z owner's manual in this pack, page 8-27. 21 W, T20. An aftermarket chart lists 7443: go by the owner's manual and the old bulb."
+ },
+ "License plate light bulb TYPE - bulb trade number, NOT a Nissan part number|T10 (5W) = 168/194 wedge": {
+  "status": "manual",
+  "notes": "From the light bulb table in the 2007 350Z owner's manual in this pack, page 8-27."
+ },
+ "LED lamps with NO replaceable bulb: rear stop/tail, rear side marker, front side marker, high-mounted stop light - light-source type, NOT a part number|LED (no serviceable bulb)": {
+  "status": "manual",
+  "notes": "From the light bulb table in the 2007 350Z owner's manual in this pack, page 8-27."
+ }
+}

@@ -1,0 +1,29 @@
+=== Clutch master cylinder | Clutch master cylinder and clutch hose replacement (6-speed manual) | clutch master, clutch pedal goes to the floor, clutch fluid leak at the pedal, clutch line, clutch hose
+--- removal
+NOT part of a clutch replacement. Clutch slipping, gearbox out: job sheet Clutch, there the master cylinder stays on the car
+Parts: master cylinder, new DOT 3 fluid [CL-2]. If rebuilding it: new stopper ring and reservoir seal, always [CL-8]
+1. Inside: kick plate, footrest, side finisher of the dash, lower driver panel off [CL-8]
+2. Snap pin and clevis pin out, so the rod is free of the clutch pedal [CL-8]
+3. Under the hood: cover over the fender ledge (hoodledge cover) off [CL-8]
+4. Empty the clutch reservoir, take its hose off. Fluid eats paint: rinse spills with water at once [CL-8]
+5. Remove the reservoir nut, then the reservoir [CL-9]
+6. Undo the clutch tube with a flare nut wrench [CL-9]
+7. Remove the master cylinder nuts, then the cylinder with its packing [CL-9]
+--- installation and torques
+1. Before fitting, set the rod length to the clevis: 111.0 ± 0.5 mm (4.37 ± 0.02 in) [CL-9]. Rod lock nut 9.8 N·m (1.0 kg-m, 87 in-lb) [CL-8]
+2. Packing and cylinder on, mounting nuts 9.3 N·m (0.95 kg-m, 82 in-lb), inch-pounds [CL-8]
+3. Clutch tube: start by hand, then flare nut 16.2 N·m (1.7 kg-m, 12 ft-lb) [CL-15]
+4. Clevis pin and snap pin back at the pedal [CL-9]
+5. Reservoir hose on, reservoir nut 5.8 N·m (0.59 kg-m, 51 in-lb), inch-pounds [CL-9]
+6. Check that the clevis pin floats freely and the interlock switch gap is 0.1 - 1.0 mm (0.004 - 0.039 in) with the pedal down [CL-5]
+7. Fill the reservoir with new fluid and keep it filled. Bleed with the clutch pedal and a helper at the bleeder, no pump of any kind, until no bubbles come out [CL-7]. Bleeder 4.5 N·m (0.46 kg-m, 40 in-lb), inch-pounds [CL-11]
+Clutch hose only: all tube flare nuts 16.2 N·m (1.7 kg-m, 12 ft-lb), hose lined up with the stamped mark on its bracket, not twisted, lock plate back in, then bleed [CL-15]
+The slave cylinder is inside the gearbox housing: see the clutch job [CL-11]
+--- checks before the first start
+1. Under the hood: master cylinder nuts 9.3 N·m (82 in-lb) [CL-8], clutch tube flare nut 16.2 N·m (12 ft-lb) [CL-15], reservoir nut 5.8 N·m (51 in-lb), reservoir hose and its clamp on [CL-9]
+2. Inside: clevis pin in AND its snap pin on, rod lock nut 9.8 N·m (87 in-lb) [CL-8]
+3. Clutch bled, bleeder closed 4.5 N·m (40 in-lb), very little [CL-11]. Fluid between MIN and MAX, cap on [MA-20]
+4. Pedal pressed and held: no drip at the cylinder, the tube or in the footwell. The pedal comes back up by itself (general advice, not from the manual)
+5. Hoodledge cover, lower driver panel, side finisher, footrest and kick plate on [CL-9]. Nothing may touch the pedals
+6. First start in neutral, parking brake on: clutch pressed, reverse must go in without grinding (general advice, not from the manual)
+Pedal soft or grinding: air is still in the line, bleed again [CL-7]

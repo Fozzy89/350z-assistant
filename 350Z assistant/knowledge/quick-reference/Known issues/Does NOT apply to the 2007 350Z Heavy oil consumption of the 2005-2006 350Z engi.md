@@ -1,0 +1,3 @@
+# [known issues] Does NOT apply to the 2007 350Z: Heavy oil consumption of the 2005-2006 350Z engine (the DE 'Rev-Up' era)
+
+Common 350Z advice that is wrong for this car. The oil-burning problem and Nissan's low-oil-level bulletin (NTB07-088) are for 2005-2006 350Zs. HR owners comparing notes in 2008 reported little or no oil use between changes and contrasted that with 2006 cars, and a UK buying guide says the engines before and after the affected one are unaffected. If this 2007 HR is using oil, diagnose it on its own merits rather than citing the earlier engine's problem. Low oil PRESSURE on an HR is a different matter: see the gallery gasket issue.

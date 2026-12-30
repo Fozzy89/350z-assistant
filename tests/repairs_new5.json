@@ -1,0 +1,594 @@
+[
+ {
+  "id": "s_plenum",
+  "title": "s_plenum",
+  "turns": [
+   {
+    "say": "intake plenum gasket is leaking i think, whistles and idles at 1100",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "sprayed brake cleaner around it and the idle changed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok lets take it off, what do i need",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "throttle bodies unplugged. do i have to drain coolant for this",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "upper part is off, dropped a nut somewhere in there",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "found it in the valley. gasket on dry or with sealer",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tighten order and how much",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "idle hunts now between 700 and 1500",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "did the pedal thing, its good. anything else to check",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_rearhub",
+  "title": "s_rearhub",
+  "turns": [
+   {
+    "say": "loud hum from the back that gets worse with speed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "changes when i swerve left",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so which side is it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i check it in the garage",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok its the right one, auto trans coupe. how do i get it out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "parking brake shoes are in my way",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle wont push out of the hub",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new hub in, all torques please",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "there is a abs light now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_brembo",
+  "title": "s_brembo",
+  "turns": [
+   {
+    "say": "need to do front brakes, gold calipers",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pins are rusted in solid",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one pin came out other one snapped",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it. rotors look thin how do i measure",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "25.9 left side, 28.1 right side hmm",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rotor screw? it wont come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pads in. do i need grease and where",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "brake pedal went to the floor first push",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok pedal is hard now. how do i break them in",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_autotrans",
+  "title": "s_autotrans",
+  "turns": [
+   {
+    "say": "trans slams into drive when i start in the morning",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "5 speed auto 98k miles never changed the fluid",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i even check it theres no dipstick handle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its dark brown",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just drain and fill it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got 4 quarts out, how much back in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "there was gray paste on the plug magnet",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still slams, now a light came on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "code p0745",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_injector",
+  "title": "s_injector",
+  "turns": [
+   {
+    "say": "misfire cylinder 5, p0305",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "swapped coil with 3, misfire stayed on 5",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plug looks wet and smells like gas",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so injector?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i test it before i take stuff apart",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "reads 3 ohms",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok going in. how do i make sure no gas sprays me",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rail is up, old o rings stuck in the head",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all together, it cranks but doesnt start",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_steerleak",
+  "title": "s_steerleak",
+  "turns": [
+   {
+    "say": "red fluid under the front drivers side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its power steering, reservoir was almost empty",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i drive to work tomorrow",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where do these leak usually",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its the hose at the pump",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bolt for that hose torque and washers?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filled it, now it groans when i turn",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still foam in the reservoir after an hour",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_window",
+  "title": "s_window",
+  "turns": [
+   {
+    "say": "passenger window went down and wont come back up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i hear a click but no motor",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rain is coming tonight what can i do now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i take the door panel off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "motor has 12v at the plug and does nothing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new motor in, window goes up then right back down",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "works now. door panel has 2 clips left over",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_oilchange",
+  "title": "s_oilchange",
+  "turns": [
+   {
+    "say": "first time doing an oil change on this car what do i need",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i get it up safe with ramps or jack",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "drain plug is really tight which way does it turn",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "oil is out. filter wont budge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filter is crushed now but still on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it off, the old rubber ring is not on it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one on. how much oil",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "light stayed on like 4 seconds at start",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is the level supposed to be between the marks or at the top",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_cooling",
+  "title": "s_cooling",
+  "turns": [
+   {
+    "say": "fans never come on, gets hot in traffic",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fan 1 and 2 both dead with ac on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuse is ok i think, which ones exactly",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i test the fan itself",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "motor spins on battery power",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so relay? where",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "replaced the box, works. but temp still creeps up at idle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "radiator is cold at the bottom hot on top",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i drive it like this in winter",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_roadster",
+  "title": "s_roadster",
+  "turns": [
+   {
+    "say": "convertible top stops halfway, windows are down",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "green light blinks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "car battery was replaced last week",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i close it by hand, its about to rain",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "closed it. where do i start looking",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "trunk part of it doesnt latch on the left",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where does the relay for the pump sit",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "works again but squeaks when folding",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_mixedup",
+  "title": "s_mixedup",
+  "turns": [
+   {
+    "say": "car shakes at 65 and pulls to the right",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "also check engine light and the ac is weak",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which one first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new tires last week",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tires balanced again, shake is gone, still pulls",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "light is p0456",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "gas cap looks fine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ac blows cold on the highway but warm at lights",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok so what do i do first tomorrow with only basic tools",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "s_diffmount",
+  "title": "s_diffmount",
+  "turns": [
+   {
+    "say": "bang from the back when i shift into 2nd hard",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "6 speed 7/2007 build coupe",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "someone said diff bushing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i see if its bad",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "black goo running down from it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i swap it. do i need to drop everything",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "subframe nuts are off, it wont come down",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "back together, torques for all of it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "whine now when i coast at 50",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

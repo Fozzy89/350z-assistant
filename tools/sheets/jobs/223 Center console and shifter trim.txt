@@ -1,0 +1,29 @@
+=== Center console and shifter trim | Center console, shifter trim (console boot or console finisher), shift knob | take the console out, shift boot, shift knob off, gear knob, cup holder, center console lid, climate controls out
+--- shifter trim with the A/C controls: removal
+Ignition OFF. For more than the trim itself lower both windows and take the battery off; the airbag control unit sits under the console: battery off and wait at least 3 minutes before you work near it [SRS-3] [SRS-51]
+Manual gearbox (console boot):
+1. Put a taped thin screwdriver under the rear edge and unclip the trim with the boot [IP-13]
+2. To take it right off, the shift knob must come off, see the block about the shift knob [IP-13]
+3. Unplug the A/C controls and switches, do not pull on the wires [IP-13]
+Automatic (console finisher):
+Selector KNOB OFF FIRST: knob cover down, lock pin out, knob off [AT-205]
+1. Taped thin screwdriver from behind, free the rear clip, then pull up and back [IP-13]
+2. Unplug it. Then unclip the lower center panel (cluster lid C lower) and unplug it [IP-13]
+--- shift knob, manual gearbox: off and on
+The knob is glued on the thread. Parts: insulator ring under the knob, always new; medium strength thread lock [MT-12] [MT-15]
+1. Trim unclipped, push the rubber boots down, wrap a cloth around the lever and hold it with water pump pliers [MT-13]
+2. Cloth around the knob, turn it counterclockwise with an adjustable wrench. It stays hard to turn for a while [MT-13]
+3. Take off knob, insulator and seat [MT-13]
+4. Refit: clean the old glue off both threads [MT-16]. Seat (chamfer down), NEW insulator [MT-15]
+5. Thread lock on the lever thread, screw the knob on [MT-15]
+6. From the point where it gets tight: if it stands straight within 1/2 turn, give it 1 more turn to straight. If it needs more than 1/2 turn, stop at straight. Never turn it back [MT-16]
+7. Leave it alone for 30 minutes [MT-16]
+--- center console: removal and installation
+1. Battery off and at least 3 minutes waited, see the first block [SRS-3]
+2. Shifter trim off [IP-11]
+3. Take out the coin holder and the ashtray, remove the screws under them and the ones at the console sides [IP-13] [IP-10]
+4. Free the console wiring, lift the console out without pulling on the wires [IP-13]
+5. Bench: top and bottom, rear pocket, switch bracket and cup holder are held by screws [IP-16]
+6. Refit: wiring through first, console down, screws, coin holder and ashtray [IP-13]
+7. Shifter trim: all plugs in, clips on [IP-13]. Manual gearbox: knob on with a NEW insulator, see the shift knob block [MT-15]
+8. Battery on, airbag light on for 7 seconds, then off [SRS-28]. Check that all gears go in and the boot does not pull [MT-16]

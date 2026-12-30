@@ -1,0 +1,706 @@
+[
+ {
+  "id": "101",
+  "title": "101",
+  "turns": [
+   {
+    "say": "torque for the bolts holding the front wheel bearing/hub to the knuckle?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "102",
+  "title": "102",
+  "turns": [
+   {
+    "say": "how tight does the big rear axle nut go, the one w the cotter pin",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "103",
+  "title": "103",
+  "turns": [
+   {
+    "say": "pressure plate bolts torque? do u do it in steps",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "104",
+  "title": "104",
+  "turns": [
+   {
+    "say": "driveshaft to diff flange bolts, what torqe",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "105",
+  "title": "105",
+  "turns": [
+   {
+    "say": "starter bolts torque spec",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "106",
+  "title": "106",
+  "turns": [
+   {
+    "say": "putting new tpms sensors in, how tight is the little nut on the valve stem",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "107",
+  "title": "107",
+  "turns": [
+   {
+    "say": "steering wheel center nut ft lbs?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "108",
+  "title": "108",
+  "turns": [
+   {
+    "say": "front wiper arm keeps slipping, what do i tighten the nut to",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "109",
+  "title": "109",
+  "turns": [
+   {
+    "say": "torque for the nuts where the y pipe bolts up to the cats",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "110",
+  "title": "110",
+  "turns": [
+   {
+    "say": "ac compressor mounting bolts torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "111",
+  "title": "111",
+  "turns": [
+   {
+    "say": "rear shock lower bolt torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "112",
+  "title": "112",
+  "turns": [
+   {
+    "say": "header/exhaust manifold nuts to the head, whats the torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "114",
+  "title": "114",
+  "turns": [
+   {
+    "say": "hatch wont latch right so im moving the striker, torque for the 2 screws after?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "115",
+  "title": "115",
+  "turns": [
+   {
+    "say": "how much gear oil does the rear diff take and what kind",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "116",
+  "title": "116",
+  "turns": [
+   {
+    "say": "how many clicks should the hand brake pull up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "118",
+  "title": "118",
+  "turns": [
+   {
+    "say": "how much freon does the ac hold",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "119",
+  "title": "119",
+  "turns": [
+   {
+    "say": "did a compresion test, whats the lowest psi thats ok and how far apart can cylinders be",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "122",
+  "title": "122",
+  "turns": [
+   {
+    "say": "power steering whines and foams up after i changed a hose, how to get the air out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "123",
+  "title": "123",
+  "turns": [
+   {
+    "say": "how do i kill the fuel pressure without a scan tool before pulling the fuel line",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "124",
+  "title": "124",
+  "turns": [
+   {
+    "say": "got an alignment done, do i need to reset the steering angel sensor? how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "125",
+  "title": "125",
+  "turns": [
+   {
+    "say": "idle hangs weird since i cleaned the throttle bodies, how to do the idle relearn w the gas pedal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "126",
+  "title": "126",
+  "turns": [
+   {
+    "say": "just put new pads n rotors on, how do i bed them in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "127",
+  "title": "127",
+  "turns": [
+   {
+    "say": "how do i check the auto trans fluid level, hot or cold?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "128",
+  "title": "128",
+  "turns": [
+   {
+    "say": "bought a used key fob on ebay how do i program it to the car myself",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "129",
+  "title": "129",
+  "turns": [
+   {
+    "say": "airbag light, i did the key trick to make it blink and it gives 7 blinks. what is it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "130",
+  "title": "130",
+  "turns": [
+   {
+    "say": "tire light flashes for like a minute when i start it then stays on, tires are fine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "131",
+  "title": "131",
+  "turns": [
+   {
+    "say": "tried a bunch of times with an unprogramed key and now it wont start at all, security light on. P1610",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "132",
+  "title": "132",
+  "turns": [
+   {
+    "say": "abs light with C1155",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "133",
+  "title": "133",
+  "turns": [
+   {
+    "say": "P0507 idles too high what should i look at",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "134",
+  "title": "134",
+  "turns": [
+   {
+    "say": "auto 350z code P0744, revs stay up on the highway",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "136",
+  "title": "136",
+  "turns": [
+   {
+    "say": "P0014 code what causes it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "137",
+  "title": "137",
+  "turns": [
+   {
+    "say": "which fuse is for the front wipers, theyre dead",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "138",
+  "title": "138",
+  "turns": [
+   {
+    "say": "outside temp reads wrong, where is that sensor",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "139",
+  "title": "139",
+  "turns": [
+   {
+    "say": "what fuse does the alternator use for voltage sensing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "140",
+  "title": "140",
+  "turns": [
+   {
+    "say": "where the heck is the horn relay",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "141",
+  "title": "141",
+  "turns": [
+   {
+    "say": "which pins on the body computer should have battery power all the time",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "142",
+  "title": "142",
+  "turns": [
+   {
+    "say": "how many ohms should a good injector read",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "143",
+  "title": "143",
+  "turns": [
+   {
+    "say": "alternator charging volts whats normal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "144",
+  "title": "144",
+  "turns": [
+   {
+    "say": "fuel gauge stuck, how do i ohm out the sending unit in the tank",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "145",
+  "title": "145",
+  "turns": [
+   {
+    "say": "nock sensor resistance to ground??",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "146",
+  "title": "146",
+  "turns": [
+   {
+    "say": "swapped window motor and now the window doesnt drop when i open the door, how to reset it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "148",
+  "title": "148",
+  "turns": [
+   {
+    "say": "hood sits higher than the fenders how do i lower it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "149",
+  "title": "149",
+  "turns": [
+   {
+    "say": "what battery goes in the key remote",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "150",
+  "title": "150",
+  "turns": [
+   {
+    "say": "can a automatic z be towed with the back wheels on the ground",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "check that against the manual, what did you leave out?",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,1190 @@
+[
+ {
+  "id": 9900,
+  "ask": "car died in the driveway, cranks strong, no fuel smell at the tailpipe",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9901,
+  "ask": "smells like raw gas right after i park it in the garage",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9902,
+  "ask": "ran it with the oil cap off for a day, oil everywhere",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9903,
+  "ask": "oil pressure gauge near zero at hot idle but comes up when i rev",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9904,
+  "ask": "rattle at start that lasts 5 seconds after sitting a week",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9905,
+  "ask": "one bank has no power, exhaust on that side is cooler",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9906,
+  "ask": "replaced both cam sensors, still p0340",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9907,
+  "ask": "timing cover leaks at the bottom corner, can i just smear some rtv on it",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9908,
+  "ask": "how tight are the bolts on the timing cover and is there an order",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9909,
+  "ask": "cam caps are off, how do they go back on and in what order",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9910,
+  "ask": "valve clearance on number 3 exhaust measured .016 inch, good or bad",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9911,
+  "ask": "which way does the dot face on the piston",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9912,
+  "ask": "rod bolts, reuse or new, and how do i tighten them",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9913,
+  "ask": "main bolts torque and angle",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9914,
+  "ask": "ring gaps i got .025 on the top ring",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9915,
+  "ask": "cylinder bore is .002 out of round",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9916,
+  "ask": "spun rod bearing, crank journal feels rough",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9917,
+  "ask": "head bolts, how do i know if they are stretched",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9918,
+  "ask": "head is warped .005",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9919,
+  "ask": "put the head on, forgot to clean the oil out of the bolt holes",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9920,
+  "ask": "tensioner pin wont go in the hole",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9921,
+  "ask": "little chains on the cams, what lines up with what",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9922,
+  "ask": "water pump out, coolant went down inside the front cover",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9923,
+  "ask": "water pump bolts and seal, which o ring goes where",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9924,
+  "ask": "thermostat housing leaks after i put the new one in",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9925,
+  "ask": "bleeder plug on the heater hose, what is it for",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9926,
+  "ask": "radiator cap holds how much pressure, how do i test it",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9927,
+  "ask": "upper hose hard as a rock right after start",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9928,
+  "ask": "one of the fans rattles, is there a spec for current",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9929,
+  "ask": "heater core flush, which hose is in and which is out",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9930,
+  "ask": "plastic tank on the radiator cracked, can i glue it",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9931,
+  "ask": "pulled the plenum and found a bolt missing underneath",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9932,
+  "ask": "upper intake torque sequence please",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9933,
+  "ask": "throttle body cleaned, now idles at 1500",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9934,
+  "ask": "throttle body bolts and gasket, how tight",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9935,
+  "ask": "intake tube cracked, can i tape it for the week",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9936,
+  "ask": "injector clips lost one, do i need it",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9937,
+  "ask": "fuel rail bolts, steps?",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9938,
+  "ask": "fuel line quick connector wont come apart",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9939,
+  "ask": "opened the fuel line and gas sprayed in my face",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9940,
+  "ask": "how do i get the seat out to reach the fuel pump",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9941,
+  "ask": "siphon the tank, how, it wont go in",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9942,
+  "ask": "pump assembly is in, gauge now reads empty all the time",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9943,
+  "ask": "vent valve by the canister, how do i test it",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9944,
+  "ask": "purge valve clicks at idle, is that normal",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9945,
+  "ask": "p0455 and the cap is fine",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9946,
+  "ask": "p0011 and p0021 together after an oil change",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9947,
+  "ask": "p0101 after i put in a filter with oil on it",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9948,
+  "ask": "p0171 and p0174 both, no whistle",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9949,
+  "ask": "p0304 then moved the coil and its still 4",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9950,
+  "ask": "p0335 stalls hot",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9951,
+  "ask": "p0507",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9952,
+  "ask": "p0700 only thing my reader shows",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9953,
+  "ask": "p1211",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9954,
+  "ask": "p1212 with p0101 at the same time",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9955,
+  "ask": "p1421",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9956,
+  "ask": "p1564",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9957,
+  "ask": "p1610",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9958,
+  "ask": "p2138 and pedal does nothing",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9959,
+  "ask": "b1049 or something, airbag light blinks",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9960,
+  "ask": "c1105 and c1106",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9961,
+  "ask": "c1143 after steering work",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9962,
+  "ask": "hub nut torque in front, do i need a new one",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9963,
+  "ask": "front wheel bearing whole job, press or no press",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9964,
+  "ask": "compression rod bushing is torn and leaks fluid",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9965,
+  "ask": "strut mount nut spins with the shaft",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9966,
+  "ask": "which spring seat position, spring end against what",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9967,
+  "ask": "top strut nuts and lower bolt numbers",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9968,
+  "ask": "sway bar link broke, can i drive without it a few days",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9969,
+  "ask": "rear shock lower bolt frozen",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9970,
+  "ask": "rear upper arm, does it need a press",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9971,
+  "ask": "axle boot is torn on the inside, grease all over",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9972,
+  "ask": "axle nut size and torque, and does it get a pin",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9973,
+  "ask": "diff oil came out gray with fine paste on the plug",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9974,
+  "ask": "diff pinion seal leaks, can i just take the nut off",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9975,
+  "ask": "driveshaft bolts, are they one time use",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9976,
+  "ask": "subframe bushings, whole thing has to come down?",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9977,
+  "ask": "steering rack boot torn, change only the boot",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9978,
+  "ask": "inner tie rod has play, does it come apart from the rack",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9979,
+  "ask": "power steering fluid foams and pump whines",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9980,
+  "ask": "steering wheel is off center after rack job",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9981,
+  "ask": "tilt lever wont hold the wheel",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9982,
+  "ask": "steering lock light or key stuck in on position",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9983,
+  "ask": "abs sensor broke off in the knuckle",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9984,
+  "ask": "brake line rusted through at the rear",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9985,
+  "ask": "brake hose twisted a half turn after the caliper job",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9986,
+  "ask": "new master cylinder, bench bleed or not",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9987,
+  "ask": "pedal is hard and hisses when i press",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9988,
+  "ask": "rear pads, does the piston screw in or push in",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9989,
+  "ask": "wear sensor squeal thing broke off the pad",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9990,
+  "ask": "rear rotor stuck on, drum inside grabbing",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9991,
+  "ask": "rear wheel studs, change one",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9992,
+  "ask": "shifter stuck in park with dead battery",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9993,
+  "ask": "trans leaves a red puddle at the front of it",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9994,
+  "ask": "torque converter bolts, how many and how do i reach them",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9995,
+  "ask": "trans bolts to engine torque, are they all the same",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9996,
+  "ask": "tcm got wet, can i swap in a used one",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9997,
+  "ask": "trans mount torn, how to change",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9998,
+  "ask": "shift lever moves but display shows nothing",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9999,
+  "ask": "bangs into 2nd when cold",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10000,
+  "ask": "output speed sensor in the trans, can i get to it",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10001,
+  "ask": "new battery, now windows and idle act strange",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10002,
+  "ask": "battery light flickers at idle with ac on",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10003,
+  "ask": "alternator reads 16 volts",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10004,
+  "ask": "draws 400 milliamps with everything off",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10005,
+  "ask": "fusible link blown at the battery, which one feeds what",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10006,
+  "ask": "low beam out on both sides, high works",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10007,
+  "ask": "xenon headlight pinkish and goes out",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10008,
+  "ask": "brake lights stay on when parked",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10009,
+  "ask": "turn signal fast on the left",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10010,
+  "ask": "reverse lights dont come on",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10011,
+  "ask": "horn blows when i turn the wheel",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10012,
+  "ask": "wiper linkage came off",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10013,
+  "ask": "washer only sprays one side",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10014,
+  "ask": "window goes down 2 inches when i open the door, doesnt anymore",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10015,
+  "ask": "door handle outside broke, how do i open it",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10016,
+  "ask": "hatch wont latch, bounces",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10017,
+  "ask": "key fob battery which one and how to pair",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10018,
+  "ask": "glove box light and lock",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10019,
+  "ask": "clock and center display dead",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10020,
+  "ask": "bose radio no sound from left side",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10021,
+  "ask": "seat belt wont pull out after a small crash",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10022,
+  "ask": "airbag went off, what all gets replaced",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10023,
+  "ask": "steering wheel airbag out, how long to wait",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10024,
+  "ask": "windshield wipers smear, blade length",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10025,
+  "ask": "evaporator freezes up",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10026,
+  "ask": "ac belt side bearing screams with ac off",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10027,
+  "ask": "ac works while driving but not at idle",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10028,
+  "ask": "how much refrigerant and which oil after compressor swap",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10029,
+  "ask": "no heat at idle, heat when driving",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10030,
+  "ask": "vent door clicks behind the dash",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10031,
+  "ask": "water in passenger footwell",
+  "kind": "new13",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ }
+]

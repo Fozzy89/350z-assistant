@@ -1,0 +1,26 @@
+=== Clutch bleeding and pedal | Clutch fluid bleeding and clutch pedal adjustment (6-speed manual) | bleed clutch, clutch pedal stuck to the floor, soft clutch pedal, air in clutch line, clutch switch, grinds going into gear
+--- bleeding the clutch
+Fluid: new DOT 3 brake fluid [CL-2]. Spills eat paint: rinse with water [CL-7]
+ATF, oil or DOT 5 already in: do not press the pedal or drive, sheet Wrong fluid (general advice, not from the manual)
+NO vacuum or pressure bleeder: they leave air in this system [CL-7]
+Done with the pedal and a helper [CL-7]
+New master cylinder just went in? First finish the job sheet Clutch master cylinder
+1. Fill the clutch reservoir (under the hood, driver side) with new fluid and never let it run empty [CL-7]
+2. Clear hose on the bleeder, other end in a bottle [CL-7]. The bleeder is outside on the gearbox, by the slave cylinder tube [CL-11]
+3. Press the clutch pedal slowly and fully several times, 2 to 3 seconds apart, and hold it down [CL-7]
+4. Open the bleeder with the pedal held down, then close it [CL-7]
+5. Release the pedal and wait 5 seconds [CL-7]
+6. Repeat until no bubbles come out [CL-7]
+ALONE: the pedal must STAY down while the bleeder is open. Prop it down with wood against the seat, open, close, only then let it up (general advice, not from the manual)
+7. Bleeder: 4.5 N·m (0.46 kg-m, 40 in-lb), inch-pounds, very little [CL-11]
+8. Fill to between MIN and MAX and look for leaks [MA-20]
+Still spongy: more air first, then the master cylinder, then the slave cylinder inside the gearbox housing [CL-4]
+>>>
+--- pedal check and adjustment
+1. The pin between pedal and master cylinder rod (clevis pin) must float freely. If it binds, loosen the lock nut of the pedal stopper bolt or cruise control clutch switch, turn the bolt or switch until the pin is free [CL-5]
+2. Lock nut: pedal stopper bolt (no cruise control) 18.7 N·m (1.9 kg-m, 14 ft-lb), cruise control clutch switch (ASCD) 13.3 N·m (1.4 kg-m, 10 ft-lb) [CL-6]
+3. Pin still not free: take it out, look for bends or damage, replace it if bad [CL-5]
+4. With the pin out, move the pedal by hand. If it sticks, replace the pedal or its bushings [CL-5]
+5. Clutch interlock switch (start switch): pedal fully down, gap between switch thread and rubber stopper 0.1 - 1.0 mm (0.004 - 0.039 in) [CL-5]. Lock nut 13.3 N·m (1.4 kg-m, 10 ft-lb) [CL-6]
+6. The manual gives no pedal height for the clutch, only these checks [CL-5]
+7. Car must start only with the clutch pressed (general advice, not from the manual)

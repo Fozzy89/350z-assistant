@@ -1,0 +1,38 @@
+=== Brembo brakes | Brembo brake pads and rotors, front and rear | gold calipers, brembo pads, brembo rotors, pad pins, stuck pad pin, fixed calipers
+--- pads, front and rear: limits and removal
+GOLD calipers with the pads held by pins ARE the Brembos (general advice, not from the manual). Limits: pads, front and rear: replace when down to 2.0 mm (0.079 in). A new front one is 9.3 mm (0.366 in) [BR-26], a new rear one 9.1 mm (0.358 in) [BR-39]
+Pads slide out of the back of the caliper, so the caliper and hose stay on [BR-28] [BR-41]
+1. Wheels off. Take the clip off the pad pin [BR-30] (rear: [BR-42])
+2. Hold the cross spring down, pull the pad pin, remove the spring, pull the pads out with pliers [BR-30] (rear: [BR-43])
+3. The pins are smooth, NOT screwed in: never turn them. Stuck: clip off, penetrating oil, drive them out with a punch (general advice, not from the manual), front toward the inner side [BR-31], rear toward the outer side [BR-44]
+4. Do not press the brake pedal with pads out [BR-28]
+--- pads, front and rear: installation, checks before driving
+1. Push the pistons back while watching the fluid level in the reservoir [BR-30]
+2. PBC or silicone grease, about 0.5 g per surface, on the pad edges and back plate [BR-30]. Rear also about 1.5 g between shim cover and pad [BR-43], with new shim covers [BR-41]
+3. New pads in, the one with the wear sensor on the outer side [BR-31] (rear: [BR-44]). Front shim: larger cutouts on the side where the rotor enters [BR-31]
+4. Upper pin, cross spring, lower pin, clips. Front pins go in from the inner side [BR-31], rear pins from the outer side [BR-44]. A clip not fully seated lets the pin fall out while driving [BR-31]
+5. {LUG}. Pump the pedal until firm before driving (general advice, not from the manual), check the fluid level [BR-10], bed in the pads [BR-38]
+--- rotors, front and rear, limits and removal
+Front rotor: replace when down to 28.4 mm (1.118 in); a new one is 30.0 mm (1.181 in). Runout on the car 0.040 mm (0.0016 in) at most [BR-52]. Thickness at 8 places may differ by 0.015 mm (0.0006 in) at most [BR-38]: that is not the lip at the edge
+Rear rotor: replace when down to 20.2 mm (0.795 in); a new one is 22.0 mm (0.866 in). Runout on the car 0.070 mm (0.0028 in) at most [BR-53]
+1. The rotor needs the caliper off. The manual opens the brake line for this, so plan on fluid and bleeding [BR-32] [BR-45]
+2. Ignition OFF, ABS unit or battery negative cable unplugged, drain the fluid at the bleeder [BR-10]. Pads out [BR-32]
+3. Undo the brake tube nut at the caliper with a flare nut wrench [BR-32] [BR-45]
+4. Front: tube bracket off the knuckle [BR-32]. Rear: remove the brake hose bolt and move the hose aside [BR-45]
+5. Remove the two caliper bolts and the caliper [BR-32] [BR-45]
+6. Mark rotor and hub if the rotor is going back on [BR-32]. Rear: parking brake lever fully down first. If the rotor sticks, take its plug out and turn the star wheel back to loosen the shoes [PB-5]
+--- rotors, front and rear, installation and torques
+1. Rotor on by the marks, wipe oil off the caliper's mounting faces and washers [BR-32]
+2. Brake tube nut started by hand [BR-33] [BR-45]
+3. Front caliper bolts: 153.5 N·m (16 kg-m, 113 ft-lb) [BR-28]. The removal page prints 152.1 - 154.9 N·m (113 - 114 ft-lb) [BR-32]
+4. Rear caliper bolts: 84.3 N·m (8.6 kg-m, 62 ft-lb) [BR-41]. The removal page prints 71.6 - 97.0 N·m (53 - 71 ft-lb) [BR-45]
+5. Front tube bracket at the knuckle: 10.8 - 15.6 N·m (1.1 - 1.5 kg-m, 8 - 11 ft-lb) [BR-33]. Rear brake hose bolt, Brembo only: 19.6 - 22.5 N·m (2.0 - 2.2 kg-m, 15 - 16 ft-lb) [BR-14]
+6. Brake line flare nut at the caliper: 14.8 - 17.6 N·m (1.5 - 1.7 kg-m, 11 - 12 ft-lb) [BR-33] [BR-45]
+--- rotors, front and rear, bleeding and checks before driving
+1. Pads, pins and clips in, every clip fully seated [BR-31] [BR-44]. Bleed the brakes, ABS unit still unplugged [BR-11], bleeders 13.5 N·m (1.4 kg-m, 10 ft-lb) [BR-28] [BR-41]
+2. ABS unit plug or battery back on [BR-10]
+3. Tight on both sides? Front caliper bolts 153.5 N·m (113 ft-lb) [BR-28], rear 84.3 N·m (62 ft-lb) [BR-41], brake line nut 14.8 - 17.6 N·m (11 - 12 ft-lb) [BR-33] [BR-45], front tube bracket and rear hose bolt back in [BR-33] [BR-14]
+4. Rear: rotor plug back in if you turned the star wheel, adjust the parking brake to 6 to 7 clicks [PB-3]
+5. {LUG}
+6. Pump the pedal until firm, look for leaks [BR-14], check the fluid level [BR-10]. Pedal soft: do not drive
+7. New rear rotors: parking brake break-in, about 60 sec. with Brembo [PB-6]. Then bed in the pads and rotors [BR-38]

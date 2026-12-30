@@ -1,0 +1,617 @@
+[
+ {
+  "id": "v_balljoint",
+  "title": "v_balljoint",
+  "turns": [
+   {
+    "say": "clunk up front and it wanders",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "jacked the front up, there is up and down play on the passenger side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "helper rocked it, the joint at the bottom of the knuckle moves",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bought a lower arm already, ok to put it in?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so knuckle. how does that come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "upper joint wont let go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hub bolts out, brake dust shield is in the way",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new knuckle in, what goes back in what order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "torques please, all of it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still a tiny bit of play",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shop did the alignment, anything left?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "v_brakes2",
+  "title": "v_brakes2",
+  "turns": [
+   {
+    "say": "grinding noise when braking front left",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "took the wheel off, inner pad is down to metal, outer looks half",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "caliper wont slide by hand",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one pin is rusted in the bracket",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pin came out with half the boot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rotor has grooves, how thin can it be",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new rotors pads and pin kit are here, put it together",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "other side too? that one looked fine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pedal went to the floor first push then came back",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "spilled brake fluid on the fender",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "car pulls right now when braking",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "v_overheat",
+  "title": "v_overheat",
+  "turns": [
+   {
+    "say": "temp gauge went to the top on the highway, i pulled over",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "steam came out, its been 20 minutes, can i open it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "reservoir is empty",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "put water in it, drove home 3 miles, bad?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "only one fan is spinning",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "swapped the fans plugs and now the other one spins",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so fan motor. how do i get it out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fan is new, filled it up, now what",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bubbles keep coming in the radiator",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "white smoke on start and it smells sweet",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compression 175 180 170 178 120 110",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "v_autotrans2",
+  "title": "v_autotrans2",
+  "turns": [
+   {
+    "say": "wont go into reverse, drive works",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid looks black on the stick",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no scan tool, can i read codes on the dash or something",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "at light blinked, 5th one long",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "my dad wants to drop the valve body",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pan is off, magnet has fuzz but no chips",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which screws do we take out and which not",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its back in, torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how much fluid did we lose, how much goes in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "reverse works but bangs",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i drive it 200 miles tomorrow",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "v_misfire",
+  "title": "v_misfire",
+  "turns": [
+   {
+    "say": "shakes at idle, check engine light blinks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "p0302 and p0300",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "swapped coil 2 with 4, now p0304",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new coil in, still p0300 now and then",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plugs are original, 104k",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one plug has oil on the threads",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plenum has to come off for that right? whats the order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dropped a washer into the intake port i think",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it out with a magnet. plugs torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all back together, idle is 1300 now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "light is still on",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "v_subframe",
+  "title": "v_subframe",
+  "turns": [
+   {
+    "say": "rear end has a clunk and the bushing on the big crossmember is shot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do we drop the whole rear end",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "exhaust is off, driveshaft too",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what about the brake lines and the parking brake",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its on the floor",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "diff out of it now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shop put the bushings in. subframe back up, what bolts what torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "sway bar and links on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axles, new bolts or old",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "springs go in how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bled the brakes, whats left before we roll it out",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "v_valvelash",
+  "title": "v_valvelash",
+  "turns": [
+   {
+    "say": "ticking up top when its hot, louder on the passenger side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i measure the valve clearance",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "covers are off, how do i turn it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "number 1 intake is .015 cold",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "3 exhaust is .008",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so what do i do about those two",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cams have to come out? order please",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cam caps are off, lifters out, which one goes where",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which lifter size do i need, old one says 788",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cams back in, caps order and torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "chains on, turned it twice and it stops hard",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "v_fuel",
+  "title": "v_fuel",
+  "turns": [
+   {
+    "say": "smells like gas in the car after i fill up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i did the fuel pump last year",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where do i look first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lock ring looks crooked",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i open that safely",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "o ring is swollen, reuse?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "put it back, how tight is the ring",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "p0455 now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "smoke test shows it at the top of the tank by a hose",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tank has to come out for that?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all done, first start, what do i check",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "v_steering",
+  "title": "v_steering",
+  "turns": [
+   {
+    "say": "power steering whines and the fluid is low",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "found it wet by the rack on the drivers side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "boot is full of fluid",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rack out then. how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "steering shaft bolt is out, do i need to hold the wheel",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "forgot to, wheel spun around twice",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rack swapped, lines and bolts torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filled it, how do i bleed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "airbag light is on now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "wheel is 15 degrees off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can my wife drive it to the alignment shop",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "v_mixedjobs",
+  "title": "v_mixedjobs",
+  "turns": [
+   {
+    "say": "doing plugs and an oil change today, dad does the brakes same time",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plenum is off, oil is draining",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad asks whats the torque for the rear caliper bracket",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "back to mine, drain plug torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how much oil",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "he pushed the piston in and fluid ran over",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where were we with the plugs",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "coil bolts?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad has the fronts done, torque for the wheels",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok intake on, bolts order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can we start it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "oil light is on for like 5 seconds then off",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

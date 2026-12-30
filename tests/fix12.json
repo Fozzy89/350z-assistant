@@ -1,0 +1,551 @@
+[
+ {
+  "id": 9200,
+  "ask": "rad fan only runs on one side, is that normal",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9206,
+  "ask": "lower rad hose collapsed when it cooled down",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9209,
+  "ask": "valve covers leak into the plug wells, whats the whole job",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9210,
+  "ask": "oil level went up not down since last month",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9213,
+  "ask": "oil filter wont budge",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9214,
+  "ask": "drain plug spins and wont tighten",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9215,
+  "ask": "ticking up top that goes away after a minute",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9222,
+  "ask": "no fuel pump noise when i turn the key",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9232,
+  "ask": "it takes 3 clicks at the pump and shuts off",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9238,
+  "ask": "p1148 what is that even",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9243,
+  "ask": "airbag light blinks, scanner says b1049",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9244,
+  "ask": "code reader wont connect at all",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9245,
+  "ask": "where are the grounds on this car, i want to clean all of them",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9246,
+  "ask": "which fuse is the ecu",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9249,
+  "ask": "alternator puts out 15.6 volts",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9252,
+  "ask": "tail lights stay on with the key out",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9257,
+  "ask": "horn works sometimes when i turn the wheel",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9262,
+  "ask": "window glass came off the track inside the door",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9273,
+  "ask": "compressor locked up, what all gets replaced",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9275,
+  "ask": "air only comes out the defrost",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9286,
+  "ask": "front hub has play when i rock the tire top to bottom",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9294,
+  "ask": "pads down to metal on one front side only",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9298,
+  "ask": "rotor screw is stripped",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9300,
+  "ask": "brake fluid is black, whats the whole flush order",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9307,
+  "ask": "manual mode doesnt shift anymore",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9310,
+  "ask": "how do i do a proper fluid drain and fill on the auto",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9323,
+  "ask": "torque for everything on the rear lower arm",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9325,
+  "ask": "exhaust broke loose in the middle",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9331,
+  "ask": "cylinder 5 has no compression",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9336,
+  "ask": "marks dont line up after i put the chain on",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9338,
+  "ask": "bearing clearance on the mains, how do i pick new shells",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9339,
+  "ask": "piston ring gaps, what am i looking for",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9342,
+  "ask": "engine swap, just the long block. what do i move over",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9343,
+  "ask": "first start after the rebuild, what do i do in what order",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9344,
+  "ask": "oil pump pickup o ring, can i get to it with the engine in",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9348,
+  "ask": "120k service, what does nissan want",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9600,
+  "ask": "oil stick reads higher than when i filled it, didnt add any",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9601,
+  "ask": "drain plug just keeps turning but its not dripping, can i drive to work",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9602,
+  "ask": "do i have to pull the motor to clean the oil pickup screen",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9603,
+  "ask": "cyl 3 and 5 both low on compression, what does that tell me",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9604,
+  "ask": "cyl 4 is at 90 psi, which ones do i compare it to",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9605,
+  "ask": "trans fluid smells burnt, should i flush it all out",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9606,
+  "ask": "muffler pipe is hanging, can i get it home 10 miles",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9607,
+  "ask": "does it need any relearn after the engine was apart",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9608,
+  "ask": "at 105k miles now, whats overdue",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9609,
+  "ask": "both main bearing letters on the block, what are they for",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9610,
+  "ask": "window glass fell in the door, how do i get it up",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9611,
+  "ask": "clock spring swap, whole order please",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9612,
+  "ask": "front brake bleed screw order and when do i top up the bottle",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9613,
+  "ask": "front ball joint bad, knuckle or arm, what do i buy",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9614,
+  "ask": "only the outer pad is gone on one side in front",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9615,
+  "ask": "o ring numbers for the drier on the ac",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9616,
+  "ask": "defrost only, changing the flap motor, anything to relearn",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9617,
+  "ask": "scanner has no power when i plug it in",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9618,
+  "ask": "hose at the bottom of the radiator went flat overnight",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9619,
+  "ask": "long block is here, make me a list of parts to swap over",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9620,
+  "ask": "paddle side does nothing, wont go to manual",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9621,
+  "ask": "colored chain links are off after i spun it a few turns, did i mess up",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9622,
+  "ask": "bolt at the bottom of the rear shock, wheres the nut",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9623,
+  "ask": "gas pump keeps clicking off when i fill it",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9624,
+  "ask": "fans, can i make them run without a scan tool",
+  "kind": "fix12",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ }
+]

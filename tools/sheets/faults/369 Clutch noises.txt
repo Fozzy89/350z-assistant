@@ -1,0 +1,18 @@
+=== Clutch noises | Noise with the clutch pedal up or down, or from the pedal itself | rattle in neutral, noise goes away when clutch pressed, throwout bearing noise, release bearing squeal, clutch pedal squeak, clutch pedal click
+--- when is the noise there
+Test: engine idling, neutral, parking brake on. Listen with the pedal up, then slowly press it (general advice, not from the manual)
+1. Rattle in neutral with the pedal UP, gone with the pedal DOWN: reported by many owners of this car. Most call it normal gear rattle, some blame the release bearing. Not proven [known issues]
+2. Growl with the pedal up that gets worse while driving: gearbox. Check its oil level first, then for wrong oil, then gears and bearings [MT-6]
+3. Noise that STARTS when you press the pedal: release bearing, part of the slave cylinder unit (CSC) around the shaft; this car has no clutch fork [CL-11]. The factory list names only this for a noisy clutch: worn, dirty or damaged [CL-4]
+4. The noise comes with a falling pedal, lost fluid, slipping or grinding: that is a clutch or slave cylinder fault, not the harmless rattle [known issues]. See the sheet Clutch does not release
+5. Loud scraping or banging from the gearbox housing: stop driving (general advice, not from the manual)
+6. The slave cylinder and its bearing can only be seen with the gearbox out. Then always fit a new one, with its tube [CL-16]
+7. With the gearbox out also check: clutch cover ring, a worn one gives a beating sound when the rivet is tapped, a broken one clinks when the cover is shaken [CL-17]
+--- click, pop or squeak from the pedal
+1. Engine off, move the pedal by hand and listen under the dash: is it the pedal, not the clutch [known issues]
+2. Look at the pedal pivot and the assist spring; one owner cured a click with grease and a washer at the pivot bolt [known issues]
+3. Pin between pedal and master cylinder rod must float freely in its hole [CL-5]
+4. Pedal sticks with the pin taken out: replace the pedal or its bushings [CL-5]
+5. Bent, damaged or cracked weld: replace the pedal [CL-6]
+6. Grease: lithium grease with molybdenum disulphide [CL-6]
+7. Pedal bracket: top bolt 14.2 N·m (1.4 kg-m, 10 ft-lb), nuts 9.3 N·m (0.95 kg-m, 82 in-lb) [CL-6]

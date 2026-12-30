@@ -1,0 +1,482 @@
+[
+ {
+  "id": 501,
+  "kind": "wide",
+  "ask": "headlight on the left is purple and dim now",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 502,
+  "kind": "wide",
+  "ask": "how do i reset the maintenance thing on the dash",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 503,
+  "kind": "wide",
+  "ask": "what size is the axle nut and torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 504,
+  "kind": "wide",
+  "ask": "rear diff mount bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 505,
+  "kind": "wide",
+  "ask": "tie rod end play limit",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 506,
+  "kind": "wide",
+  "ask": "what refrigerant amount",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 507,
+  "kind": "wide",
+  "ask": "fuel pressure should be what at idle",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 508,
+  "kind": "wide",
+  "ask": "my speedometer jumps around",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 509,
+  "kind": "wide",
+  "ask": "back window defroster only works on half the lines",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 510,
+  "kind": "wide",
+  "ask": "seat belt light stays on with belt in",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 511,
+  "kind": "wide",
+  "ask": "power seat doesnt move forward",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 512,
+  "kind": "wide",
+  "ask": "how do i remove the center console",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 513,
+  "kind": "wide",
+  "ask": "glove box wont stay closed",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 514,
+  "kind": "wide",
+  "ask": "key wont turn in the ignition",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 515,
+  "kind": "wide",
+  "ask": "steering wheel shakes when braking",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 516,
+  "kind": "wide",
+  "ask": "compression numbers for this engine and how far apart can they be",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 517,
+  "kind": "wide",
+  "ask": "valve clearance cold intake and exhaust",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 518,
+  "kind": "wide",
+  "ask": "timing chain cover sealant how thick and how long do i have",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 519,
+  "kind": "wide",
+  "ask": "crank bearing clearance",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 520,
+  "kind": "wide",
+  "ask": "head bolt torque sequence",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 521,
+  "kind": "wide",
+  "ask": "flywheel bolts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 522,
+  "kind": "wide",
+  "ask": "clutch pedal height and free play",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 523,
+  "kind": "wide",
+  "ask": "clutch fluid what kind and how do i bleed it",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 524,
+  "kind": "wide",
+  "ask": "driveshaft bolts can i reuse them",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 525,
+  "kind": "wide",
+  "ask": "manual trans oil how much and what kind",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 526,
+  "kind": "wide",
+  "ask": "how do i know if i have the limited slip",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 527,
+  "kind": "wide",
+  "ask": "tire pressure light blinks then stays on",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 528,
+  "kind": "wide",
+  "ask": "what does p0300 mean when only at idle",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 529,
+  "kind": "wide",
+  "ask": "p2135 what now",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 530,
+  "kind": "wide",
+  "ask": "p0507 idle high",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 531,
+  "kind": "wide",
+  "ask": "vdc off and slip lights both on",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 532,
+  "kind": "wide",
+  "ask": "car dies when i stop at a light",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 533,
+  "kind": "wide",
+  "ask": "smells like rotten eggs",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 534,
+  "kind": "wide",
+  "ask": "squeal on cold start for 2 seconds",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 535,
+  "kind": "wide",
+  "ask": "thermostat opens at what temp",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 536,
+  "kind": "wide",
+  "ask": "radiator cap pressure",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 537,
+  "kind": "wide",
+  "ask": "can i use tap water in the coolant",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 538,
+  "kind": "wide",
+  "ask": "how do i jump start it right",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 539,
+  "kind": "wide",
+  "ask": "where do i put the jack on this car",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 540,
+  "kind": "wide",
+  "ask": "where are the jack stands supposed to go",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 541,
+  "kind": "wide",
+  "ask": "wheel bolt pattern and can i use spacers",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 542,
+  "kind": "wide",
+  "ask": "oil filter part number",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 543,
+  "kind": "wide",
+  "ask": "cabin filter where is it",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 544,
+  "kind": "wide",
+  "ask": "battery size and how to not lose radio presets",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 545,
+  "kind": "wide",
+  "ask": "passenger airbag off light is on",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 546,
+  "kind": "wide",
+  "ask": "door wont open from the inside",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 547,
+  "kind": "wide",
+  "ask": "mirror glass replacement",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 548,
+  "kind": "wide",
+  "ask": "washer pump runs but nothing comes out",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 549,
+  "kind": "wide",
+  "ask": "engine shakes only in drive while stopped",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 550,
+  "kind": "wide",
+  "ask": "exhaust manifold nuts torque",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 551,
+  "kind": "wide",
+  "ask": "can i drive with one bad coil",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 552,
+  "kind": "wide",
+  "ask": "o2 sensor torque and do i need antiseize",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 553,
+  "kind": "wide",
+  "ask": "gas door wont open",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 554,
+  "kind": "wide",
+  "ask": "i hit a curb and now the wheel is crooked",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 555,
+  "kind": "wide",
+  "ask": "i put 6 liters of oil in it",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 556,
+  "kind": "wide",
+  "ask": "spark plug broke off in the head",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 557,
+  "kind": "wide",
+  "ask": "mouse chewed a wire near the engine",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 558,
+  "kind": "wide",
+  "ask": "transmission pops out of 3rd",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 559,
+  "kind": "wide",
+  "ask": "what happens if i skip the crush washer",
+  "answer": "",
+  "must": [],
+  "pages": []
+ },
+ {
+  "id": 560,
+  "kind": "wide",
+  "ask": "subwoofer rattle behind the seat",
+  "answer": "",
+  "must": [],
+  "pages": []
+ }
+]

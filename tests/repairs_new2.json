@@ -1,0 +1,504 @@
+[
+ {
+  "id": "m_alternator",
+  "title": "m_alternator",
+  "turns": [
+   {
+    "say": "battery light came on while driving",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its 12.1 with the engine running",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt looks fine and its tight",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so alternator. how do i get it out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its out. is there a fuse or something i shouldve checked first lol",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one is in, torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "battery light still on",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_coolantloss",
+  "title": "m_coolantloss",
+  "turns": [
+   {
+    "say": "coolant keeps going down but i see no leak anywhere",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "about half a liter every 2 weeks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no smoke, oil looks normal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "heater smells sweet sometimes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "carpet passenger side is damp",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just bypass it for now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how long does the real repair take and whats involved",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_rearbrakes",
+  "title": "m_rearbrakes",
+  "turns": [
+   {
+    "say": "doing rear pads and rotors today. standard brakes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "first side is apart. piston wont go back in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok its in. rotor is stuck on tho",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it off with a hammer",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new rotor and pads on, torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "other side the bleeder snapped off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pedal goes to the floor now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_oilleak",
+  "title": "m_oilleak",
+  "turns": [
+   {
+    "say": "oil spot under the car every morning",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "front left of the engine if i stand in front of it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "looks like it comes from up high",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "valve cover?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok which one first and do i need new gaskets for anything else",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "covers off, how clean does it have to be",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "sealer anywhere or dry",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "torque and order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its done but now it smells burnt when hot",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_top",
+  "title": "m_top",
+  "turns": [
+   {
+    "say": "roadster top stopped halfway",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "motor hums",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i close it by hand",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok its closed. how do i find out whats broken",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "switch under the storage lid was unplugged!!",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "top works but the storage lid light stays on",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_key",
+  "title": "m_key",
+  "turns": [
+   {
+    "say": "bought a used key on ebay will it work",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok so what do i need to get a key programmed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "red light blinks when the car is off is that bad",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lost my only key now what",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dealer says new computer needed is that true",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_knock",
+  "title": "m_knock",
+  "turns": [
+   {
+    "say": "knocking noise from the engine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "only cold start goes away after a few seconds",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "now its also there when hot at 2000 rpm",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "oil is full",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it gets louder when i rev",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i drive it to a shop 5 miles",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what would they check first",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_atfluid",
+  "title": "m_atfluid",
+  "turns": [
+   {
+    "say": "automatic. shifts hard from 1 to 2",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid was never changed 110k miles",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i check the level theres no dipstick",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok and how do i change it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "only 4 liters came out is that all",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what fluid i have dexron 6 here",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filled it. how hot does it have to be for the check",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still shifts hard",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_lowering",
+  "title": "m_lowering",
+  "turns": [
+   {
+    "say": "want to put lowering springs on, rear first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is the rear spring separate from the shock",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "car is up wheels off, next",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lower link bolt is out, spring is loose",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new spring in. torque for that link",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "why does the car have to be on the ground for that",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "do i need camber arms",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_cat",
+  "title": "m_cat",
+  "turns": [
+   {
+    "say": "p0420",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "car runs fine tho",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "someone before me put test pipes on i think",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how can i tell",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i clear it and pass smog",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "if i put stock cats back what else do i need",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bolts are rusted solid",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_mixed",
+  "title": "m_mixed",
+  "turns": [
+   {
+    "say": "quick one whats the lug nut torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "and oil capacity",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "my brake light on the dash is on btw",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid is at min",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pads are like 3mm",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is it safe to go to work tomorrow",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok ordering pads. anything else to order with it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "last thing how often do i change brake fluid",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "m_starter",
+  "title": "m_starter",
+  "turns": [
+   {
+    "say": "click click click no start",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "battery is new",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "jumped it, same",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starter then. where is it even",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "6 speed, how do i get to it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bolts are out but it wont drop",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one in, torque, and which wire goes where",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starts but makes a grinding noise after it starts",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2007 350Z service manual – download checklist</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 820px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; }
+  h1 { font-size: 1.4rem; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  code { background: #f0f0f0; padding: .1rem .35rem; border-radius: 4px; }
+  ol { padding-left: 1.4rem; }
+  ul.files { list-style: none; padding: 0; columns: 2; column-gap: 2rem; }
+  ul.files li { break-inside: avoid; padding: .2rem 0; }
+  ul.files label { cursor: pointer; }
+  ul.files a { margin-left: .4rem; }
+  li.done a { color: #777; text-decoration: line-through; }
+  .count { font-weight: 600; }
+  .note { background: #fff7e0; border: 1px solid #e6d28a; padding: .6rem .9rem; border-radius: 6px; }
+</style>
+</head>
+<body>
+<h1>2007 350Z factory service manual – download checklist</h1>
+
+<p class="note">The site checks that a person is visiting, so these have to be saved by hand. It is 44 files, roughly 10 minutes.</p>
+
+<ol>
+  <li>Click a link below. It opens the manual section on nicoclub.com (pass the "verify you are human" check if it appears).</li>
+  <li>Use the viewer's download button (or right-click → Save as) and save the PDF into <code>E:\350zPRO\sources\fsm-2007\</code>. Keep the file name as it is.</li>
+  <li>Tick the box here so you can see what is left. Progress is remembered if you close this page.</li>
+</ol>
+
+<h2>Main set: "2007 Coupe + Roadster" <span class="count" id="count-main"></span></h2>
+<ul class="files" id="main"></ul>
+
+<h2>Two extra files, from the plain "2007" set <span class="count" id="count-alt"></span></h2>
+<p>Save these two into a different folder, <code>E:\350zPRO\sources\fsm-2007-alt\</code>, because the names clash with the main set. They let me check which edition of the manual is newer.</p>
+<ul class="files" id="alt"></ul>
+
+<script>
+  const base = 'https://www.nicoclub.com/service-manual?fsm=';
+  const mainDir = '350Z%2FCoupe%2F2007+Coupe%2BRoadster%2F';
+  const altDir = '350Z%2FCoupe%2F2007%2F';
+  const main = [
+    ['EM', 'Engine Mechanical'], ['EC', 'Engine Control System'], ['LU', 'Engine Lubrication System'],
+    ['CO', 'Engine Cooling System'], ['FL', 'Fuel System'], ['EX', 'Exhaust System'],
+    ['ACC', 'Accelerator Control System'], ['MA', 'Maintenance'], ['GI', 'General Information'],
+    ['CL', 'Clutch System'], ['MT', 'Manual Transmission'], ['AT', 'Automatic Transmission'],
+    ['PR', 'Propeller Shaft'], ['RFD', 'Rear Final Drive'], ['FAX', 'Front Axle'], ['RAX', 'Rear Axle'],
+    ['FSU', 'Front Suspension'], ['RSU', 'Rear Suspension'], ['WT', 'Road Wheels and Tires'],
+    ['BR', 'Brake System'], ['BRC', 'Brake Control System'], ['PB', 'Parking Brake System'],
+    ['PS', 'Power Steering System'], ['STC', 'Steering Control System'],
+    ['SC', 'Starting and Charging System'], ['PG', 'Power Supply, Ground and Circuit Elements'],
+    ['LAN', 'LAN System'], ['BCS', 'Body Control System'], ['DI', 'Driver Information System'],
+    ['LT', 'Lighting System'], ['WW', 'Wiper and Washer'], ['ATC', 'Automatic Air Conditioner'],
+    ['AV', 'Audio, Visual and Navigation System'], ['ACS', 'Automatic Cruise Control System'],
+    ['SRS', 'SRS Airbag'], ['SB', 'Seat Belt'], ['SE', 'Seat'], ['BL', 'Body, Lock and Security System'],
+    ['GW', 'Glass and Window System'], ['RF', 'Roof'], ['EI', 'Exterior and Interior'],
+    ['IP', 'Instrument Panel'], ['IDX', 'Alphabetical Index'], ['fwd', 'Intro – Table of Contents']
+  ];
+  const alt = [['fwd', 'Intro – Table of Contents'], ['em', 'Engine Mechanical']];
+
+  function build(listId, countId, dir, items) {
+    const ul = document.getElementById(listId);
+    const update = () => {
+      const done = ul.querySelectorAll('input:checked').length;
+      document.getElementById(countId).textContent = '(' + done + ' of ' + items.length + ' saved)';
+    };
+    for (const [code, name] of items) {
+      const key = 'fsm-' + listId + '-' + code;
+      const li = document.createElement('li');
+      const label = document.createElement('label');
+      const box = document.createElement('input');
+      box.type = 'checkbox';
+      box.checked = localStorage.getItem(key) === '1';
+      const a = document.createElement('a');
+      a.href = base + dir + code + '.pdf';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = code + '.pdf – ' + name;
+      li.classList.toggle('done', box.checked);
+      box.addEventListener('change', () => {
+        localStorage.setItem(key, box.checked ? '1' : '0');
+        li.classList.toggle('done', box.checked);
+        update();
+      });
+      label.append(box);
+      li.append(label, a);
+      ul.append(li);
+    }
+    update();
+  }
+  build('main', 'count-main', mainDir, main);
+  build('alt', 'count-alt', altDir, alt);
+</script>
+</body>
+</html>

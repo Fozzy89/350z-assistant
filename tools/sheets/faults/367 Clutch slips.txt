@@ -1,0 +1,20 @@
+=== Clutch slips | Clutch slips (engine revs but the car does not speed up), shudders or smells burnt | clutch slipping in 6th gear, clutch chatter from a stop, engine revs but car does not speed up, slipping clutch, clutch judder, clutch chatter, burning clutch smell, worn clutch, shaking when pulling away
+--- is it slipping, can I drive
+1. Slipping: in a high gear with full gas the engine speed jumps up but the car does not (general advice, not from the manual)
+2. Drive gently and only to the repair: a slipping clutch gets very hot and can ruin the flywheel (general advice, not from the manual)
+3. A burnt smell once after a hard hill start may pass; a clutch that slips again and again will not heal (general advice, not from the manual)
+--- causes of slipping in the factory order
+1. Pedal set wrong: the pin between pedal and master cylinder rod must float freely [CL-4] [CL-5]. If the pedal stopper bolt or cruise control clutch switch presses on the pedal, loosen the lock nut and turn it back until the pin is free [CL-5]
+2. Lock nut: stopper bolt (no cruise control) 18.7 N·m (1.9 kg-m, 14 ft-lb), cruise control clutch switch 13.3 N·m (1.4 kg-m, 10 ft-lb) [CL-6]
+3. Clutch disc oily or worn out [CL-4]. Worn: rivet heads less than 0.3 mm (0.012 in) deep [CL-17]
+4. Diaphragm spring damaged, then pressure plate bent, then flywheel bent [CL-4]
+5. Disc, spring and plate can only be checked with the gearbox out. Disc and cover are always replaced as a set [CL-17]
+6. Every time the gearbox is out: new slave cylinder (CSC) and its tube [CL-16]
+7. Oil on the disc: find where it came from first, such as the rear main seal, the slave cylinder or too much grease (general advice, not from the manual)
+8. The work: see the sheet Clutch
+--- shudder when pulling away: clutch grabs, clutch chatters, jerks
+1. For shudder only, not for slipping, the factory list starts with a loose engine mount [CL-4]. See the sheet Engine mounts
+2. Then the disc: too much runout, oily, worn out or hardened; and the spring fingers uneven [CL-4]
+3. Limits with the gearbox out: disc runout 1.0 mm (0.039 in), spring finger unevenness 0.8 mm (0.031 in) [CL-17]
+4. New clutch: a slight shudder in the first days can go away as it beds in; pull away gently (general advice, not from the manual)
+5. Too much grease on the splines also causes slip or shudder [CL-17]

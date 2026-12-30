@@ -1,0 +1,266 @@
+[
+ {
+  "id": "y_axleboot",
+  "title": "y_axleboot",
+  "turns": [
+   {
+    "say": "rear axle boot torn grease on the wheel",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just do the boot or whole axle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "whole axle, what comes off first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle nut wont budge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it. axle is stuck in the hub",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hammered it and the end mushroomed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new axle then. how does the inside come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "6 bolts, one rounded",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "in with the new one, torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "do i torque the big nut on the ground",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "clicking from the back now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "and a little oil at the diff",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_transswap",
+  "title": "y_transswap",
+  "turns": [
+   {
+    "say": "trans is slipping bad, got a used one from a junkyard",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "same year but from a different car, how do i check it fits",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starting to pull ours, what first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "exhaust and driveshaft off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "converter bolts, only see one at a time",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "crank turned backwards a bit, bad?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "12 bolts out, wont separate",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it moved but the converter stayed on the engine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one going in, how do i know the converter is seated",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "20 mm from the edge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bolts torque now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "in, filled 4 quarts, wont move",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "y_powersteer",
+  "title": "y_powersteer",
+  "turns": [
+   {
+    "say": "steering is heavy and whines",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid is low",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which fluid",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "leak is at the hose on the pump",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i drive it with no fluid",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hose bolt torque and washers",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pump looks bad too, swap it how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulley off?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pump in, how do i bleed",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "foamy",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still heavy only when parking",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "there is a code p0550 now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_twojobs",
+  "title": "x_twojobs",
+  "turns": [
+   {
+    "say": "got it up on stands, changing diff bushing and rear shocks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starting with the shocks, bolts",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad is taking the diff loose, what does he hold it with",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "exhaust in the way",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "he took the driveshaft off without marking it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "diff is hanging on the jack, axles still in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shock is out, new one is longer",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "wait he asks how tight the axle bolts are",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "and mine?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bushing pressed in crooked",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "everything is in, tighten now or on the ground",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "vibrates at 60 now",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

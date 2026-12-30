@@ -1,0 +1,551 @@
+[
+ {
+  "id": 10001,
+  "ask": "new battery, now windows and idle act strange",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10005,
+  "ask": "fusible link blown at the battery, which one feeds what",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10008,
+  "ask": "brake lights stay on when parked",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10010,
+  "ask": "reverse lights dont come on",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10015,
+  "ask": "door handle outside broke, how do i open it",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10019,
+  "ask": "clock and center display dead",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10021,
+  "ask": "seat belt wont pull out after a small crash",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10029,
+  "ask": "no heat at idle, heat when driving",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10030,
+  "ask": "vent door clicks behind the dash",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 10031,
+  "ask": "water in passenger footwell",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12010,
+  "ask": "engine shakes only in drive at a stop",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12019,
+  "ask": "turned the crank with the chain off, did i bend valves",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12029,
+  "ask": "valve lifter grades how do i pick one",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12032,
+  "ask": "engine is out, how do i lift it, where are the hooks",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12035,
+  "ask": "first start after rebuild, what do i do",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12036,
+  "ask": "broke a spark plug off in the head",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12044,
+  "ask": "o2 sensor seized in the cat",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12051,
+  "ask": "p0102 and p0113 came together",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12064,
+  "ask": "pulls left all the time",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12073,
+  "ask": "rear toe bolt frozen solid",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12078,
+  "ask": "driveshaft vibrates after trans job",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12083,
+  "ask": "trans cooler lines leak at the radiator",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12084,
+  "ask": "bolted the trans up and the engine wont turn by hand",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12085,
+  "ask": "torque converter dropped out when i pulled the trans",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12104,
+  "ask": "door lock clicks but doesnt open",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12109,
+  "ask": "airbag light on after i unplugged the seat",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12110,
+  "ask": "wiper motor runs but arms dont move",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12111,
+  "ask": "ac blows warm, both fans run",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 12114,
+  "ask": "windshield leaks at the top corner",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9719,
+  "ask": "coolant in cylinder 6 plug hole",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9730,
+  "ask": "alternator pulley squeals with the belt off when i spin it",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9751,
+  "ask": "left rear wheel locks up first on wet",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9761,
+  "ask": "steering wheel shakes and tie rod is loose, ok to drive slow?",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9767,
+  "ask": "rear knuckle bushing is squeaking",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9769,
+  "ask": "car sits lower on one corner",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9788,
+  "ask": "torque converter rattles",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9820,
+  "ask": "oil temp gauge pegged",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9823,
+  "ask": "exhaust gasket at the cat leaks, do i need new bolts",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9826,
+  "ask": "manifold to head gasket which way does it go",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9900,
+  "ask": "car died in the driveway, cranks strong, no fuel smell at the tailpipe",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9903,
+  "ask": "oil pressure gauge near zero at hot idle but comes up when i rev",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9906,
+  "ask": "replaced both cam sensors, still p0340",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9913,
+  "ask": "main bolts torque and angle",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9922,
+  "ask": "water pump out, coolant went down inside the front cover",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9924,
+  "ask": "thermostat housing leaks after i put the new one in",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9928,
+  "ask": "one of the fans rattles, is there a spec for current",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9934,
+  "ask": "throttle body bolts and gasket, how tight",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9937,
+  "ask": "fuel rail bolts, steps?",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9938,
+  "ask": "fuel line quick connector wont come apart",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9941,
+  "ask": "siphon the tank, how, it wont go in",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9947,
+  "ask": "p0101 after i put in a filter with oil on it",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9948,
+  "ask": "p0171 and p0174 both, no whistle",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9951,
+  "ask": "p0507",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9952,
+  "ask": "p0700 only thing my reader shows",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9958,
+  "ask": "p2138 and pedal does nothing",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9970,
+  "ask": "rear upper arm, does it need a press",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9980,
+  "ask": "steering wheel is off center after rack job",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9981,
+  "ask": "tilt lever wont hold the wheel",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9983,
+  "ask": "abs sensor broke off in the knuckle",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9985,
+  "ask": "brake hose twisted a half turn after the caliper job",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9996,
+  "ask": "tcm got wet, can i swap in a used one",
+  "kind": "fix15",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ }
+]

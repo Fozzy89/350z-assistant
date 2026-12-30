@@ -1,0 +1,612 @@
+[
+ {
+  "id": "u_waterpump",
+  "title": "u_waterpump",
+  "turns": [
+   {
+    "say": "temp gauge creeps up on the highway and theres a wet spot under the front of the engine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pressure tested it like you said, it drips from behind the crank pulley area",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok water pump then. whats the plan",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "coolant is out, radiator fans are off, belts are off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cover plate is off, where is the tensioner thing and how do i keep the chain from going slack",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pump is stuck in there",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its out. new pump, which way do the o rings go and whats the torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad turned the crank a bit to look at something while the pump was out. bad?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "everything back on, can i start it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "started it, heater blows cold and gauge moves around",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "u_headgasket",
+  "title": "u_headgasket",
+  "turns": [
+   {
+    "say": "loses about a quart of coolant a week, no puddle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it misfires on cold starts, code p0304",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compression is 170 185 180 95 178 100",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so what is it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "we have an engine hoist and time. whats the order, big picture",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "engine is out on the stand, start with taking the front apart",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "front case is off, chains next",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "heads are off. what do i measure",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "warp is .003 inch and block looks clean. what do i have to buy new",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "putting the driver side head on, bolts and order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what about the passenger side, same thing?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "chains going back on, marks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its all back in the car, whats the list before i turn the key",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "u_transout",
+  "title": "u_transout",
+  "turns": [
+   {
+    "say": "no 3rd gear anymore and burnt smell on the dipstick",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i drop the pan first and look",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tons of black stuff and little shiny flakes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok we pull the trans. what do i take off first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "driveshaft and exhaust are off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "converter bolts, how do i get to them and how many",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "trans is on the jack, wont separate",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it came off and the converter slid out and dumped fluid",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got a rebuilt one. what do i check before it goes in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its in, all the torques please",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filling it, how much and how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "moves fine now but shudder at 40, normal?",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "u_rearend",
+  "title": "u_rearend",
+  "turns": [
+   {
+    "say": "clunk from the back when i let off the gas",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "checked the axle nuts, both tight. diff bushing looks torn",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i get the diff out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axles wont come out of the diff",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "diff is out. shop pressed the new bushing. putting it back, torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "forgot which bolts were new, does it matter",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filled it with 75w90 gl5 is that ok",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "now it hums at 50 on the gas and stops when i let off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "backlash? how do i check that in the car",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok whats left to tighten before i drive it",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "u_electrical",
+  "title": "u_electrical",
+  "turns": [
+   {
+    "say": "battery dead every 2 or 3 days",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "battery is new, alternator 14.2 running",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "draw is 380 milliamps with everything off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulled fuses one at a time, drops to 40 with one of them out in the inside box",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuse 19",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so what do i unplug first",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "unplugged the radio, still 380",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what is the normal draw supposed to be",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "found it, glovebox light... no wait its still 200",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i have to use the car tomorrow, what do i do till then",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "u_frontend",
+  "title": "u_frontend",
+  "turns": [
+   {
+    "say": "steering wheel shakes at 60 and theres a clunk over speed bumps",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "jacked it up, wheel moves top to bottom a little",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i know if its the bearing or the ball joint",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its the lower ball joint on the drivers side i think",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i take that arm off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "nut came off but the ball joint wont pop",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it. compression rod bushing is leaking too, do both now?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new arms are in, car still in the air, tighten everything?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "torques for all of it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cotter pin hole doesnt line up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "driving it straight now but the vdc light is on",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "u_brakesfull",
+  "title": "u_brakesfull",
+  "turns": [
+   {
+    "say": "want to do pads rotors and fluid all around this weekend. what do i buy",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fronts first. walk me through",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "slide pin is seized",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rotor wont come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "front is done, torques?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rear now. piston wont push in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "parking brake shoes look thin, how thin is too thin",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all four on. how do we bleed it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pedal is soft still",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "opened the bleeder and only air came, reservoir was empty",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pedal is good now. anything before i drive",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "u_nostart",
+  "title": "u_nostart",
+  "turns": [
+   {
+    "say": "drove it yesterday today it cranks and wont start",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no codes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i smell a bit of gas",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i check spark without killing something",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no spark on any of them",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "crank sensor? where is it and how do i test",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ohms look ok",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "put a new one in anyway, still nothing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "security light is on solid actually",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it started with the other key",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so what do i do about the first key",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "u_gallery",
+  "title": "u_gallery",
+  "turns": [
+   {
+    "say": "oil pressure gauge drops to like 15 psi at hot idle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "p0011 came up too",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i measure it for real",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "measured 9 psi hot idle and 35 at 2000",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so its the gaskets everyone talks about?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok we do it. does the engine have to come out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "front cover is off. now what",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "primary chain off, the rear timing case has a ton of bolts",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rear case is off. old gaskets are paper. whats going on in there",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "case back on, bolt order and torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "chains on, how do i double check the timing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "first start, what do i watch",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "u_ac_belt",
+  "title": "u_ac_belt",
+  "turns": [
+   {
+    "say": "ac stopped cold. compressor clutch doesnt click",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "gauges say 40 on both sides engine off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "put a can in, works but low side is 60 and high 150 on a 85 degree day",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what does that mean",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compressor is noisy so we change it. shop is emptying the system",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how does it come out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one came with oil in it already, how much should be in there",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its in. torques",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt squeals now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shop vacuumed and filled it. how much should they put in",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

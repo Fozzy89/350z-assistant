@@ -1,0 +1,296 @@
+# SECTION | topic (regex) | sub-heading (regex, empty = any) | everyday words added to those passages
+ACC|.|Removal|gas pedal, throttle pedal removal
+AT|A/T FLUID|Chang|automatic transmission fluid change, ATF drain and fill, how many quarts
+AT|A/T FLUID|Check|check automatic trans fluid level, ATF dipstick, low trans fluid
+AT|A/T FLUID|Cooler|flush transmission cooler lines
+AT|SHIFT CONTROL|Adjust|shifter adjustment, gear position does not line up, shift linkage
+AT|SHIFT CONTROL|Removal|auto shifter removal, shift knob automatic
+AT|SHIFT LOCK|.|stuck in park, shifter won't move out of park, shift interlock, brake pedal release
+AT|KEY INTERLOCK|.|key stuck in ignition, can't take key out
+AT|ON-VEHICLE SERVICE|Control Valve|valve body, trans pan gasket, solenoids, pan drop
+AT|ON-VEHICLE SERVICE|Rear Oil Seal|tail shaft seal leak
+AT|TRANSMISSION ASSEMBLY|.|drop the automatic transmission, pull the trans, torque converter bolts, bellhousing bolts
+AT|SPECIFICATIONS|Stall|stall test rpm
+AT|SPECIFICATIONS|Fluid Temperature|ATF temp sensor ohms resistance
+ATC|REFRIGERATION SYSTEM|.|how the AC works, freon circuit
+ATC|LUBRICANT|.|AC compressor oil amount, PAG oil
+ATC|A/C CONTROLLER|.|climate control panel, HVAC buttons
+ATC|AMBIENT SENSOR|.|outside temperature sensor location, outside temp reads wrong
+ATC|Ambient Sensor|.|outside temperature sensor location, outside temp reads wrong
+ATC|TROUBLE DIAGNOSIS|Ambient Sensor|outside temperature sensor location, outside temp display reads wrong
+ATC|TROUBLE DIAGNOSIS|In-vehicle Sensor|cabin temperature sensor, inside temp
+ATC|TROUBLE DIAGNOSIS|Insufficient Cooling|AC blows warm, AC not cold, low freon
+ATC|TROUBLE DIAGNOSIS|Insufficient Heating|heater blows cold, no heat
+ATC|TROUBLE DIAGNOSIS|Blower Motor|fan does not blow, blower only works on high, no air from vents
+ATC|TROUBLE DIAGNOSIS|Magnet Clutch|AC compressor clutch does not kick in
+ATC|TROUBLE DIAGNOSIS|Noise|AC noisy
+ATC|SUNLOAD|.|sun sensor on dash
+ATC|BLOWER|.|heater fan motor, cabin fan replacement
+ATC|AIR MIX DOOR|.|blend door actuator, clicking behind dash
+ATC|MODE DOOR|.|vent door actuator, air comes out of wrong vents
+ATC|INTAKE DOOR|.|recirculation door actuator
+ATC|HEATER CORE|.|heater core leak, coolant smell inside, wet carpet
+ATC|HEATER & COOLING|.|heater box, evaporator, dash out
+ATC|REFRIGERANT LINES|Service Procedure|recharge AC, evacuate and recharge freon
+ATC|REFRIGERANT LINES|Compressor|AC compressor replacement, compressor bolts
+ATC|REFRIGERANT LINES|Hose|AC hose leak
+ATC|REFRIGERANT LINES|Leak|freon leak, AC dye, sniffer
+ATC|SPECIFICATIONS|Refrigerant|how much freon, AC charge amount, R134a capacity
+ATC|SPECIFICATIONS|Lubricant|AC compressor oil amount and type
+AV|AUDIO|Audio Unit|radio removal, head unit, stereo, CD player
+AV|AUDIO|Speaker|speakers, door speaker, tweeter, woofer
+AV|ANTENNA|.|radio antenna, poor reception
+BL|HOOD|Fitting|hood alignment, hood gap, hood bolts
+BL|HOOD|Lock Control|hood release cable, hood won't open, hood latch
+BL|HOOD|.|hood removal, hood hinge, hood strut
+BL|POWER DOOR LOCK|.|door won't lock, power locks do not work, door lock actuator
+BL|REMOTE KEYLESS|Battery|key fob battery, remote battery type, coin battery in key
+BL|REMOTE KEYLESS|ID Code|program key fob, pair new remote
+BL|REMOTE KEYLESS|.|key fob, remote does not unlock
+BL|^DOOR$|.|door alignment, door hinge bolts, door sag, weatherstrip
+BL|DOOR LOCK|.|door handle, lock cylinder, door latch, door won't open
+BL|BACK DOOR|Stay|hatch strut, hatch won't stay up, gas struts
+BL|BACK DOOR|.|rear hatch, liftgate, hatch latch, hatch won't open
+BL|TRUNK LID|.|trunk on roadster convertible, trunk latch, trunk struts
+BL|VEHICLE SECURITY|.|car alarm, alarm goes off, theft light
+BL|NVIS|.|immobilizer, key not recognized, security light on, car won't start with new key, NATS
+BL|HOMELINK|.|garage door opener button
+BL|BODY REPAIR|Paint|paint code, color code
+BR|BRAKE PEDAL|.|brake pedal height, brake pedal free play, pedal goes too far, brake switch
+BR|BRAKE FLUID|Bleed|bleed the brakes, spongy pedal, air in brakes, bleeding order
+BR|BRAKE FLUID|.|flush brake fluid, change brake fluid
+BR|BRAKE TUBE|.|brake lines, brake hoses, stainless lines, banjo bolt
+BR|MASTER CYLINDER|.|brake master cylinder, pedal sinks
+BR|BRAKE BOOSTER|.|hard brake pedal, vacuum booster, hissing
+BR|DISC BRAKE|On-Vehicle|pad wear, rotor thickness, warped rotors, runout, brake shake
+BR|FRONT DISC BRAKE|Brake Pad|change front brake pads, brake job, pad slap
+BR|REAR DISC BRAKE|Brake Pad|change rear brake pads, brake job, push piston back
+BR|DISC BRAKE|Caliper Assembly|caliper removal, caliper bolts, rotor removal
+BR|DISC BRAKE|Disassembly|rebuild caliper, caliper seals, stuck piston
+BR|DISC BRAKE|Burnish|bed in new pads and rotors, break in brakes, bedding procedure
+BR|SPECIFICATIONS|.|brake specs, minimum thickness, wear limit
+BRC|WHEEL SENSOR|.|ABS sensor replacement, wheel speed sensor
+BRC|SENSOR ROTOR|.|ABS tone ring, reluctor
+BRC|ACTUATOR|.|ABS pump, ABS module replacement
+BRC|ON-VEHICLE SERVICE|Steering Angle|reset steering angle sensor after alignment, VDC light and slip light on after alignment, zero the steering sensor
+BRC|G SENSOR|.|yaw rate sensor
+BRC|STEERING ANGLE|.|steering angle sensor replacement
+CL|NVH|.|clutch slipping, clutch chatter, clutch noise
+CL|TROUBLESHOOTING|.|clutch slipping, clutch chatter, clutch noise, grinding into gear
+CL|CLUTCH PEDAL|.|clutch pedal adjustment, pedal height, engagement point, squeaky clutch pedal
+CL|CLUTCH FLUID|.|bleed the clutch, clutch hydraulic, soft clutch pedal, air in clutch line
+CL|MASTER CYLINDER|.|clutch master replacement, CMC
+CL|CSC|.|slave cylinder, throwout bearing, release bearing, CSC replacement
+CL|PIPING|.|clutch line, clutch hose
+CL|CLUTCH DISC|.|clutch job, clutch kit, pressure plate bolts, flywheel inspection, pilot bearing
+CL|SPECIFICATIONS|.|clutch specs, disc wear limit
+CO|OVERHEATING|.|car running hot, engine overheats, temp gauge high
+CO|ENGINE COOLANT|Inspection|coolant leak, pressure test cooling system, losing coolant
+CO|ENGINE COOLANT|Chang|drain and refill coolant, flush antifreeze, burp the cooling system
+CO|RADIATOR|Cap|radiator cap test, cap pressure
+CO|RADIATOR|Removal|replace radiator, radiator hoses
+CO|COOLING FAN|.|radiator fan, electric fan replacement
+CO|WATER PUMP|.|water pump replacement, coolant weep, water pump bolts
+CO|THERMOSTAT|.|replace thermostat, thermostat housing bolts
+CO|WATER OUTLET|.|coolant pipes, heater hose pipe
+CO|SPECIFICATIONS|.|coolant capacity, thermostat opening temperature, cap pressure
+DI|COMBINATION METERS|Self-Diag|gauge test, instrument cluster self test
+DI|COMBINATION METERS|Fuel|fuel gauge wrong, fuel gauge stuck, low fuel light
+DI|COMBINATION METERS|Fuel Level Sensor|fuel sending unit resistance ohms, test fuel sender in tank
+DI|COMBINATION METERS|Electrical Component|fuel sending unit resistance ohms, test fuel sender in tank
+DI|COMBINATION METERS|Removal|gauge cluster removal, speedometer
+DI|TRIPLE METERS|.|center gauges, three gauges on dash, oil pressure gauge, voltmeter, trip computer
+DI|WARNING LAMPS|Oil|oil light stays on, oil pressure light
+DI|CHIME|.|beeping, chime with key in, seat belt buzzer
+EC|EVAPORATIVE|.|evap leak, gas smell, smoke test, gas cap, charcoal canister
+EC|REFUELING|.|gas pump keeps clicking off, hard to fill tank
+EC|CRANKCASE|.|PCV valve test
+EC|BASIC SERVICE|Idle Speed|check timing with timing light, check idle rpm
+EC|BASIC SERVICE|Replacing ECM|new engine computer, swap ECU
+EC|BASIC SERVICE|Accelerator Pedal|gas pedal relearn, pedal calibration without scan tool
+EC|BASIC SERVICE|Throttle Valve|throttle body relearn after cleaning or battery disconnect
+EC|BASIC SERVICE|Idle Air|idle relearn with the gas pedal, high idle or hanging idle after throttle body cleaning, no scan tool
+EC|BASIC SERVICE|Exhaust Valve Timing|exhaust cam learning
+EC|BASIC SERVICE|Fuel Pressure|check fuel pressure, relieve fuel pressure, depressurize fuel lines
+EC|FUEL INJECTOR|Component Insp|injector resistance ohms test
+EC|FUEL INJECTOR|.|injector not firing, injector pulse
+EC|FUEL PUMP|.|fuel pump won't prime, no fuel pressure, fuel pump test ohms
+EC|IGNITION SIGNAL|.|coil pack test, no spark, bad coil
+EC|DTC P0327|.|knock sensor resistance ohms test
+EC|CKP SENSOR|.|crank sensor test, dies when hot, no start
+EC|CMP SENSOR|.|cam sensor test
+EC|MAF SENSOR|.|mass air flow sensor voltage, MAF test
+EC|ECT SENSOR|.|coolant temp sensor resistance
+EC|HO2S|.|O2 sensor test, downstream oxygen sensor
+EC|A/F SENSOR|.|upstream O2 sensor, wideband, air fuel sensor
+EC|SPECIFICATIONS|Injector|injector resistance ohms
+EC|SPECIFICATIONS|Fuel Pump|fuel pump resistance ohms
+EC|SPECIFICATIONS|.|engine sensor test values
+EI|FRONT BUMPER|.|front bumper cover removal, take bumper off
+EI|REAR BUMPER|.|rear bumper cover removal
+EI|COWL|.|wiper cowl, plastic under windshield
+EI|FENDER PROTECTOR|.|fender liner, splash shield, wheel well liner
+EI|SILL|.|side skirt
+EI|SPOILER|.|rear wing removal
+EI|DOOR FINISHER|.|door panel removal, take door card off
+EI|BODY SIDE TRIM|.|interior rear quarter trim, strut tower cover trim
+EI|LUGGAGE|.|hatch area carpet, trunk trim
+EI|FLOOR TRIM|.|carpet removal
+EI|HEADLIN|.|roof liner sagging
+EM|DRIVE BELT|.|serpentine belt replacement, belt squeal, belt routing, tensioner
+EM|AIR CLEANER|.|air filter, air box, intake tubes, MAF
+EM|INTAKE MANIFOLD COLLECTOR|.|plenum removal, upper intake, throttle bodies
+EM|INTAKE MANIFOLD$|.|lower intake manifold, intake gasket
+EM|EXHAUST MANIFOLD|.|headers install, cats, exhaust leak ticking, O2 sensor torque
+EM|OIL PAN|.|oil pan leak, oil pan gasket, oil pan bolts, oil pickup
+EM|IGNITION COIL|.|coil pack removal, coil bolts
+EM|SPARK PLUG|.|change spark plugs, plug gap, plug torque, plug part type
+EM|FUEL INJECTOR|.|fuel rail removal, injector o-rings
+EM|ROCKER COVER|.|valve cover gasket, valve cover leak, valve cover bolts
+EM|FRONT TIMING CHAIN CASE|.|timing cover removal, front cover leak, crank pulley removal, harmonic balancer
+EM|TIMING CHAIN$|.|timing chain replacement, chain rattle, tensioner, set timing marks, rear timing cover, oil gallery gasket
+EM|CAMSHAFT|Valve Clearance|valve lash check, ticking lifters, shim buckets
+EM|CAMSHAFT|Removal|cam removal, cam bolts, install cams
+EM|OIL SEAL|Front|front main seal leak, crank seal
+EM|OIL SEAL|Rear|rear main seal leak
+EM|OIL SEAL|Valve|valve stem seals, blue smoke at startup
+EM|CYLINDER HEAD|On-Vehicle|compression test how to
+EM|CYLINDER HEAD|.|head gasket, head bolts, warped head
+EM|ENGINE ASSEMBLY|.|pull the engine, engine removal, motor mount bolts, engine swap
+EM|CYLINDER BLOCK|.|short block rebuild, piston rings, bearings, bearing clearance, main bolts, rod bolts, flywheel bolts
+EM|SPECIFICATIONS|.|engine rebuild specs, clearances, limits
+EM|TROUBLESHOOTING|.|engine knocking, ticking noise, rattle, engine noise
+EX|EXHAUST SYSTEM|.|Y pipe to cat nuts, front pipe, catback, muffler bolts, exhaust hangers
+FAX|HUB|.|front wheel bearing noise, front hub bolts, steering knuckle, play in wheel
+FAX|SPECIFICATIONS|.|front wheel bearing play limit
+FL|FUEL LEVEL SENSOR|.|fuel pump replacement, fuel sending unit, fuel filter, in-tank pump
+FL|FUEL TANK|.|drop the gas tank
+FSU|COIL SPRING|.|front strut, front shocks, coilovers, spring compressor
+FSU|TRANSVERSE LINK|.|front lower control arm, ball joint
+FSU|UPPER LINK|.|front upper control arm, camber arm
+FSU|COMPRESSION ROD|.|front tension rod, compression arm bushing, radius arm, clunk when braking
+FSU|STABILIZER|.|front sway bar, sway bar end links, anti-roll bar
+FSU|MEMBER|.|front subframe, crossmember
+FSU|TOWER BAR|.|strut brace, strut tower bar
+FSU|SUSPENSION ASSEMBLY|Wheel Alignment|front wheel alignment
+FSU|SPECIFICATIONS|.|front camber caster toe specs, ride height
+FSU|SUSPENSION ASSEMBLY|.|front suspension bolts torque, front end clunk
+FWD|QUICK REFERENCE|TUNE-UP|quick specs, idle, timing, compression
+FWD|QUICK REFERENCE|REFILL|how much fluid, capacities, freon amount
+GI|LIFTING|.|where to jack up the car, jack points, jack stands
+GI|TOW|.|how to tow, flatbed, tow hook, stuck car
+GI|TIGHTENING|.|generic bolt torque chart by size
+GI|IDENTIFICATION|.|VIN location, engine number, wheel and tire size
+GI|How to Check|.|test a connector, multimeter, voltage drop
+GI|SERVICE INFORMATION|.|electrical troubleshooting, voltage drop test, find a short, multimeter
+GW|WINDSHIELD|.|replace windshield
+GW|POWER WINDOW|.|window won't roll down, window stuck, auto window does not work, window drops when door opens
+GW|DOOR GLASS|Inspection|window reset, window initialization, limit switch reset
+GW|DOOR GLASS|.|window motor replacement, window regulator
+GW|DEFOGGER|.|rear defroster not working
+GW|DOOR MIRROR|.|side mirror replacement, power mirror
+GW|INSIDE MIRROR|.|rear view mirror
+IP|INSTRUMENT PANEL|.|dash removal, center console removal, glove box, take dash apart
+LT|HEADLAMP|Aiming|headlight adjustment
+LT|HEADLAMP|Bulb|headlight bulb change, xenon HID bulb
+LT|HEADLAMP|Low Beam|headlight out, HID flickers, ballast
+LT|HEADLAMP|.|headlight, HID ballast, high beams
+LT|TURN SIGNAL|.|blinker fast flashing, blinker not working, hazards
+LT|SWITCH|.|headlight stalk, turn signal lever
+LT|STOP LAMP|.|brake light out, third brake light
+LT|BACK-UP|.|reverse light out
+LT|PARKING, LIC|.|tail light out, license plate light, side marker
+LT|COMBINATION LAMP|.|tail light removal, tail light assembly
+LT|INTERIOR|.|dome light, map light stays on
+LT|BULB|.|bulb size, bulb type list
+LU|ENGINE OIL|Inspection|check oil level, oil pressure test, low oil pressure, burning oil
+LU|ENGINE OIL|Chang|oil change, drain plug, crush washer
+LU|OIL FILTER|.|oil filter change
+LU|OIL PUMP|.|oil pump replacement
+LU|SPECIFICATIONS|.|oil pressure psi spec, oil capacity
+MA|FLUIDS|Oil Recomm|what weight oil, oil viscosity
+MA|FLUIDS|Fluids|what fluid does it take, fluid capacities, quarts
+MA|ENGINE MAINT|Coolant|coolant change, flush
+MA|ENGINE MAINT|Air Cleaner|air filter change
+MA|ENGINE MAINT|Engine Oil|oil change steps
+MA|ENGINE MAINT|Spark|change spark plugs
+MA|CHASSIS|M/T|manual gearbox oil change, 6 speed gear oil
+MA|CHASSIS|A/T|automatic trans fluid change and level check
+MA|CHASSIS|Differential|diff fluid change, rear end oil
+MA|CHASSIS|Brake Fluid|brake flush
+MA|CHASSIS|Rotation|rotate tires
+MT|TROUBLESHOOTING|.|pops out of gear, jumps out of gear, grinds going into gear, hard to shift, gearbox noise
+MT|M/T OIL|.|manual gearbox oil change, 6 speed gear oil
+MT|REAR OIL SEAL|.|gearbox output seal leak
+MT|POSITION SWITCH|.|reverse light switch, neutral switch
+MT|SHIFT CONTROL|.|shift knob removal, short shifter, shifter boot, sloppy shifter
+MT|TRANSMISSION ASSEMBLY|Removal|drop the manual transmission, pull the gearbox, bellhousing bolts
+MT|TRANSMISSION ASSEMBLY|Disass|rebuild gearbox, synchros
+MT|SPECIFICATIONS|.|gear ratios, synchro clearance
+PB|PARKING BRAKE SYSTEM|On-Vehicle|handbrake adjustment
+PB|PARKING BRAKE SYSTEM|.|handbrake adjustment, e-brake clicks, parking brake loose
+PB|CONTROL|.|handbrake cable, e-brake lever
+PB|SHOE|.|parking brake shoes inside rear rotor
+PG|IPDM|Auto Active|test fans, headlights and wipers without a scan tool
+PG|IPDM|Terminal|engine bay fuse box, relay location, fuse amps, fuel pump relay, headlight relay
+PG|GROUND|.|ground points location, bad ground
+PG|FUSE|.|fuse box diagram, fuse amps, which relay, where is the relay
+PG|FUSE, FUSIBLE|.|horn relay location, main fuses near battery
+PG|LOCATION|.|where is the relay, where is the control unit, module location
+PR|PROPELLER|.|driveshaft removal, drive shaft vibration, carbon driveshaft, u-joint
+PS|FLUID|Air|bleed power steering, whining or foaming power steering after hose change, get the air out
+PS|FLUID|.|power steering fluid level, power steering leak
+PS|STEERING WHEEL|.|steering wheel removal, steering wheel nut, play in steering
+PS|COLUMN|.|steering column, ignition lock
+PS|GEAR AND LINKAGE|.|steering rack replacement, tie rods, tie rod end
+PS|STEERING GEAR|.|rebuild steering rack, inner tie rod
+PS|OIL PUMP|.|power steering pump whine, pump replacement, pump pressure
+PS|HYDRAULIC|.|power steering hoses and lines
+RAX|HUB|.|rear wheel bearing noise, rear hub
+RAX|DRIVE SHAFT|.|rear axle, half shaft, CV axle, CV boot, axle nut
+RF|SOFT TOP|Emergency|close the convertible top by hand, soft top stuck, dead battery, manual operation of roof
+RF|SOFT TOP|.|convertible top, roadster roof
+RF|STORAGE LID|.|tonneau cover, lid behind the seats
+RFD|DIFFERENTIAL GEAR OIL|.|diff fluid change, rear end oil
+RFD|FRONT OIL SEAL|.|pinion seal leak
+RFD|SIDE OIL SEAL|.|axle seal leak at diff
+RFD|FINAL DRIVE ASSEMBLY|.|drop the differential, diff removal, limited slip VLSD
+RFD|SPECIFICATIONS|.|diff ratio, backlash, preload
+RSU|SHOCK|.|rear shocks, rear strut
+RSU|SUSPENSION ARM|.|rear upper control arm, rear camber arm
+RSU|RADIUS ROD|.|rear radius arm, traction arm
+RSU|FRONT LOWER LINK|.|rear toe arm, front lower link at rear axle
+RSU|REAR LOWER LINK|.|rear coil spring, spring bucket, rear springs
+RSU|STABILIZER|.|rear sway bar, end links
+RSU|MEMBER|.|rear subframe, diff bushing
+RSU|SPECIFICATIONS|.|rear camber and toe specs
+RSU|SUSPENSION ASSEMBLY|.|rear suspension bolts, rear alignment adjustment
+SB|SEAT BELT|.|seat belt replacement, belt won't retract
+SC|BATTERY|.|dead battery, battery test, battery replacement, battery drain
+SC|STARTING|.|starter clicks, no crank, won't turn over, starter replacement, starter bolts
+SC|CHARGING|.|alternator test, battery light on, not charging, alternator replacement
+SC|SPECIFICATIONS|Alternator|alternator charging voltage, how many volts is normal, amps output
+SC|SPECIFICATIONS|Starter|starter current draw, brush length
+SC|SPECIFICATIONS|Battery|battery size CCA
+SE|HEATED|.|seat heater not working
+SE|^SEAT$|.|seat removal, seat bolts, take the seat out
+SE|POWER SEAT|.|power seat won't move
+SRS|TROUBLE DIAGNOSIS|WITHOUT|airbag light blinking, read airbag codes without a scan tool, reset airbag light, count flashes
+SRS|TROUBLE DIAGNOSIS|FLASH|airbag light flash codes, number of blinks
+SRS|SPIRAL|.|clock spring, horn and steering wheel buttons dead
+SRS|DRIVER AIR BAG|.|steering wheel airbag removal
+SRS|DIAGNOSIS SENSOR UNIT|.|airbag computer, airbag module
+SRS|OCCUPANT|.|passenger seat sensor, passenger airbag off light
+SRS|COLLISION|.|what to replace after a crash
+WT|REMOVAL AND INSTALLATION|.|TPMS sensor replacement, tire sensor nut on valve stem
+WT|TROUBLE DIAGNOSIS|ID Reg|program TPMS sensors, relearn tire sensors after new wheels
+WT|TROUBLE DIAGNOSIS|.|tire pressure light flashing for a minute then stays on, TPMS fault
+WT|TIRE PRESSURE MONITORING|.|tire pressure light flashing for a minute then stays on, TPMS light meaning
+WT|ROAD WHEEL TIRE|Balanc|wheel balancing, weights, vibration at speed
+WT|SPECIFICATIONS|.|tire pressure psi, lug nut torque, wheel runout
+WT|TROUBLESHOOTING|.|steering wheel shakes, vibration at highway speed
+WW|WIPER|.|wipers don't work, wiper motor, wiper arm nut, washer pump
+WW|POWER SOCKET|.|cigarette lighter, 12V outlet dead
+WW|HORN|.|horn does not work, horn relay location
+AT|TROUBLE DIAGNOSIS|LINE PRESSURE|automatic gearbox only: transmission line pressure test, not for the engine
+LU|ENGINE OIL|OIL PRESSURE CHECK|how to measure engine oil pressure, oil pressure test with a gauge, oil pressure test procedure

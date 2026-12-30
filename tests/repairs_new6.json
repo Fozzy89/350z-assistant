@@ -1,0 +1,584 @@
+[
+ {
+  "id": "t_calipers",
+  "title": "t_calipers",
+  "turns": [
+   {
+    "say": "brakes feel weak and it squeals sometimes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "they are painted red idk if its the fancy ones",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "4 pistons i think, one bolt thing goes through the pads",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pads have like 3mm left. rears too?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok doing fronts first, how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "spring thing flew off, which way does it go back",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rotors have a lip on the edge, can i leave them",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pedal is ok but it grinds a bit on the first drive",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_waterpump",
+  "title": "t_waterpump",
+  "turns": [
+   {
+    "say": "coolant drips from the front of the engine when its off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "smells sweet too",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pump i guess? how do i know its not a hose",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "weep hole is wet",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how bad is this job on a scale",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok im in, chain cover thing or not? im confused",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pump bolts are out but it wont come out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one in. what about the tensioner",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filled it, still a drop every hour",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_starter",
+  "title": "t_starter",
+  "turns": [
+   {
+    "say": "just clicks when i turn the key",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "single click not many",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lights are bright",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hit it with a hammer and it started lol",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so new starter. auto. where is it even",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cant reach the top bolt",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it out, new one looks a bit different",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "in and it grinds when starting",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_coilwire",
+  "title": "t_coilwire",
+  "turns": [
+   {
+    "say": "check engine flashing under load",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "p0302 and p0304",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "swapped coil 2 and 5 now its p0305 and p0304",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so 2 was bad right",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "4 also? swapped that too, stays on 4",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plug 4 has oil on it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "valve cover then? which side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "did it all, light still on but runs perfect",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_soft",
+  "title": "t_soft",
+  "turns": [
+   {
+    "say": "rear end bounces over dips",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shocks, 110k original",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i do them in my driveway without a compressor",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rears first. top nuts in the trunk?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bottom bolt just spins",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new ones in, sits higher on the left",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fronts now, is it the same",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "spring is seated weird can i twist it while its on the car",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "torque everything please i lost track",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_sensor",
+  "title": "t_sensor",
+  "turns": [
+   {
+    "say": "car dies at red lights, starts right back up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "only when hot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no codes at all",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cam sensor maybe? forum says so",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which one is bank 1",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "swapped both, now p0340 is there",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "unplugged and plugged it again, still",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "before i did this it had no codes...",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_diffleak",
+  "title": "t_diffleak",
+  "turns": [
+   {
+    "say": "gear oil smell after driving",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "wet around the back of the diff",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is it the cover or the axle side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "left axle side i think",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how to change that seal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle is out the seal thing came with a stub",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new seal in, how deep",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filled how much, its the one with lsd",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "drips again but from the plug",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_ac",
+  "title": "t_ac",
+  "turns": [
+   {
+    "say": "ac was cold yesterday today warm",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "belt is there. compressor doesnt click",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i add a can from walmart",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok gauges show 30 and 30 engine off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so empty? where did it go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "there is oily dirt on the condenser",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "replaced it. how much freon and oil",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cold now but blows from the feet only",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_crash",
+  "title": "t_crash",
+  "turns": [
+   {
+    "say": "hit a curb hard sliding in rain",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "wheel points left when driving straight",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tire is fine rim is bent a bit",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "drive it to the shop 10 miles?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lower arm looks ok, tie rod has a bend",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "doing tie rod outer only is ok?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how many threads",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "alignment guy says camber is off front left cant adjust",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what else could be bent then",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_electric",
+  "title": "t_electric",
+  "turns": [
+   {
+    "say": "battery dead every 3 days",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new battery already",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "alternator was tested good",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i find what drains it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "0.4 amps on my meter",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulled fuses, drops to 0.03 with one of the inside ones",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "label says audio or something",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "radio is aftermarket",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok unplugged it, still 0.35",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_overfill",
+  "title": "t_overfill",
+  "turns": [
+   {
+    "say": "shop did an oil change yesterday, now smoke from exhaust",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "blue-ish",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dipstick is like an inch over the top mark",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just drive it down",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok how do i get some out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "drained too much now its under the low mark",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plug washer reused is that bad",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "level good now, still a bit of smoke",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "t_flywheel",
+  "title": "t_flywheel",
+  "turns": [
+   {
+    "say": "how long does a clutch last on these",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "mine grabs right at the top",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "6 speed with 95k, stock",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shudders when cold only",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "do i need to resurface the flywheel or new",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "aftermarket single mass ok?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what else do i buy while its apart",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bearing in the middle of the crank thing?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "break in how",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

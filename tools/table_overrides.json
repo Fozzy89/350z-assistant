@@ -1,0 +1,17 @@
+{
+ "_about": "Tables transcribed by eye from the page image because their layout (two text columns with no rule between them) defeats the reader. Key: page label # table number on the page, from 0.",
+ "MT-62#1": [
+  ["Gear", "Measurement point", "Standard value", "Limit value"],
+  ["4th (Double-cone synchronizer)", "Clearance between synchronizer cone and inner baulk ring end face “A”", "0.50 - 0.70 (0.020 - 0.028)", "0.3 (0.012)"],
+  ["4th (Double-cone synchronizer)", "Clearance between outer baulk ring pawl and synchronizer cone “B”", "0.85 - 1.35 (0.033 -0.053)", "0.7 (0.028)"],
+  ["1st (Triple-cone synchronizer)", "Clearance between synchronizer cone and clutch gear end face “A”", "0.65 - 1.25 (0.026 - 0.049)", "0.3 (0.012)"],
+  ["2nd (Triple-cone synchronizer)", "Clearance between synchronizer cone and clutch gear end face “A”", "0.60 - 1.30 (0.024 - 0.051)", "0.3 (0.012)"],
+  ["3rd (Triple-cone synchronizer)", "Clearance between synchronizer cone and clutch gear end face “A”", "0.60 - 1.30 (0.024 - 0.051)", "0.3 (0.012)"],
+  ["1st, 2nd and 3rd (Triple-cone synchronizer)", "Clearance between outer baulk ring pawl and synchronizer cone “B”", "0.85 - 1.35 (0.033 - 0.053)", "0.7 (0.028)"],
+  ["1st (Triple-cone synchronizer)", "Clearance between inner baulk ring and clutch gear end face “C”", "0.8 - 1.2 (0.031 - 0.047)", "0.3 (0.012)"],
+  ["2nd (Triple-cone synchronizer)", "Clearance between inner baulk ring and clutch gear end face “C”", "0.75 - 1.25 (0.030 - 0.049)", "0.3 (0.012)"],
+  ["3rd (Triple-cone synchronizer)", "Clearance between inner baulk ring and clutch gear end face “C”", "0.75 - 1.25 (0.030 - 0.049)", "0.3 (0.012)"],
+  ["5th and 6th", "", "0.70 - 1.35 (0.028 - 0.053)", "0.5 (0.020)"],
+  ["Reverse", "", "0.75 - 1.20 (0.030 - 0.047)", "0.5 (0.020)"]
+ ]
+}

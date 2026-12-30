@@ -1,0 +1,32 @@
+=== Trunk lid roadster | Roadster trunk lid: gas struts, lock, emergency opening and gaps | convertible trunk won't open, trunk strut, trunk lid falls, trunk lock, trunk cable
+--- trunk will not open: emergency opening
+1. The button between the license lights only works with the driver door unlocked (owner's manual)
+2. The cancel switch in the rear floor box behind the seat may be off: then only the key fob button opens the trunk (owner's manual)
+3. Dead battery: open the floor box lid behind the PASSENGER seat, take the small cap off, pull the emergency cable in the box, lift the trunk lid [RF-120]
+4. Locked inside the trunk: a glowing handle inside opens it (owner's manual)
+--- gas struts (trunk lid stay): removal and installation
+1. Hold the trunk lid with a prop and a helper, it is heavy (general advice, not from the manual)
+2. Put a small screwdriver into the gap at the strut end and pry the metal holder out [BL-109]
+3. Pull the strut off its ball [BL-109]
+4. New strut: fit the holder into the strut end FIRST, then push it onto the ball until it snaps [BL-109]
+5. Test the trunk lid slowly [BL-109]
+--- trunk lock: removal, installation and torques
+1. Pull off the trunk rubber seal, without stretching it [BL-109] [BL-113]
+2. Take off the release lever inside the trunk, then the trunk lid trim [BL-109]
+3. Unhook the release lever cable and the opener cable from their clip [BL-109]
+4. Unplug the lock, remove its two nuts, take it out [BL-109]
+5. Refit: lock, two nuts 7.0 N·m (0.72 kg-m, 62 in-lb), inch-pounds [BL-109]
+6. Hook (striker), two bolts 7.0 N·m (0.72 kg-m, 62 in-lb), inch-pounds [BL-109]
+7. Cables hooked in, connector plugged in. Test the emergency cable and the button BEFORE you close the lid (general advice, not from the manual)
+8. Trunk lid trim on, release lever back on the rear trim, then the seal: center mark at the front middle, joint at the middle of the hook, tight in the corners [EI-49] [BL-113]
+9. Close the lid and check the height and the gaps, see the next block [BL-109]
+--- trunk lid off and on, gaps
+1. Two people, the lid is heavy [BL-108]
+2. Struts off, then remove the two Torx T30 bolts per hinge on the lid, lift the lid off [BL-108]
+3. Refit: hinge to lid, two Torx bolts per side 7.0 N·m (0.72 kg-m, 62 in-lb), inch-pounds [BL-108]. Then the struts back on [BL-108]
+4. Hinge to body, three bolts per side: tighten the front one lightly, then the rear one, then all to 28 N·m (2.9 kg-m), about 21 ft-lb; the manual prints 23 ft-lb, that does not match, use the N·m value [BL-112]
+5. Side and length gaps: rear trunk trim off, loosen the hinge bolts on the lid, take the lock off, close the lid, move it, tighten these two T30 bolts per side to 7.0 N·m (62 in-lb), inch-pounds [BL-107] [BL-108], not the value of step 4
+6. Height: with the lock off, turn the rubber stops [BL-107]
+7. Lock back on, two nuts 7.0 N·m (0.72 kg-m, 62 in-lb), inch-pounds; it must meet the hook without play. Trim back on [BL-107]
+8. Lid level with the storage lid 0 ± 1.0 mm (0 ± 0.04 in), lid to rear bumper 0.85 ± 2.1 mm (0.0335 ± 0.083 in) [BL-108]
+9. Bare metal at hinges and bolts: rust protection, sealant and body color paint [BL-112]

@@ -1,0 +1,155 @@
+[
+ {
+  "id": 201,
+  "kind": "lookup",
+  "ask": "walk me through a full oil change, every step",
+  "answer": "Ends with: warm up and check for leaks, stop and wait 10 minutes, check the level [LU-8, MA-16/18]; 34.3 N·m, new washer, 4.9 L",
+  "must": [
+   "34.3",
+   "4.9",
+   "10 minutes||10 min"
+  ],
+  "pages": []
+ },
+ {
+  "id": 202,
+  "kind": "lookup",
+  "ask": "how do I refill the coolant properly so there's no air in it",
+  "answer": "Air relief plug off, slow pour under 2 L/min, 1.2 N·m plug, warm up 10 min at 3,000 rpm, cool below 50°C, repeat 2+ times, heater check to 3,000 rpm [CO-11, CO-12]",
+  "must": [
+   "1.2",
+   "50°C||50 °C",
+   "3,000||3000"
+  ],
+  "pages": []
+ },
+ {
+  "id": 203,
+  "kind": "lookup",
+  "ask": "steps to take the starter out",
+  "answer": "Battery off (windows down), undercover, steering lower joint, B nut, S connector, 2 bolts, out downward [SC-17, SC-18]; 48.0 N·m, 8.6 N·m",
+  "must": [
+   "48.0||48 N",
+   "8.6"
+  ],
+  "pages": []
+ },
+ {
+  "id": 204,
+  "kind": "lookup",
+  "ask": "how do i remove the alternator, all the steps",
+  "answer": "13 steps, ending: mounting bolts, stay, out downward [SC-26, SC-27]; 64.7 / 28.0 / 10.1 N·m",
+  "must": [
+   "64.7",
+   "28.0||28 N"
+  ],
+  "pages": []
+ },
+ {
+  "id": 205,
+  "kind": "lookup",
+  "ask": "how to do a compression test start to finish",
+  "answer": "Fuel pressure released, fuel pump fuse out, plugs out, pedal floored, crank, 981 kPa/142 psi min at 300 rpm, then refit and check codes [EM-89, EM-90]",
+  "must": [
+   "142"
+  ],
+  "pages": []
+ },
+ {
+  "id": 206,
+  "kind": "lookup",
+  "ask": "adjust the handbrake, how",
+  "answer": "PB-3 all steps: adjuster back 5 or 6 notches, lever 10+ times at 294 N, 6 to 7 notches at 196 N, no drag",
+  "must": [
+   "5 or 6||5-6||5 to 6||5–6",
+   "6 to 7||6-7||6–7"
+  ],
+  "pages": []
+ },
+ {
+  "id": 207,
+  "kind": "lookup",
+  "ask": "installing the new slave cylinder in the bellhousing, step by step",
+  "answer": "CL-13, CL-14: body bolts 9 N·m, dust cover, lock pin, tube until it clicks, tube bolt, trans in, bleed",
+  "must": [
+   "80 in-lb||80 in·lb||80 inch",
+   "click"
+  ],
+  "pages": []
+ },
+ {
+  "id": 208,
+  "kind": "lookup",
+  "ask": "clutch master cylinder swap, whats the install procedure",
+  "answer": "CL-9 steps 1-13: length L 111.0 ± 0.5 mm, reservoir nuts 5.8 N·m, then pedal adjust and bleed",
+  "must": [
+   "111.0||111 ",
+   "5.8"
+  ],
+  "pages": []
+ },
+ {
+  "id": 209,
+  "kind": "lookup",
+  "ask": "how do I test oil pressure with a mechanical gauge",
+  "answer": "LU-7: gauge in place of sensor, 98 kPa/14 psi idle, 294/43 at 2,000; refit with RTV 14.7 N·m, check leaks",
+  "must": [
+   "14.7",
+   "43"
+  ],
+  "pages": []
+ },
+ {
+  "id": 210,
+  "kind": "lookup",
+  "ask": "how do i pull the battery out",
+  "answer": "SC-7: cover, negative first, cowl clips, frame nuts, relay box, battery; windows down; 3.9 and 5.4 N·m",
+  "must": [
+   "3.9",
+   "5.4"
+  ],
+  "pages": []
+ },
+ {
+  "id": 211,
+  "kind": "lookup",
+  "ask": "take the front bumper off",
+  "answer": "EI-15 steps 1-9, two people",
+  "must": [
+   "2 workers||two people||two workers||2 people||second person||helper"
+  ],
+  "pages": []
+ },
+ {
+  "id": 212,
+  "kind": "lookup",
+  "ask": "replacing the power steering pump, what are the steps",
+  "answer": "PS-28, PS-29 steps 1-9, then belt and bleed air PS-6",
+  "must": [
+   "PS-29",
+   "bleed"
+  ],
+  "pages": []
+ },
+ {
+  "id": 213,
+  "kind": "lookup",
+  "ask": "i got the spring compressed and off the front strut, how does it go back together",
+  "answer": "FSU-11, FSU-12 steps, piston rod lock nut 59.5 N·m? spring seat position, release compressor slowly",
+  "must": [
+   "FSU-12||FSU-11"
+  ],
+  "pages": []
+ },
+ {
+  "id": 214,
+  "kind": "lookup",
+  "ask": "how do i drop the transmission, 6 speed, all steps",
+  "answer": "MT-18 to MT-20, 27 steps; staged, or full list; CSC always replaced, pedal not pressed",
+  "must": [
+   "MT-19",
+   "MT-20"
+  ],
+  "pages": []
+ }
+]

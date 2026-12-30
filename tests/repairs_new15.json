@@ -1,0 +1,530 @@
+[
+ {
+  "id": "z_misfirehunt",
+  "title": "z_misfirehunt",
+  "turns": [
+   {
+    "say": "shakes at idle, check engine blinking",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "p0300 p0303 and p0305",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "swapped coil 3 with 5, codes stay the same",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plugs then? they are wet with gas on 3 and 5",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "both on the same side right",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what do 3 and 5 share",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "injector clicks on both",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compression 95 and 90, others 185",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so is it the head gasket or something else, how do i know",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "air comes out next to each other when i blow it in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what else do i need to order for that",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad asks can we just retorque the head",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "z_frontbrakejob",
+  "title": "z_frontbrakejob",
+  "turns": [
+   {
+    "say": "front brakes grind",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pulled the wheel, inner pad is metal on metal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rotor has a deep groove, 23.4 mm",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where do i measure",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok new ones. how does the caliper bracket come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one bracket bolt is stripped",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "piston wont go back in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "it went in crooked and fluid came out by the boot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i rebuild that",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new caliper on, hose washers and torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pedal goes to the floor",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bled 4 times still soft and abs light is on now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "z_timingjob",
+  "title": "z_timingjob",
+  "turns": [
+   {
+    "say": "rattle on startup for 3 seconds then gone",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "is it the chain",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i get the front cover off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "crank bolt wont budge",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it. cover bolts, are they all the same length",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cover off, one guide is broken in pieces",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where did the pieces go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new chains, how do the marks go",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tensioner wont stay in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "marks look off by one tooth on the right side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fixed. sealer on the cover how wide",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "started it, loud rattle now and p0011",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "z_acandheat",
+  "title": "z_acandheat",
+  "turns": [
+   {
+    "say": "ac is warm on both sides",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compressor clutch doesnt click",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fan works",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pressure is 30 and 30 or something with it off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so its empty, can i just fill it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "found oil on the condenser corner",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i swap it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how much oil goes in the new one",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "o rings need anything",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how much refrigerant",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "works now but heater wont get hot anymore",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "did i break something",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "z_steeringwheeljob",
+  "title": "z_steeringwheeljob",
+  "turns": [
+   {
+    "say": "horn dead and airbag light on after i changed the steering wheel",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what did i do wrong",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i take the airbag off safely",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "waited 1 minute, ok?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "spiral thing looks torn",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "i turned it a lot of times to look",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i center it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new one in, wheel nut torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "airbag light still flashing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i read the airbag code without a scanner",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i clear it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "steering wheel is a bit crooked now",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "z_rearend",
+  "title": "z_rearend",
+  "turns": [
+   {
+    "say": "humming from the back and it gets worse in right turns",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which side is that",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "lifted it, left wheel has play",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle nut size and torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hub bolts from behind, how many",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one wont come out, axle in the way?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "old bearing stays stuck on the hub",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "put it back together, abs light",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "sensor i pulled out has a scratch",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "humming still there",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so its the diff? oil had silver flakes",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i check it before i take it out",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "z_autono_reverse",
+  "title": "z_autono_reverse",
+  "turns": [
+   {
+    "say": "no reverse but drives forward",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid level looks fine cold",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "checked hot, its low, dark",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "put 2 quarts in, still no reverse",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "any codes would help?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "p0731 and p0744",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which part inside does reverse",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i check it from outside with pressure",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pan off, black clutch dust and a snap ring piece",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rebuild or replace",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i drop it out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "forgot the starter, how do i get it off",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "z_fueltrouble",
+  "title": "z_fueltrouble",
+  "turns": [
+   {
+    "say": "wont start, cranks fine",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no pump sound with key on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which fuse and relay",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuse good, how do i test the relay",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "relay clicks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "12v at the pump plug when key goes on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so pump. how do i let the pressure out if it doesnt run",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "where is the pump, do i drop the tank",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tank is full",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "cover off, ring wont turn",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new pump in, fuel gauge says empty now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "smells of gas in the car",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

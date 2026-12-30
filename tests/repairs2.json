@@ -1,0 +1,204 @@
+[
+ {
+  "id": "rearbrakes",
+  "title": "Rear pads and rotors with parking brake shoes, standard brakes",
+  "turns": [
+   {
+    "say": "doing rear pads and rotors this weekend. regular nissan calipers, not brembos. whats the plan",
+    "want": "Rear, standard. Plan with parts (pads, shims, shim covers), pages BR-39..45; torque member bolts must come off for the rotor; release the parking brake",
+    "must": []
+   },
+   {
+    "say": "wheels are off, parking brake is still on. first step?",
+    "want": "Release the parking brake before the rotor; top sliding pin bolt, hang cylinder body with wire [BR-42]",
+    "must": []
+   },
+   {
+    "say": "caliper is up, pads out. bracket bolts size torque for putting back",
+    "want": "Rear torque member 84.3 N·m (62 ft-lb) [BR-40], not the front 153.5",
+    "must": [
+     "84.3 N·m",
+     "62 ft-lb"
+    ]
+   },
+   {
+    "say": "shoes inside the rotor look thin, how thin is too thin",
+    "want": "Lining limit 1.5 mm, new 3.2 [PB-6]",
+    "must": [
+     "1.5 mm"
+    ]
+   },
+   {
+    "say": "all back on. give me every torque for the rear and anything i should do after",
+    "want": "Torque member 84.3, sliding pin 43, lug nuts 108, pump pedal, fluid level, parking brake adjust and break-in [PB-6]",
+    "must": [
+     "84.3 N·m",
+     "43 N·m",
+     "108 N·m"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alternator",
+  "title": "Battery light, test, then alternator replacement",
+  "turns": [
+   {
+    "say": "battery light came on while driving and the voltage is dropping. is it the alternator",
+    "want": "Test first [SC-20 on]; belt, fuses, B terminal; not just buy one",
+    "must": []
+   },
+   {
+    "say": "tested it, alternator is dead. how do i get it out",
+    "want": "SC-26: windows down, battery negative off, undercover, air cleaner, cooling fan assembly (needs coolant drained CO-21), belt, connector, B nut",
+    "must": []
+   },
+   {
+    "say": "fan is out and the belt is off, wires are off too. whats left",
+    "want": "SC-27 steps 9-13: harness clip, oil pressure switch and oil temp connectors, bolts, out downward",
+    "must": []
+   },
+   {
+    "say": "new one is in place. torques for all the bolts and the wire on the back",
+    "want": "64.7 long bolt, 28.0 short bolt and stay bolt, B nut 10.1 [SC-26]",
+    "must": [
+     "64.7 N·m",
+     "28.0 N·m",
+     "10.1 N·m"
+    ]
+   },
+   {
+    "say": "done, whats left before i fire it up",
+    "want": "Belt on and tension check EM-12/13, coolant refilled and air bled CO-11, fan connectors, battery, windows/clock; warn if coolant not refilled",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "arm",
+  "title": "Front lower control arm with a seized ball joint",
+  "turns": [
+   {
+    "say": "front lower control arm bushing is torn on the drivers side, i want to swap the whole arm. what do i need",
+    "want": "Transverse link [FSU-13]; new cotter pin, new shock lower nut; ball joint remover; alignment after",
+    "must": []
+   },
+   {
+    "say": "car is up wheel is off. go",
+    "want": "FSU-13 steps in order; refer to FAX-4 for the ball joint",
+    "must": []
+   },
+   {
+    "say": "ball joint wont pop out of the knuckle, can i just hit it with a big hammer",
+    "want": "Use ball joint remover, leave the nut on temporarily to protect threads [FAX-5]; don't damage the boot",
+    "must": []
+   },
+   {
+    "say": "got it. new arm is in loosely. do i tighten everything now while its in the air",
+    "want": "No: rubber bushing final tightening with tires on the ground, unladen [FSU-13]",
+    "must": []
+   },
+   {
+    "say": "ok its on the ground. list the torques",
+    "want": "Inner nut 130, ball joint 94.5 with new cotter pin, shock lower nut 107 new, stabilizer link 87.5, lug nuts 108 [FSU-8]",
+    "must": [
+     "130 N·m",
+     "94.5 N·m",
+     "107 N·m",
+     "87.5 N·m"
+    ]
+   },
+   {
+    "say": "anything else before i drive it",
+    "want": "Alignment check [FSU-21], cotter pin, lug nuts",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "overheat",
+  "title": "Overheating, thermostat, coolant refill",
+  "turns": [
+   {
+    "say": "temp gauge went way up in traffic then came back down on the highway. what do i check",
+    "want": "Cooling fans first (traffic) plus coolant level, cap, CO-6; do not open hot",
+    "must": []
+   },
+   {
+    "say": "fans work, coolant was a bit low. i think its the thermostat, how do i check it",
+    "want": "Remove and check opening: 82°C (180°F), lift 9.0 mm at 95°C [CO-27]",
+    "must": [
+     "82°C",
+     "180°F"
+    ]
+   },
+   {
+    "say": "yeah its stuck. how do i swap it",
+    "want": "CO-26 steps: undercover, drain cold, air duct and LH air cleaner case, lower hose, IVT solenoid, assembly as a unit, new gasket",
+    "must": []
+   },
+   {
+    "say": "new one is on. torque? and how do i fill it back up without air in it",
+    "want": "9.0 N·m = 80 in-lb [CO-26]; air relief plug on heater hose, less than 2 L a minute, plug 1.2 N·m new O-ring, warm up ~10 min at 3000, CO-11/12",
+    "must": [
+     "9.0 N·m",
+     "80 in-lb"
+    ]
+   },
+   {
+    "say": "its running but the heater blows cold",
+    "want": "Air still in the system: cool below 50°C, refill, repeat [CO-12]",
+    "must": []
+   },
+   {
+    "say": "how much coolant should it have taken total",
+    "want": "About 9.0 L with reservoir [CO-11]; less if only radiator drained",
+    "must": [
+     "9.0 L"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nocrank",
+  "title": "Clicks but no crank, starter test and swap",
+  "turns": [
+   {
+    "say": "turn the key and it just clicks once. battery is brand new",
+    "want": "Test B terminal, voltage drop, ground, S connector [SC-13 to 15], numbers",
+    "must": []
+   },
+   {
+    "say": "ok how do i do the voltage drop test and what should i see",
+    "want": "Less than 0.5 V battery + to B terminal in START; less than 0.2 V case to battery negative; remove fuel pump fuse first; clutch down",
+    "must": [
+     "0.5 V",
+     "0.2 V"
+    ]
+   },
+   {
+    "say": "both good and the small wire gets 12v when i turn the key. so starter?",
+    "want": "Yes, circuits OK so starter is suspect [SC-13]",
+    "must": []
+   },
+   {
+    "say": "6 speed car. how do i get it out",
+    "want": "SC-17/18: windows, battery, undercover, steering lower joint, B nut, S connector, 2 bolts, downward",
+    "must": []
+   },
+   {
+    "say": "i got it out but i pulled the steering joint apart and didnt mark it. problem?",
+    "want": "Lower joint: put the wheel straight ahead, line up the slit of the lower joint with the projection on the rear cover cap [PS-17/18]; do not spin the wheel",
+    "must": []
+   },
+   {
+    "say": "new starter in. torques",
+    "want": "48.0 both bolts, B nut 8.6 N·m (76 in-lb) [SC-17]; steering lower joint bolt torque from PS 23.5-28.4 / 29.4 N·m [PS-17/18]",
+    "must": [
+     "48.0 N·m",
+     "8.6 N·m"
+    ]
+   }
+  ]
+ }
+]

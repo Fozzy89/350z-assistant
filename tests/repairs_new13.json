@@ -1,0 +1,662 @@
+[
+ {
+  "id": "x_hotnostart",
+  "title": "x_hotnostart",
+  "turns": [
+   {
+    "say": "wont start when hot, cranks fine, starts again after an hour",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no codes stored",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "did it again, i hear no hum at the back when i turn the key",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuse is good",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "swapped the relay thing? where is it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "12v at the pump plug when dead",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so pump. how do i open that up",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "seat is out, cover is off, what about the pressure",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ring wont turn",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new pump in, order for putting it back",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starts now, smells like gas a bit inside",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "gauge reads half and i know its full",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_overheat",
+  "title": "x_overheat",
+  "turns": [
+   {
+    "say": "temp gauge went to 3/4 in traffic, fine on the highway",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "coolant is full",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fans dont come on with the ac on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "checked a fuse, which ones are for the fans",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuses ok",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i put 12v right on the fan",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one fan spins one doesnt",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok need a new fan, how do i get it out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad says while its drained change the thermostat too",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its all back in, how do i fill it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "heater blows cold at idle now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "upper hose hot lower hose cold",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_enginepull",
+  "title": "x_enginepull",
+  "turns": [
+   {
+    "say": "spun a bearing, engine has to come out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "automatic. does the trans come with it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "what do i drain first and what do i disconnect up top",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ac, do i have to empty it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "wiring, which plugs",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "under the car now, what comes off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "converter bolts, how do i get to them",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ready to lift, from above or down with the subframe",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its out. where do i start to get to the crank",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "main caps are off, which order was i supposed to use",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "crank measured, one rod journal is .003 smaller than the others",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can that crank be ground",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_brakesall",
+  "title": "x_brakesall",
+  "turns": [
+   {
+    "say": "doing all brakes this weekend pads rotors fluid",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "front first. what size bolts and torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "slide pin is stuck on one side",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "rear rotor wont come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "got it off, shoes inside look thin",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i set the shoes after",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pushed the pistons back and fluid ran over on the paint",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bleeding order",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pedal goes half way down now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "did all four again still soft",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "brake light on the dash stays on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "took it around the block, right front is hot",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_heatercore",
+  "title": "x_heatercore",
+  "turns": [
+   {
+    "say": "passenger carpet wet and smells sweet, windows fog",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so heater core. can i bypass it for now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok doing it. does the whole dash come out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ac lines have to come off too?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "airbags, what do i do about them",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "steering column, how do i drop it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dash is loose but hangs on something in the middle",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its out, box is on the bench, how do i split it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new core in, orings where",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dash back in, what torque on the big bar",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "airbag light is blinking",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "no cold air now but heat works",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_transslip",
+  "title": "x_transslip",
+  "turns": [
+   {
+    "say": "slips from 2 to 3 when hot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i check the fluid on this thing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid is brown, smells burnt",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "read codes p0733",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just change the fluid and drive",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pan is off, what am i looking at",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "magnets have fuzz, no chunks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "valve body then? how does it come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "something small fell in the pan when i dropped it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "going back in, bolts are different lengths",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filled it, how much and how hot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "now it wont leave 3rd",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_frontbearing",
+  "title": "x_frontbearing",
+  "turns": [
+   {
+    "say": "humming from the front that gets louder in left turns",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "left or right side then",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "jacked it up, a little play top and bottom",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so bearing or ball joint",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bearing. what comes off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hub nut wont move",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "abs sensor stuck in the hole",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new hub in, bolts torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle nut? its rear wheel drive",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all back, abs light on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still hums a bit",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tires are chopped on the inside",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_misfire",
+  "title": "x_misfire",
+  "turns": [
+   {
+    "say": "cel flashing, shakes under load",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "p0302",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "which one is 2",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "swapped coil 2 with 4, code still 2",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plug is wet and black",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i still drive it to work",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "compression 175 on 2",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "injector then? how do i test",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ohms are 14",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok pulling the rail, what about the gas pressure",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plenum off, dropped a nut somewhere in there",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "back together, idles at 1200",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_windowdoor",
+  "title": "x_windowdoor",
+  "turns": [
+   {
+    "say": "drivers window stops half way and goes back down",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "did the reset, no change",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "door panel off, how",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "window motor clicks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so motor. glass has to come out?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new motor in, glass sits crooked",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "top edge hits the roof seal",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "window doesnt drop when i open the door",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "door lock stopped working too after all this",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "plug was off. airbag light is on now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "mirror switch dead",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "water runs in the door bottom inside",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_twojobs",
+  "title": "x_twojobs",
+  "turns": [
+   {
+    "say": "got it up on stands, changing diff bushing and rear shocks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starting with the shocks, bolts",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad is taking the diff loose, what does he hold it with",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "exhaust in the way",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "he took the driveshaft off without marking it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "diff is hanging on the jack, axles still in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shock is out, new one is longer",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "wait he asks how tight the axle bolts are",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "and mine?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bushing pressed in crooked",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "everything is in, tighten now or on the ground",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "vibrates at 60 now",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]

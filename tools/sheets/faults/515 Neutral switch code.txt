@@ -1,0 +1,22 @@
+=== Neutral switch code | Park/neutral position switch code P0850 | P0850, neutral switch, PNP switch, park neutral switch code, neutral safety switch
+--- meaning, first checks
+The engine computer (ECM) must see the difference between neutral (automatic: P or N) and a gear. P0850: this signal never changed while starting and driving [EC-520]. Light after two trips [EC-50]
+Safe to drive; idle may be a little odd and the cruise control may not work (general advice, not from the manual)
+1. Manual gearbox: came after a gearbox or clutch job: plug on the neutral switch forgotten, or its loose plunger lost [MT-59]
+2. Automatic: read the gearbox codes first, P0705 goes first [EC-525]. Does the starter turn in P and N? No: sheet No crank [EC-525]
+3. Voltage at ECM 109 (BR, brown) to body ground, key ON: it must CHANGE between neutral and a gear, one time battery voltage, one time about 0V [EC-521] [EC-523]
+4. The manual contradicts itself about which is which: battery voltage in neutral [EC-113] [EC-523], about 0V in neutral [EC-521]. What counts is that it switches (general advice, not from the manual)
+5. A scan tool shows it as P/N position switch: ON in neutral, OFF in gear [EC-520]
+--- manual gearbox: switch and wires
+Car safely on stands, exhaust cool
+1. Unplug the park/neutral switch at the gearbox. Between its two pins: connected only in neutral [MT-11]. Not: replace it, job sheet Gearbox rear seal and switches, 28.0 N·m (2.9 kg-m, 21 ft-lb) [MT-23], sealant on the clean threads [MT-59]
+2. Key ON, engine off, car side meter from plug terminal 2 to ground: battery voltage [EC-526]
+3. None: 10A fuse, connectors E10 and F1, E7, then the wire [EC-526]
+4. Key OFF, battery minus off, ECM plug off [EC-19]. Terminal 1 to ECM 109: continuity, no contact to ground or power [EC-526]
+5. Bad: connectors F102 and M72, then the wire [EC-527]
+--- automatic, and proof for both
+1. Automatic: key OFF, battery minus off, gearbox plug and ECM plug off [EC-525] [EC-19]. Gearbox plug terminal 9 to ECM 109: continuity, no contact to ground or power [EC-525]
+2. Bad: connectors F102 and M72, then the wire [EC-525]
+3. Good: the switch is inside the gearbox with the gearbox computer, sheet Automatic range switch codes
+4. All plugs on, ECM lever fully locked [EC-19], battery on, sheet Relearns, clear the code
+5. Proof: warm engine, drive over 64 km/h (40 MPH) for 60 seconds in a gear that keeps it above 1,400 rpm, read, also pending codes [EC-520]

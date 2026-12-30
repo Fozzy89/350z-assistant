@@ -1,0 +1,3 @@
+# [known issues] Does NOT apply to the 2007 350Z: Oil filling the spark plug tubes (valve cover tube seals) as a routine fault
+
+Common 350Z advice that is wrong for this car. This is known from the earlier VQ engines. On the HR, owners on the Infiniti G35 (V36) forum say it has not been an issue to anything like the extent of the earlier engines; the only reports found were a few high-mileage G35x cars (roughly 106,000-160,000 miles) with oil in a plug well. On a 2007 350Z HR treat oil in a plug well as possible but uncommon, not as the default explanation for a misfire. No 350Z HR report was found.

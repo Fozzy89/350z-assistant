@@ -1,0 +1,4 @@
+# [PG-85] Fuse No. 18 (10A), inside fuse block (J/B): what it feeds — 2007 350Z fuses and relays
+
+Systems whose description in the manual names this fuse: POWER DOOR LOCK SYSTEM [BL-23]; FUEL FILLER LID OPENER [BL-52]; REMOTE KEYLESS ENTRY SYSTEM [BL-61]; TRUNK LID OPENER [BL-114]; VEHICLE SECURITY (THEFT WARNING) SYSTEM [BL-127]; NVIS (NISSAN VEHICLE IMMOBILIZER SYSTEM-NATS) [BL-158]; POWER WINDOW SYSTEM [GW-19]; REAR WINDOW DEFOGGER [GW-56]; HEADLAMP (FOR USA) [LT-5]; HEADLAMP (FOR CANADA) - DAYTIME LIGHT SYSTEM - [LT-32]; TURN SIGNAL AND HAZARD WARNING LAMPS [LT-66]; PARKING, LICENSE PLATE AND TAIL LAMPS [LT-103]; INTERIOR ROOM LAMP [LT-129]; ILLUMINATION [LT-156].
+The list comes from the written descriptions only, so the fuse may feed other circuits too; the wiring diagrams show all of them.

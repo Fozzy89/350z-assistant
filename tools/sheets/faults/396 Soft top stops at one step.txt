@@ -1,0 +1,35 @@
+=== Soft top stops at one step | Roadster soft top stops part of the way: find the bad switch or motor from the point where it stops | convertible top stops halfway, top wont finish, roof stops, 5th bow, storage lid stays open, top wont latch
+--- before testing
+Rain, or stuck now: first try again with the engine running, parking brake on, brake pedal pressed and held. Still stuck: two people can CLOSE it by hand. The steps are in "closing the top by hand" (sheet Roadster top stuck halfway): the assistant searches that now and gives them. Never drive with the top partly open (owner's manual)
+It was closed by hand? First put both rear edge struts with their clips and the plugs of the storage lid motor and both roof motors back on [RF-120] [RF-121]. Without them it cannot work and the rear edge can fall
+DANGER: heavy moving parts. Nobody near the hinges while a helper holds the switch (general advice, not from the manual)
+It moves only with ignition ON, brake pedal pressed, speed at most 4 km/h (2 mph) and battery about 10 V or more. Let the engine run [RF-13]
+The 5th bow is the rear edge of the top. The storage lid is the hard lid behind the seats [RF-13]
+Everything is measured at the soft top control unit plugs B66 and B67, plugged in, against ground [RF-40]. Each position switch gives about 5 V or about 0 V, and changes when its part arrives [RF-80] [RF-81]
+Limit switch: contact and wire good but no change: replace the switch part named in the table. No 5 V from the unit: replace the control unit [RF-49] [RF-54]
+Brake signal: plug B68 terminal 38 battery voltage with the pedal pressed, 0 V released [RF-79]
+Front latch switch: plug B67 terminal 28 about 5 V locked, 0 V unlocked [RF-77]
+--- OPENING: it stops here, test this
+1. Nothing moves: fuse 12 (10A) and fusible link G (40A) [RF-40], switch (B67 terminal 18: 0 V while you press OPEN, else 5 V) [RF-40], brake (fuse 20, 10A) and speed signal [RF-78] [RF-79], then all switches: closed top means 5 V at terminals 20, 21, 22, 24, 25, 26, 27, 32, 33 [RF-80]
+2. Rear edge does not unlock: unlock motor, plug B66 terminal 6 must give battery voltage [RF-44]
+3. Rear edge unlocks but does not lift: half-latch switch, terminal 31 from 5 V to 0 V [RF-44]. Then the motor of the rear edge, plug B233 terminal 2 battery voltage [RF-46]
+4. Stops with the rear edge straight up: terminal 27 [RF-46] and terminal 26 [RF-48] must go to 0 V. Then storage lid unlock motors, plugs B65 and B70 terminal 1 [RF-49]
+5. Storage lid unlocked but does not lift: terminals 24 (right) and 25 (left) go to 0 V [RF-50]. Lid motors: plug T28 terminal 2, T30 terminal 1 battery voltage [RF-52]
+6. Stops with the storage lid open: terminal 33 to 0 V [RF-53]
+7. Storage lid open, roof does not fold: roof motors, plug B59 terminal 2 and B72 terminal 1 battery voltage [RF-55]
+8. Roof stops on its way: roll bar switch, terminal 22 to 0 V [RF-56]
+9. Roof is stowed but the lid stays open: terminal 32 to 0 V [RF-57], terminal 21 to 0 V [RF-58]
+--- CLOSING: it stops here, test this
+Rain coming or no meter: first try again with engine running and brake pressed [RF-13]. Still stuck: two people can close it by hand [RF-120] [RF-121], search "closing the top by hand"
+1. Nothing moves: power [RF-40], switch (B67 terminal 19: 0 V while you press CLOSE, else 5 V) [RF-42], brake and speed signal [RF-78]
+2. Storage lid does not unlock or lift: unlock motors, lid switches, lid motors [RF-38]
+3. Stops with the storage lid open: roof motors, then terminal 32 must go from 0 V to 5 V [RF-65]
+4. Roof stops on its way: terminal 33 to 0 V [RF-63], terminal 20 from 0 V to 5 V [RF-67], then the motor of the rear edge [RF-38]
+5. Stops after the rear edge went down: full close switch of the rear edge. Stops after it went up: full open switch of the rear edge. Both sit in the rear plate rail [RF-38] [RF-11]
+6. Only when the rear edge already lies on the storage lid but does not pull itself tight: terminals 31 [RF-72], 30 [RF-73] and 29 [RF-75] must go from 0 V to 5 V
+7. Those are good: closing motor in the storage lid, plug T204 terminal 1 battery voltage. Voltage there: replace the motor [RF-76]. Owners report a weak drive of the rear edge as a known trouble spot [known issues]
+--- small extra faults
+1. Windows and passenger seat both do not move with the top: window signal, B67 terminal 36 goes from 5 V to 0 V while it runs [RF-81]
+2. Only the seat stays still: seat cancel switch first [RF-37]
+3. Light flashes when you switch the ignition ON: replace the control unit [RF-38]. It flashes when you drive off: speed signal [RF-38]. It flashes with the top closed: front latch not locked or its switch [RF-39]
+4. Parts that come only as one piece: the three latch switches of the rear edge come as the 5th bow lock assembly, its two position switches come with the plate rail [RF-11]

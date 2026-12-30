@@ -1,0 +1,848 @@
+[
+ {
+  "id": 16000,
+  "ask": "smells like coolant but only when the heater is on",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16001,
+  "ask": "it died at a light and now it just clicks",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16002,
+  "ask": "runs fine then bucks at steady 60",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16003,
+  "ask": "engine note changed after i hit a pothole",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16004,
+  "ask": "something is ticking on the passenger side of the engine",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16005,
+  "ask": "temp gauge goes up and down while driving",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16006,
+  "ask": "puddle of red stuff under the front",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16007,
+  "ask": "puddle of clear oil by the left front wheel",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16008,
+  "ask": "water dripping under the passenger side after driving",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16009,
+  "ask": "gas smell in the garage in the morning",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16010,
+  "ask": "smoke from under the hood smells like burning plastic",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16011,
+  "ask": "got a p0171 and p0174 same day",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16012,
+  "ask": "p0420 after i changed the exhaust gasket",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16013,
+  "ask": "p0507 wont go away",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16014,
+  "ask": "p0117 what sensor is that",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16015,
+  "ask": "p0128 in winter",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16016,
+  "ask": "p0725 is that the trans or the engine",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16017,
+  "ask": "u1000 what does that mean",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16018,
+  "ask": "c1130 abs light",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16019,
+  "ask": "b1049 or something airbag code",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16020,
+  "ask": "i have like 6 codes where do i start",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16021,
+  "ask": "it wont go into reverse until i rev it",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16022,
+  "ask": "slips between 3rd and 4th",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16023,
+  "ask": "trans fluid is brown not red",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16024,
+  "ask": "trans got hot on a mountain",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16025,
+  "ask": "whines louder the faster i go, from the back",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16026,
+  "ask": "grinding from the rear when i back up",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16027,
+  "ask": "diff cover leaking at the bottom",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16028,
+  "ask": "steering squeals when i turn all the way",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16029,
+  "ask": "steering fluid foams up",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16030,
+  "ask": "rack boots torn both sides",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16031,
+  "ask": "tie rod end wont pop out",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16032,
+  "ask": "nut spins on the ball joint stud",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16033,
+  "ask": "front wheel bearing hums, which side is it",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16034,
+  "ask": "abs kicks in at 5 mph on dry road",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16035,
+  "ask": "pads done now it squeals",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16036,
+  "ask": "caliper bracket bolt torque front",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16037,
+  "ask": "bleeder screw snapped off",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16038,
+  "ask": "handbrake light stays on",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16039,
+  "ask": "rear brakes smoke after a drive",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16040,
+  "ask": "wheel stud snapped can i replace it in the car",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16041,
+  "ask": "how high can i lift the front on the crossmember",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16042,
+  "ask": "changing my own tires what torque and pressure",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16043,
+  "ask": "oil change start to finish",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16044,
+  "ask": "oil filter wont come off",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16045,
+  "ask": "drain plug thread is gone",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16046,
+  "ask": "dipstick tube came out",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16047,
+  "ask": "valve cover leaks onto the exhaust",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16048,
+  "ask": "how do i get the plenum off",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16049,
+  "ask": "plug broke off in the head",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16050,
+  "ask": "which cylinder is number 4",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16051,
+  "ask": "timing cover leaks oil how much has to come off",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16052,
+  "ask": "chain guide pieces in the oil pan",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16053,
+  "ask": "how do i find top dead center",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16054,
+  "ask": "crank pulley bolt how do i hold the engine",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16055,
+  "ask": "head gasket do i have to pull the engine",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16056,
+  "ask": "heads are off what do i measure",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16057,
+  "ask": "valve clearance numbers cold",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16058,
+  "ask": "cam caps which order do they go",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16059,
+  "ask": "rod bearing spun can i save the crank",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16060,
+  "ask": "piston arrow which way",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16061,
+  "ask": "engine back in what do i do before the first start",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16062,
+  "ask": "first start after rebuild no oil pressure",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16063,
+  "ask": "starter grinds",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16064,
+  "ask": "alternator which fuse and which wires",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16065,
+  "ask": "battery which size and how do i take it out",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16066,
+  "ask": "parasitic drain how do i measure it",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16067,
+  "ask": "car wont recognize my key",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16068,
+  "ask": "windows wont go down after battery change",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16069,
+  "ask": "window goes down by itself a little when i open the door",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16070,
+  "ask": "hatch wont open from outside",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16071,
+  "ask": "drivers seat wont move forward",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16072,
+  "ask": "seatbelt wont pull out",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16073,
+  "ask": "airbag light flashing",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16074,
+  "ask": "horn honks when i turn",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16075,
+  "ask": "headlight on one side is out, xenon",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16076,
+  "ask": "brake lights dont work at all",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16077,
+  "ask": "blinker is fast on the right",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16078,
+  "ask": "dash gauges die and come back",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16079,
+  "ask": "speedometer reads zero",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16080,
+  "ask": "fuel gauge never goes past half",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16081,
+  "ask": "rear defroster fuse",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16082,
+  "ask": "heat blows only on my feet",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16083,
+  "ask": "ac compressor clutch never clicks",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16084,
+  "ask": "both radiator fans dead",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16085,
+  "ask": "where does the evap purge valve sit",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16086,
+  "ask": "gas pump keeps clicking off",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16087,
+  "ask": "fuel pump whine from behind the seat",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16088,
+  "ask": "no fuel pressure how do i test it",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16089,
+  "ask": "throttle body gasket torque",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16090,
+  "ask": "exhaust hanger broke",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16091,
+  "ask": "cat glowing red",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16092,
+  "ask": "engine mount broken how do i tell",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 16093,
+  "ask": "motor out through the top or the bottom",
+  "kind": "new18",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ }
+]

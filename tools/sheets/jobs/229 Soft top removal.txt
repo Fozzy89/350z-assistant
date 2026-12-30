@@ -1,0 +1,36 @@
+=== Soft top removal | Roadster soft top off the car, roof motors, control unit, front latch, storage lid (soft top assembly, roof actuator) | convertible top replacement, roof motor, top fabric, ragtop, tonneau lid, roadster only
+--- soft top removal
+Two people: the top weighs about 40 kg (89 lb) [RF-89]. Never take off the brackets that stay on the body [RF-88]
+1. Cover the rear fenders [RF-88]
+2. Fold the top in with the switch until the storage lid stands fully open and the top is stored [RF-88], then ignition OFF. The battery stays connected for now, step 5 needs the roof motors. Nobody touches the switch while hands are in the roof (general advice, not from the manual)
+3. Seat belt shoulder bolts out [RF-88], rear side trims and back panel trim behind the seats out [RF-88]: see the sheet Carpets and interior trim
+4. Undo the FRONT mounting bracket fasteners, left and right [RF-88]
+5. Close the top until the rear edge (5th bow) is up and folded against the side link, undo the REAR mounting nuts, fold the top fully open again [RF-88]. Now lower both windows, ignition OFF, both battery cables off [SB-3]
+6. Take off the back panel bracket [RF-89]
+7. Take out the bolts and shims of the mounting plate. Mark the shims left and right: they must not be swapped [RF-89]
+8. Unplug the wiring left and right [RF-89]
+9. Lift the top out from both sides [RF-89]
+--- soft top installation and torques
+Order matters: the top must sit on all bracket pins without a gap before you tighten [RF-89]
+1. Set the top in from both sides, plugs in left and right [RF-89], battery on: step 3 needs the roof motors
+2. Push it down and tighten the REAR bracket nuts: 28.0 N·m (2.9 kg-m, 21 ft-lb) [RF-88] [RF-89]
+3. Close the top until its front side link stands straight up, tighten the FRONT bracket fasteners: 28.0 N·m (2.9 kg-m, 21 ft-lb) [RF-88] [RF-89]
+4. Mounting plate bolts with their own shims: 28.0 N·m (2.9 kg-m, 21 ft-lb) [RF-89], then the back panel bracket [RF-89]
+5. Ignition OFF, windows down, both battery cables off, wait at least 3 minutes [SB-3]. Trims back in; seat belt shoulder bolts 49.0 N·m (5.0 kg-m, 36 ft-lb) [SB-6]. Battery on
+6. Open and close it once completely, check the door glass against the seals and do the water test, see the sheet Water leaks [RF-106]
+--- motors, control unit, front latch, storage lid
+Roof motors (roof actuator): top off the car, nuts off, unplug. Stuck: turn the motor shaft [RF-108]
+Position switches: top off, roof motors off, then each bracket with its switch by the bolt. Lay the wires so no link can pinch them [RF-107]
+5th bow motor and new top cover: rivets must be drilled and new tape, pads and seals glued. Specialist work [RF-90] [RF-108]
+Control unit: close the top a little so the storage room is free, trims out, fold the front of the storage room trim, unplug, one screw [RF-86]
+Front latch: must be set after fitting; the closing force at the handle is 68.6 N (7 kg, 15.4 lb) or less, over that the latch is replaced [RF-115]
+Storage lid motor: trunk trim out, lower bracket off (nuts and bolts), unplug, nuts of the motor [RF-126]
+Storage lid itself: two people, paint marks on striker, brackets and hinges, keep the spacers and shims in place [RF-123]. After refitting set the gaps [RF-123]
+--- after soft top work: checks before driving
+1. Front and rear bracket fasteners and mounting plate bolts 28.0 N·m (2.9 kg-m, 21 ft-lb), left and right, shims on their own side [RF-88] [RF-89]
+2. Both seat belt shoulder bolts 49.0 N·m (5.0 kg-m, 36 ft-lb) [SB-6], belts not twisted (general advice, not from the manual)
+3. Wiring left and right plugged in [RF-89], roof motors and storage lid motor too if they were off [RF-108] [RF-126]
+4. Back panel bracket and trims on [RF-89]
+5. Both battery cables on, airbag light on for 7 seconds, then off [SRS-28]
+6. Open and close the top once completely, hands clear. Front latch locked, storage lid closed, top light off (general advice, not from the manual)
+7. Door glass meets the seals, then the water test, sheet Water leaks [RF-106]

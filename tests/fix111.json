@@ -1,0 +1,605 @@
+[
+ {
+  "id": 2013,
+  "ask": "oil light on but dipstick says full, ok to drive home 5 miles",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2031,
+  "ask": "engine started knocking on the highway",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2044,
+  "ask": "boiled over in traffic, poured cold water in now?",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2054,
+  "ask": "glitter in the oil, just change it again?",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2061,
+  "ask": "forgot to refill the coolant and it ran 5 minutes",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2074,
+  "ask": "oil is not on the dipstick at all",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2083,
+  "ask": "oil is 2 inches over full can i drive it",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2092,
+  "ask": "strong fuel smell in the cabin when it runs",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2093,
+  "ask": "fuel leaking under the hood after i did the injectors",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2110,
+  "ask": "put power steering fluid in the brake reservoir",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2113,
+  "ask": "got dot 5 silicone in it already, ok?",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2121,
+  "ask": "forgot to tighten the steering shaft bolt",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2122,
+  "ask": "steering joint bolt is missing",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2130,
+  "ask": "wheel is wobbling after i rotated stuff",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2132,
+  "ask": "one wheel stud broke can i drive on 4",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2143,
+  "ask": "rag might be in the intake port",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2171,
+  "ask": "engine shakes and the light blinks",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2173,
+  "ask": "light flashes only when i accelerate",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2174,
+  "ask": "flashing cel but it drives ok",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2214,
+  "ask": "top nut spins on the strut, impact it?",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2221,
+  "ask": "engine revs to 4000 by itself",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 2224,
+  "ask": "pedal went down and didnt come back",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3002,
+  "ask": "p0021 popped up and theres a tapping, can i keep driving to work",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3007,
+  "ask": "new filter on, no oil in it yet, bumped the starter",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3008,
+  "ask": "filled it to the top of the dipstick tube",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3010,
+  "ask": "stepped on the brake and it went to the floor once, then fine",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3015,
+  "ask": "crank wont turn past one spot after the chain job",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3025,
+  "ask": "battery is bulging and smells like eggs",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3032,
+  "ask": "floor jack slipped and hit the oil pan, drips now",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3034,
+  "ask": "i forgot the cotter pin on the ball joint",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3038,
+  "ask": "exhaust smell in the cabin with the windows up",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3039,
+  "ask": "passed out feeling when i run it in the garage",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3045,
+  "ask": "trans pan is empty, fluid all over the road, automatic",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3048,
+  "ask": "airbag light came on after i moved the seat, kid rides there",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3053,
+  "ask": "timing cover back on, one guide bolt left on the bench",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3059,
+  "ask": "gas pedal sticks to the floor mat sometimes",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 3160,
+  "ask": "crossmember has to come off for the oil pan",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 7020,
+  "ask": "fuel pump dead, where do i even get to it",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 7133,
+  "ask": "bent valve, what are the seat and guide specs",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 7227,
+  "ask": "lost a key, how do i get a new one going",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 7232,
+  "ask": "windshield is cracked, can i replace it myself",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 7320,
+  "ask": "p0011 with no noise",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 7425,
+  "ask": "trans is an inch from the engine and wont go",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 8173,
+  "ask": "dropping the rear subframe, what all gets disconnected",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 8222,
+  "ask": "dash has to come out, order and airbag stuff",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 8236,
+  "ask": "setting up new ring and pinion, backlash and preload",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 8246,
+  "ask": "hatch doesnt line up after a new one",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9184,
+  "ask": "park doesnt hold, pawl or something?",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9451,
+  "ask": "crank pulley bolt feels loose",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9500,
+  "ask": "oil lamp is lit but the stick reads full",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9501,
+  "ask": "how do i check the engine oil on this, running or off",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9502,
+  "ask": "is it warm or cold when you read the engine oil level",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9503,
+  "ask": "rod knock started on the freeway, check the oil how",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9504,
+  "ask": "i put too much oil in, stick reads way over the line. how much does it take again",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9505,
+  "ask": "bolt in the middle of the crank pulley turns by hand",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9506,
+  "ask": "do i have to drop the crossmember to get the upper oil pan off",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9507,
+  "ask": "rear cradle needs to come down, how do i do the lower links",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9508,
+  "ask": "steering shaft pinch bolt fell out, how tight does the new one go",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9509,
+  "ask": "fluid is all the way up the dipstick tube",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9510,
+  "ask": "pedal sank to the floor one time at a light, been fine all week",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9511,
+  "ask": "reused the old cotter pin on the tie rod",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9512,
+  "ask": "smells like exhaust when im sitting in it, can i drive with the window cracked",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9513,
+  "ask": "found a chain guide bolt on the bench, front cover is already on",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9514,
+  "ask": "gas pedal went down and stayed there",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9515,
+  "ask": "theres atf in the brake master, what now",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9516,
+  "ask": "lost all the trans fluid, how do i fill it back up",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ },
+ {
+  "id": 9517,
+  "ask": "i cranked it a second with no oil, filter was dry",
+  "kind": "fix111",
+  "answer": "",
+  "must": [],
+  "pages": [],
+  "sheet": ""
+ }
+]

@@ -1,0 +1,266 @@
+[
+ {
+  "id": "x_overheat",
+  "title": "x_overheat",
+  "turns": [
+   {
+    "say": "temp gauge went to 3/4 in traffic, fine on the highway",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "coolant is full",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fans dont come on with the ac on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "checked a fuse, which ones are for the fans",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fuses ok",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i put 12v right on the fan",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "one fan spins one doesnt",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "ok need a new fan, how do i get it out",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad says while its drained change the thermostat too",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "its all back in, how do i fill it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "heater blows cold at idle now",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "upper hose hot lower hose cold",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_transslip",
+  "title": "x_transslip",
+  "turns": [
+   {
+    "say": "slips from 2 to 3 when hot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "how do i check the fluid on this thing",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "fluid is brown, smells burnt",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "read codes p0733",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "can i just change the fluid and drive",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "pan is off, what am i looking at",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "magnets have fuzz, no chunks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "valve body then? how does it come off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "something small fell in the pan when i dropped it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "going back in, bolts are different lengths",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "filled it, how much and how hot",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "now it wont leave 3rd",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_frontbearing",
+  "title": "x_frontbearing",
+  "turns": [
+   {
+    "say": "humming from the front that gets louder in left turns",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "left or right side then",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "jacked it up, a little play top and bottom",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "so bearing or ball joint",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bearing. what comes off",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "hub nut wont move",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "abs sensor stuck in the hole",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "new hub in, bolts torque",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "axle nut? its rear wheel drive",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "all back, abs light on",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "still hums a bit",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "tires are chopped on the inside",
+    "want": "",
+    "must": []
+   }
+  ]
+ },
+ {
+  "id": "x_twojobs",
+  "title": "x_twojobs",
+  "turns": [
+   {
+    "say": "got it up on stands, changing diff bushing and rear shocks",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "starting with the shocks, bolts",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "dad is taking the diff loose, what does he hold it with",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "exhaust in the way",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "he took the driveshaft off without marking it",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "diff is hanging on the jack, axles still in",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "shock is out, new one is longer",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "wait he asks how tight the axle bolts are",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "and mine?",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "bushing pressed in crooked",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "everything is in, tighten now or on the ground",
+    "want": "",
+    "must": []
+   },
+   {
+    "say": "vibrates at 60 now",
+    "want": "",
+    "must": []
+   }
+  ]
+ }
+]
